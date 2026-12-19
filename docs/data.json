@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-19 11:25",
+    "built_at": "2026-12-19 11:31",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,13 +35,39 @@
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 0,
+    "knowledge": 1,
     "ideas": 1,
     "external": 1,
-    "skills": 1
+    "skills": 2
   },
   "digests": [],
-  "knowledge": [],
+  "knowledge": [
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md",
+      "section": "knowledge",
+      "title": "Dan Martell：用 AI Agent 打造一人公司的實戰順序與四要素",
+      "date": "2026-12-19",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "B",
+      "practicality": "High",
+      "source_type": "passive-github-issue",
+      "source_url": "https://www.youtube.com/watch?v=YD8uRumP8cM",
+      "source_name": "Dan Martell（原片）／AI Agent 自學網（中文整理）",
+      "distilled_to_skill": "sb-ai-agent-ops-playbook",
+      "tags": [
+        "AI-Agent",
+        "一人公司",
+        "自動化導入順序",
+        "Human-in-the-Loop",
+        "資料主權",
+        "工作流"
+      ],
+      "summary": "原片與方法論查核屬實：導入 AI Agent 應依「收件匣→交付→行銷→銷售」順序、先草稿後人工回饋迭代，並把記憶留在自有檔案；惟「99% 交給 AI、年收 120 萬美元」屬未審計口述案例，不可直接照搬。",
+      "path": "01_Knowledge/AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>原片與方法論查核屬實：導入 AI Agent 應依「收件匣→交付→行銷→銷售」順序、先草稿後人工回饋迭代，並把記憶留在自有檔案；惟「99% 交給 AI、年收 120 萬美元」屬未審計口述案例，不可直接照搬。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>先找真實「偏頭痛」再做 Agent</strong>：先鎖定對方願付費解決的高痛點問題（以請教建議代替硬推銷），把工具建置排在需求驗證之後。</li><li><strong>導入順序決定成敗（Replacement Ladder）</strong>：多數人錯在先做行銷導致接單爆掉；正確順序應為 <strong>收件匣與行事曆（拿回時間）→ 客戶交付（穩定口碑）→ 行銷名單 → 銷售輔助</strong>。</li><li><strong>穩定 Agent 的四要素與資料主權</strong>：每個 Agent 必須具備 <strong>自有資料、明確藍圖（SOP）、排程、回報機制</strong>，從「只寫草稿＋比對人工修改差異更新規則」起步，且所有記憶與規則須存在自有系統而非綁定單一模型。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 原片來源確實存在且操作方法論獲主流 AI 工程指南交叉佐證；但營收案例為單方口述未經審計，二手中文摘要亦帶有課程導流性質。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.youtube.com/watch?v=YD8uRumP8cM\" target=\"_blank\" rel=\"noopener noreferrer\">Dan Martell — How to Build a 1-Person Business with AI Agents (YouTube)</a> — 證實原片確實提出 Replacement Ladder（收件匣→交付→行銷→銷售）、郵件草擬、交付訪談拆 SOP 與客服 FAQ 自動化等架構。</li><li><a href=\"https://www.anthropic.com/engineering/building-effective-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic — Building Effective Agents</a> — 獨立工程佐證：生產環境中最可靠的模式正是明確工作流（Workflows）、Human-in-the-Loop 審核閘門（Approval Gates / Draft-First）以及透過回饋迭代的 Evaluator-Optimizer 循環，而非一開始就追求全自動代理。</li><li><a href=\"https://www.danmartell.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Dan Martell 官方網站</a> — 確認作者為連續創業家、《Buy Back Your Time》作者與 Martell Ventures 創辦人，其「20 人 160 萬美元 vs. 1 人＋2 兼職 120 萬美元」為個人演講中引用的投資組合案例。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：</li><li><strong>營收與比例未經審計</strong>：「99% 工作交給 AI、年收 120 萬美元」未揭露具體公司名稱、毛利結構與原有品牌流量優勢，存在明顯倖存者偏差與行銷誇飾。</li><li><strong>二手內容具商業導流</strong>：中文摘要結尾導流至「AI Agent 自學網」與學員變現方案，須區分實務方法論與課程行銷敘事。</li><li><strong>法規合規盲點</strong>：文中提及用 AI 語音代理撥打開發電話（Cold Calling），在美國受 FCC TCPA 嚴格限制、在台灣亦涉《個資法》與電信規範，切勿未經合規評估直接複製。</li><li><strong>實用性評估</strong>：<code>High</code> — 去除誇飾數據後，其中的「四要素設計規格」、「導入順序」、「草稿差異學習循環」與「模型無關的本地記憶架構」可直接應用於個人工作流與企業自動化導入。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：</li><li>AI Agent 4 要素定義模板（Data / Blueprint / Schedule / Reporting）</li><li>導入優先順序（Inbox → Delivery → Marketing → Sales）</li><li>Draft-First 差異學習循環（Human-in-the-Loop Approval Gate + Diff-to-Rule Update）</li><li>訪談式 SOP 萃取法（一次問一題拆解交付流程）</li><li>模型無關自有記憶原則（Model-Agnostic Shared Brain）</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-agent-ops-playbook/SKILL.md\">sb-ai-agent-ops-playbook</a></li></ul>"
+    }
+  ],
   "ideas": [
     {
       "id": "idea-001",
@@ -84,6 +110,16 @@
     }
   ],
   "skills": [
+    {
+      "id": "skill-sb-ai-agent-ops-playbook",
+      "section": "skills",
+      "name": "sb-ai-agent-ops-playbook",
+      "title": "sb-ai-agent-ops-playbook",
+      "kind": "知識內化",
+      "summary": "Use this skill when designing, auditing, or rolling out practical AI Agent workflows for solo operators or small teams: prioritizing which business process to automate first, defining an agent's data/blueprint/schedule/reporting spec, implementing Draft-First human-in-the-loop learning loops, or designing model-agnostic shared memory architectures.",
+      "path": ".agents/skills/sb-ai-agent-ops-playbook/SKILL.md",
+      "html": "<blockquote>來源：由第二大腦綜合 Dan Martell《How to Build a 1-Person Business with AI Agents》實務框架與 Anthropic《Building Effective Agents》工程指南交叉查核後內化。<br>最後更新：2026-12-19</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>規劃個人或小型團隊的 AI Agent 自動化藍圖，決定「先做哪一個 Agent」。</li><li>撰寫單一 AI Agent 的規格書、工作流與安全審核機制。</li><li>將隱性個人經驗（回信風格、客戶交付流程）萃取為 AI 可執行的 SOP。</li><li>避免工具鎖定（Vendor Lock-in），建立跨模型通用的記憶與知識底座。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 導入優先順序（Replacement Ladder）</h3>\n<p>切忌在接單能力未穩前先做行銷自動化，應按瓶頸順序逐步推進：</p>\n<ol><li><strong>收件匣與行事曆（Inbox &amp; Admin）</strong>：先自動化郵件分類、草擬與排程，立即釋放決策者的核心專注時間。</li><li><strong>客戶交付（Delivery &amp; Onboarding）</strong>：自動化歡迎信、需求收集、專案建檔與 FAQ，確保客戶付款後最短時間取得首個成果。</li><li><strong>行銷名單與內容（Marketing）</strong>：每日自動蒐集名單或從實戰問題提煉內容主題，由人工檢核品質。</li><li><strong>銷售輔助（Sales）</strong>：協助資格初篩、背景調查與演練，高價值成交保留給真人（<strong>注意</strong>：涉外呼／語音開發須先確認當地電信與個資法規）。</li></ol>\n<h3>2. 單一職責 Agent 四要素規格（4-Pillar Spec）</h3>\n<p>遵循「一個 Agent 只做好一件事（Narrow Scope）」，上線前必須明確定義四項要件：</p>\n<ol><li><strong>資料（Data）</strong>：專屬一手語料（歷史信件、通話紀錄、範本、客戶偏好），而非泛用提示詞。</li><li><strong>藍圖（Blueprint / Workflow）</strong>：明確觸發條件、執行步驟與可驗證的完成定義（Definition of Done）。</li><li><strong>排程（Schedule）</strong>：固定頻率或事件驅動（例如每日固定時段批次處理），而非全時無約束空轉。</li><li><strong>回報（Reporting）</strong>：產出精簡摘要清單（已完成／待人工審核／異常卡點），讓操作者能快速介入修正。</li></ol>\n<h3>3. Draft-First 差異學習循環（Human-in-the-Loop）</h3>\n<p>對高風險或主觀性強的任務（對外發信、財務、發布內容），必須採用審核閘門（Approval Gate）：</p>\n<ol><li><strong>階段一（純草稿）</strong>：Agent 只產出草稿，嚴禁直接送出。</li><li><strong>階段二（差異回饋）</strong>：操作者修改並寄出後，定期讓 Agent 比對「Agent 原稿 vs. 人工最終版」的差異。</li><li><strong>階段三（規則沉澱）</strong>：將差異歸納為明確規則寫入該 Agent 的設定／規範檔，穩定後再逐步提高自動化權限。</li></ol>\n<h3>4. 訪談式 SOP 萃取法（Interview-to-SOP）</h3>\n<p>當使用者說不出完整作業流程時，採「一次問一題」反向訪談：</p>\n<ul><li>依時間軸逐題追問：「從事件觸發到交付第一個成果，中間每個動作是什麼？」</li><li>將回答整理成步驟清單，並明確標記每個步驟屬於 <strong>「必須真人判斷」</strong> 或 <strong>「可交由自動化執行」</strong>。</li></ul>\n<h3>5. 資料與記憶主權（Model-Agnostic Shared Brain）</h3>\n<ul><li>所有規則、範本、客戶洞察與回饋紀錄必須以純文字／Markdown 結構化存放在自有目錄（如知識庫與技能檔），不可鎖死在單一 AI 平台的私有記憶中。</li><li>讓不同職能的 Agent 讀寫同一個共享知識底座（例如：銷售／客服紀錄的常見疑慮 → 直接供給行銷／內容 Agent 作為選題輸入）。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已先確認要解決的具體高痛點，而非為了用 AI 而找題目。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>新 Agent 範圍限縮在單一職能，且已明列 Data / Blueprint / Schedule / Reporting 四要素。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>涉及對外溝通、金流或不可逆操作時，已預設 Draft-First 人工審核閘門。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>記憶、範本與規則存放於模型無關的自有檔案，未來更換模型無須重訓。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若涉及冷開發或語音外呼，已確認符合當地《個資法》與電信合規規範。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>先做行銷再補交付</strong>：流量進來卻缺乏交付 SOP，反而放大客訴與退款。</li><li><strong>盲信「99% 全自動」口述案例</strong>：忽略人工審核、例外處理與既有人脈／品牌紅利，過度自動化容易導致災難性錯誤。</li><li><strong>一個萬能 Agent 包山包海</strong>：脈絡過長且指令衝突，穩定度遠低於多個單一職責的工作流協作。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+    },
     {
       "id": "skill-second-brain-workflow",
       "section": "skills",

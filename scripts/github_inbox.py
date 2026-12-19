@@ -133,7 +133,8 @@ def cmd_pull(_args: argparse.Namespace) -> int:
         return 0
 
     token = load_token()
-    q = urllib.parse.urlencode({"state": "open", "labels": label, "per_page": 30})
+    owner = repo.split("/", 1)[0].lower()
+    q = urllib.parse.urlencode({"state": "open", "per_page": 30})
     url = f"https://api.github.com/repos/{repo}/issues?{q}"
     try:
         issues = gh_request(url, token=token)
@@ -161,10 +162,16 @@ def cmd_pull(_args: argparse.Namespace) -> int:
     for iss in issues:
         if "pull_request" in iss:
             continue
+        author = (iss.get("user") or {}).get("login", "").lower()
+        if owner and author != owner:
+            continue
+        iss_labels = {l.get("name", "").lower() for l in iss.get("labels", [])}
+        title = (iss.get("title") or "").strip()
+        if label.lower() not in iss_labels and "[投遞]" not in title and iss_labels:
+            continue
         item_id = f"gh-{iss['number']}"
         if item_id in existing_ids:
             continue
-        title = (iss.get("title") or "").strip()
         body = (iss.get("body") or "").strip()
         combined = f"{title}\n{body}".strip()
         urls = URL_RE.findall(combined)
