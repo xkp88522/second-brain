@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-19 14:09",
+    "built_at": "2026-12-20 01:53",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,13 +35,35 @@
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 4,
+    "knowledge": 5,
     "ideas": 1,
     "external": 1,
     "skills": 3
   },
   "digests": [],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Uncategorized/2026-12-20_fb-short-video-link-evaluation.md",
+      "section": "knowledge",
+      "title": "Facebook 影音短片連結評估與社群雜訊過濾",
+      "date": "2026-12-20",
+      "domain": "Uncategorized",
+      "domain_label": "跨領域／其他",
+      "credibility": "C",
+      "practicality": "Low",
+      "source_type": "passive-line",
+      "source_url": "https://www.facebook.com/share/r/1MT6QVpvH8/?mibextid=wwXIfr",
+      "source_name": "Facebook User",
+      "distilled_to_skill": "none",
+      "tags": [
+        "社群短片",
+        "未經證實",
+        "資訊過濾"
+      ],
+      "summary": "使用者投遞之 Facebook 影音連結缺乏結構化內容與一手數據支持，經評估屬低實用性與存疑之社群雜訊，第二大腦僅作紀錄防雷，不予內化。",
+      "path": "01_Knowledge/Uncategorized/2026-12-20_fb-short-video-link-evaluation.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>使用者投遞之 Facebook 影音連結缺乏結構化內容與一手數據支持，經評估屬低實用性與存疑之社群雜訊，第二大腦僅作紀錄防雷，不予內化。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>內容來源限制</strong>：連結指向 Facebook 隨機動態短片（Reels），未提供具體文字摘要、研究報告或官方說明。</li><li><strong>真實性與上下文缺失</strong>：缺乏可溯源的原始出處與第三方交叉查核，難以判定其核心論述的真偽。</li><li><strong>處理原則</strong>：依據第二大腦查核標準，此類無脈絡之社群雜訊歸為 C 級，不作深度技能提煉。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>C</code> — 僅為社群動態影音連結（Reels），缺乏文字脈絡、一手數據與獨立第三方證實。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.facebook.com/share/r/1MT6QVpvH8/?mibextid=wwXIfr\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook 平台原始連結</a> — 僅為前端播放頁面，未包含公開可檢索的文字與數據佐證。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：社群短片常有斷章取義、吸引點閱（Clickbait）或缺乏前後文之偏誤，不宜作為決策依據。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>Low</code> — 屬於一次性社群雜訊或未經查核的片段資訊，缺乏實質遷移價值或決策槓桿。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
+    },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md",
       "section": "knowledge",

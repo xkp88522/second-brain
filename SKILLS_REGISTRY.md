@@ -1,11 +1,10 @@
 # 第二大腦跨代理技能總表 (Skills Registry)
 
-> 最後同步時間：2026-12-19 14:09 UTC+08:00（由 `python scripts/sync_skills.py` 自動產生）
+> 最後同步時間：2026-12-20 01:53 UTC+08:00（由 `python scripts/sync_skills.py` 自動產生）
 > 所有技能皆採用開放 **Agent Skills (`SKILL.md`)** 標準，供 Antigravity、Claude Code、Cursor、Codex 等各類代理直接讀取。
 
 ## 同步目標路徑
-- 工作區主目錄：`P:\第二大腦\.agents\skills`
-- 跨專案全域同步：`C:\Users\xkp88\.gemini\config\skills`
+- 工作區主目錄：`/home/runner/work/second-brain/second-brain/.agents/skills`
 
 ## 已內化與作業技能清單
 

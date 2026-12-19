@@ -54,5 +54,18 @@
     ],
     "status": "done",
     "processed_at": "2026-12-19T13:54:57+08:00"
+  },
+  {
+    "id": "gh-6",
+    "issue_number": 6,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/6",
+    "received_at": "2026-12-20T01:53:05+08:00",
+    "processed_at": "2026-12-20T01:53:05+08:00",
+    "source": "github-issue-cloud",
+    "text": "文章連結：\nhttps://www.facebook.com/share/r/1MT6QVpvH8/?mibextid=wwXIfr\n\n投遞內容（來自 LINE）：\nhttps://www.facebook.com/share/r/1MT6QVpvH8/?mibextid=wwXIfr",
+    "urls": [
+      "https://www.facebook.com/share/r/1MT6QVpvH8/?mibextid=wwXIfr"
+    ],
+    "status": "done"
   }
 ]
