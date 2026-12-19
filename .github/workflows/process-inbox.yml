@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   issues: write
+  models: read
 
 # 若短時間連傳多則 LINE 訊息，自動依序排隊處理，避免 git push 衝突
 concurrency:

@@ -166,6 +166,68 @@ def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict],
     return text, grounding_sources, used_grounding
 
 
+def call_github_models(prompt: str, gh_token: str) -> tuple[str, list[dict], bool, str]:
+    models_to_try = ["openai/gpt-4o-mini", "openai/gpt-4.1-mini", "meta/llama-3.3-70b-instruct"]
+    last_err: Exception | None = None
+    for m in models_to_try:
+        req = urllib.request.Request(
+            "https://models.github.ai/inference/chat/completions",
+            data=json.dumps(
+                {
+                    "model": m,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": "你是使用者的第二大腦（Second Brain），嚴格遵守繁體中文（台灣用語）與 JSON 輸出格式，絕不捏造不存在的來源或數據。",
+                        },
+                        {"role": "user", "content": prompt},
+                    ],
+                    "temperature": 0.2,
+                    "max_tokens": 3500,
+                }
+            ).encode("utf-8"),
+            headers={
+                "Authorization": f"Bearer {gh_token}",
+                "Content-Type": "application/json",
+                "Accept": "application/vnd.github+json",
+                "User-Agent": "SecondBrainCloud/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                choices = data.get("choices") or []
+                if choices:
+                    content = ((choices[0].get("message") or {}).get("content") or "").strip()
+                    if content:
+                        print(f"[Info] 使用 GitHub Models 免費備援引擎：{m}")
+                        return content, [], False, f"GitHub Models ({m})"
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="replace")
+            last_err = RuntimeError(f"GitHub Models ({m}) HTTP {e.code}: {err_body[:400]}")
+            print(f"[警告] GitHub Models {m} 回傳 HTTP {e.code}，嘗試下一個模型…", file=sys.stderr)
+            continue
+        except Exception as e:
+            last_err = e
+            continue
+    raise last_err or RuntimeError("GitHub Models 備援引擎全部呼叫失敗。")
+
+
+def call_ai_engine(prompt: str, gemini_key: str, gemini_model: str, gh_token: str) -> tuple[str, list[dict], bool, str]:
+    gemini_err: Exception | None = None
+    if gemini_key:
+        try:
+            text, grounding, used_search = call_gemini(prompt, gemini_key, gemini_model)
+            return text, grounding, used_search, f"Gemini ({gemini_model})"
+        except Exception as e:
+            gemini_err = e
+            print(f"[警告] Gemini API 全部備援皆不可用，改切換至 GitHub Models 免費引擎：{e}", file=sys.stderr)
+
+    if gh_token:
+        return call_github_models(prompt, gh_token)
+
+    raise gemini_err or RuntimeError("缺少可用的 AI 引擎金鑰（GEMINI_API_KEY 或 GITHUB_TOKEN）。")
 def extract_json_object(text: str) -> dict:
     # 1. 優先擷取 ```json ... ``` 區塊
     m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.DOTALL)
@@ -560,8 +622,8 @@ def main() -> int:
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     gemini_model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 
-    if not gemini_key:
-        print("錯誤：缺少環境變數 GEMINI_API_KEY（請至 GitHub Repo Settings -> Secrets 新增）。", file=sys.stderr)
+    if not gemini_key and not gh_token:
+        print("錯誤：至少需要 GEMINI_API_KEY 或 GITHUB_TOKEN（GitHub Models）。", file=sys.stderr)
         return 1
 
     # 讀取 Issue 資料
@@ -598,10 +660,12 @@ def main() -> int:
     url_preview = fetch_url_preview(urls[0]) if urls else ""
 
     prompt = build_prompt(issue_title, issue_body, urls, url_preview)
-    raw_reply, grounding_sources, used_grounding = call_gemini(prompt, gemini_key, gemini_model)
+    raw_reply, grounding_sources, used_grounding, engine_label = call_ai_engine(
+        prompt, gemini_key, gemini_model, gh_token
+    )
     data = extract_json_object(raw_reply)
     if not used_grounding:
-        note_tag = "（註：本次由免費方案雲端初審完成，未啟用 Google Search 聯網外掛；如需深度多源交叉核實，可於本機第二大腦複核。）"
+        note_tag = f"（註：本次由免費雲端引擎 {engine_label} 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）"
         data["biases_and_limits"] = ((data.get("biases_and_limits") or "").strip() + " " + note_tag).strip()
 
     today = taipei_now().strftime("%Y-%m-%d")
