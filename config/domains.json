@@ -1,0 +1,100 @@
+{
+  "daily_target_min": 3,
+  "daily_target_max": 5,
+  "per_domain_candidates": 4,
+  "language": "zh-TW",
+  "timezone": "Asia/Taipei",
+  "domains": [
+    {
+      "id": "ai-tech",
+      "name": "AI 與科技",
+      "folder": "01_Knowledge/AI_Tech",
+      "keywords": [
+        "AI", "LLM", "Agent", "OpenAI", "Anthropic", "Google DeepMind", "Gemini",
+        "機器學習", "開源模型", "軟體工程", "晶片", "半導體", "自動化"
+      ],
+      "search_queries": [
+        "AI LLM agent breakthrough news today",
+        "AI 科技 重大新聞 模型 發布"
+      ],
+      "rss_feeds": [
+        { "name": "Hacker News (Best)", "url": "https://hnrss.org/best?count=15" },
+        { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" },
+        { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/" },
+        { "name": "OpenAI News", "url": "https://openai.com/news/rss.xml" }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "財經與投資",
+      "folder": "01_Knowledge/Finance",
+      "keywords": [
+        "總經", "聯準會", "Fed", "利率", "通膨", "財報", "ETF", "股市",
+        "債市", "資產配置", "估值", "台股", "美股", "風險控管"
+      ],
+      "search_queries": [
+        "global macro finance market news today",
+        "財經 總經 市場 重要趨勢"
+      ],
+      "rss_feeds": [
+        { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+        { "name": "MarketWatch Top Stories", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+        { "name": "CNBC Markets", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258" }
+      ]
+    },
+    {
+      "id": "psychology",
+      "name": "心理學與認知",
+      "folder": "01_Knowledge/Psychology",
+      "keywords": [
+        "認知偏誤", "決策心理", "行為經濟學", "習慣養成", "專注力",
+        "神經科學", "情緒調節", "記憶", "學習科學", "溝通心理"
+      ],
+      "search_queries": [
+        "cognitive psychology behavioral science research study",
+        "心理學 認知 決策 行為科學 新研究"
+      ],
+      "rss_feeds": [
+        { "name": "PsyPost", "url": "https://www.psypost.org/feed/" },
+        { "name": "ScienceDaily Mind & Brain", "url": "https://www.sciencedaily.com/rss/mind_brain.xml" },
+        { "name": "Farnam Street", "url": "https://fs.blog/feed/" }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "商業與產品",
+      "folder": "01_Knowledge/Business",
+      "keywords": [
+        "商業模式", "產品策略", "增長", "行銷", "護城河", "定價",
+        "創業", "SaaS", "平台策略", "組織管理", "競爭優勢"
+      ],
+      "search_queries": [
+        "product strategy business model tech analysis",
+        "商業模式 產品策略 企業案例 分析"
+      ],
+      "rss_feeds": [
+        { "name": "Stratechery", "url": "https://stratechery.com/feed/" },
+        { "name": "TechCrunch Startups", "url": "https://techcrunch.com/category/startups/feed/" },
+        { "name": "Lenny's Newsletter", "url": "https://www.lennysnewsletter.com/feed" }
+      ]
+    },
+    {
+      "id": "productivity",
+      "name": "生產力與系統思考",
+      "folder": "01_Knowledge/Productivity",
+      "keywords": [
+        "系統思考", "知識管理", "PKM", "工作流", "時間管理",
+        "自動化", "第二大腦", "深度工作", "筆記法", "思維模型"
+      ],
+      "search_queries": [
+        "systems thinking productivity workflow knowledge management",
+        "系統思考 生產力 工作流 知識管理 方法論"
+      ],
+      "rss_feeds": [
+        { "name": "Ness Labs", "url": "https://nesslabs.com/feed" },
+        { "name": "Cal Newport", "url": "https://calnewport.com/blog/feed/" },
+        { "name": "James Clear", "url": "https://jamesclear.com/feed" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# 第二大腦跨代理技能總表 (Skills Registry)
+
+> 最後同步時間：2026-12-19 11:25 UTC+08:00（由 `python scripts/sync_skills.py` 自動產生）
+> 所有技能皆採用開放 **Agent Skills (`SKILL.md`)** 標準，供 Antigravity、Claude Code、Cursor、Codex 等各類代理直接讀取。
+
+## 同步目標路徑
+- 工作區主目錄：`P:\第二大腦\.agents\skills`
+- 跨專案全域同步：`C:\Users\xkp88\.gemini\config\skills`
+
+## 已內化與作業技能清單
+
+| 技能名稱 | 類型 | 觸發與用途說明 | 工作區路徑 |
+| :--- | :---: | :--- | :--- |
+| `second-brain-workflow` | 核心作業 | Use this skill to operate the user's Second Brain (第二大腦) workflow in P:\第二大腦: daily active news collection across 5 domains, processing user-submitted links from GitHub Issues inbox or chat, web fact-checking & practicality analysis, ultra-concise summarization, building & publishing the responsive GitHub Pages website (mobile/desktop), and distilling high-value insights into reusable cross-agent skills. | [.agents/skills/second-brain-workflow/SKILL.md](./.agents/skills/second-brain-workflow/SKILL.md) |

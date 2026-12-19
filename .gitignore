@@ -1,0 +1,11 @@
+# Secrets & runtime state
+config/github.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS artifacts
+Thumbs.db
+.DS_Store
