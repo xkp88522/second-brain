@@ -48,6 +48,17 @@ def taipei_now() -> dt.datetime:
 
 
 def fetch_url_preview(url: str, max_chars: int = 3500) -> str:
+    # 針對 YouTube 連結優先呼叫官方免費 oEmbed 取得精確標題與頻道
+    if "youtube.com/watch" in url or "youtu.be/" in url:
+        try:
+            oembed_url = f"https://www.youtube.com/oembed?url={urllib.parse.quote(url, safe='')}&format=json"
+            req = urllib.request.Request(oembed_url, headers={"User-Agent": "SecondBrainCloud/1.0"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                info = json.loads(resp.read().decode("utf-8"))
+                return f"YouTube 影片標題：{info.get('title', '')}\n頻道作者：{info.get('author_name', '')}\n頻道網址：{info.get('author_url', '')}"
+        except Exception:
+            pass
+
     req = urllib.request.Request(
         url,
         headers={
@@ -81,21 +92,32 @@ def sanitize_slug(raw: str, fallback: str = "note") -> str:
     return (s[:48].strip("-")) or fallback
 
 
-def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict]]:
-    candidates_models = list(dict.fromkeys([model, "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"]))
+def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict], bool]:
+    candidates_models = list(
+        dict.fromkeys([model, "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash"])
+    )
+    # 先嘗試含 google_search 聯網查核；若免費方案對搜尋外掛額度為 0 (429/400/403)，自動降級為純免費文字模式
+    attempts: list[tuple[str, bool]] = []
+    for m in candidates_models:
+        attempts.append((m, True))
+        attempts.append((m, False))
+
     last_err: Exception | None = None
     data = None
+    used_grounding = False
 
-    for m in candidates_models:
+    for m, use_search in attempts:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
-        payload = {
+        payload: dict = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "tools": [{"google_search": {}}],
             "generationConfig": {
                 "temperature": 0.2,
                 "maxOutputTokens": 4096,
             },
         }
+        if use_search:
+            payload["tools"] = [{"google_search": {}}]
+
         req = urllib.request.Request(
             url,
             data=json.dumps(payload).encode("utf-8"),
@@ -108,18 +130,20 @@ def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict]]
         try:
             with urllib.request.urlopen(req, timeout=90) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-                print(f"[Info] 使用模型：{m}")
+                used_grounding = use_search
+                mode = "聯網查核" if use_search else "免費純文本初審"
+                print(f"[Info] 使用模型：{m}（模式：{mode}）")
                 break
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="replace")
-            last_err = RuntimeError(f"Gemini API ({m}) HTTP {e.code}: {err_body[:600]}")
-            if e.code == 404:
-                print(f"[警告] 模型 {m} 不可用（404），嘗試下一個備援模型…", file=sys.stderr)
+            last_err = RuntimeError(f"Gemini API ({m}, search={use_search}) HTTP {e.code}: {err_body[:500]}")
+            if e.code in (400, 403, 404, 429):
+                print(f"[警告] {m} (search={use_search}) 回傳 HTTP {e.code}，嘗試下一個備援組合…", file=sys.stderr)
                 continue
             raise last_err from e
 
     if data is None:
-        raise last_err or RuntimeError("所有 Gemini 模型皆呼叫失敗。")
+        raise last_err or RuntimeError("所有 Gemini 模型與備援模式皆呼叫失敗。")
 
     candidates = data.get("candidates") or []
     if not candidates:
@@ -139,7 +163,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict]]
                     "url": web["uri"].strip(),
                 }
             )
-    return text, grounding_sources
+    return text, grounding_sources, used_grounding
 
 
 def extract_json_object(text: str) -> dict:
@@ -574,8 +598,11 @@ def main() -> int:
     url_preview = fetch_url_preview(urls[0]) if urls else ""
 
     prompt = build_prompt(issue_title, issue_body, urls, url_preview)
-    raw_reply, grounding_sources = call_gemini(prompt, gemini_key, gemini_model)
+    raw_reply, grounding_sources, used_grounding = call_gemini(prompt, gemini_key, gemini_model)
     data = extract_json_object(raw_reply)
+    if not used_grounding:
+        note_tag = "（註：本次由免費方案雲端初審完成，未啟用 Google Search 聯網外掛；如需深度多源交叉核實，可於本機第二大腦複核。）"
+        data["biases_and_limits"] = ((data.get("biases_and_limits") or "").strip() + " " + note_tag).strip()
 
     today = taipei_now().strftime("%Y-%m-%d")
     note_type = (data.get("note_type") or "knowledge").strip().lower()
