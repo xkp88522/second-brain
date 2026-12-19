@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-20 01:53",
+    "built_at": "2026-12-20 01:58",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 5,
+    "knowledge": 6,
     "ideas": 1,
     "external": 1,
     "skills": 3
@@ -63,6 +63,28 @@ window.SECOND_BRAIN_DATA = {
       "summary": "使用者投遞之 Facebook 影音連結缺乏結構化內容與一手數據支持，經評估屬低實用性與存疑之社群雜訊，第二大腦僅作紀錄防雷，不予內化。",
       "path": "01_Knowledge/Uncategorized/2026-12-20_fb-short-video-link-evaluation.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>使用者投遞之 Facebook 影音連結缺乏結構化內容與一手數據支持，經評估屬低實用性與存疑之社群雜訊，第二大腦僅作紀錄防雷，不予內化。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>內容來源限制</strong>：連結指向 Facebook 隨機動態短片（Reels），未提供具體文字摘要、研究報告或官方說明。</li><li><strong>真實性與上下文缺失</strong>：缺乏可溯源的原始出處與第三方交叉查核，難以判定其核心論述的真偽。</li><li><strong>處理原則</strong>：依據第二大腦查核標準，此類無脈絡之社群雜訊歸為 C 級，不作深度技能提煉。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>C</code> — 僅為社群動態影音連結（Reels），缺乏文字脈絡、一手數據與獨立第三方證實。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.facebook.com/share/r/1MT6QVpvH8/?mibextid=wwXIfr\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook 平台原始連結</a> — 僅為前端播放頁面，未包含公開可檢索的文字與數據佐證。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：社群短片常有斷章取義、吸引點閱（Clickbait）或缺乏前後文之偏誤，不宜作為決策依據。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>Low</code> — 屬於一次性社群雜訊或未經查核的片段資訊，缺乏實質遷移價值或決策槓桿。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/Uncategorized/2026-12-20_facebook-short-video-unparseable.md",
+      "section": "knowledge",
+      "title": "Facebook 短影片分享連結無法直接解析",
+      "date": "2026-12-20",
+      "domain": "Uncategorized",
+      "domain_label": "跨領域／其他",
+      "credibility": "C",
+      "practicality": "Low",
+      "source_type": "passive-line",
+      "source_url": "https://www.facebook.com/share/v/19WZAmWsKi/?mibextid=wwXIfr",
+      "source_name": "Facebook",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Facebook",
+        "社群影音",
+        "未經證實"
+      ],
+      "summary": "使用者投遞之 Facebook 連結為社群短影片分享網址，因平台動態重新導向與反爬蟲限制，無法解析其核心知識內容，暫無法作為有效知識或技能內化。",
+      "path": "01_Knowledge/Uncategorized/2026-12-20_facebook-short-video-unparseable.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>使用者投遞之 Facebook 連結為社群短影片分享網址，因平台動態重新導向與反爬蟲限制，無法解析其核心知識內容，暫無法作為有效知識或技能內化。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>連結性質</strong>：指向 Facebook 平台的短影片分享短網址（share/v/...）。</li><li><strong>解析限制</strong>：社群軟體動態網頁內容包含大量前端動態載入與反向追蹤參數，無法自動抓取內文文字。</li><li><strong>後續建議</strong>：若需建檔為知識點，建議補充影片文字摘要、逐字稿或原始報導連結。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>C</code> — 投遞內容僅為 Facebook 動態短影片分享捷徑，無法取得實際影片內容、文字脈絡或一手原始出處。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.facebook.com/share/v/19WZAmWsKi/?mibextid=wwXIfr\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook Share Link</a> — 僅導向一般社群影音介面，缺乏具體公開之知識文本或科學數據。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：社群平台短網址具備時效性與動態轉址特性，且缺乏公開文字脈絡，不符合第二大腦嚴格的一手查核標準。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>Low</code> — 缺乏具體文本、數據或方法論，無法轉換為實際工作流或決策參考。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
     },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md",
