@@ -35,7 +35,7 @@
 | `LINE_CHANNEL_ACCESS_TOKEN` | 建議填 | 步驟 1 複製的 LINE Channel access token（用於分析完成後推播結果回 LINE） |
 | `LINE_USER_ID` | 建議填 | 你的 LINE User ID（在步驟 4 傳 `/id` 給官方帳號即可一秒取得，再回來補填） |
 
-> 若想更換 Gemini 模型（預設 `gemini-2.5-flash`），可在同一頁的 **Variables** 分頁新增 `GEMINI_MODEL`。
+> 若想更換 Gemini 模型（預設 `gemini-3.5-flash-lite`），可在同一頁的 **Variables** 分頁新增 `GEMINI_MODEL`。
 
 ---
 

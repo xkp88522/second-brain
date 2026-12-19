@@ -1,6 +1,6 @@
 # 第二大腦跨代理技能總表 (Skills Registry)
 
-> 最後同步時間：2026-12-19 11:59 UTC+08:00（由 `python scripts/sync_skills.py` 自動產生）
+> 最後同步時間：2026-12-19 13:51 UTC+08:00（由 `python scripts/sync_skills.py` 自動產生）
 > 所有技能皆採用開放 **Agent Skills (`SKILL.md`)** 標準，供 Antigravity、Claude Code、Cursor、Codex 等各類代理直接讀取。
 
 ## 同步目標路徑

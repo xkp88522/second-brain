@@ -1,6 +1,12 @@
 name = "second-brain-line-webhook"
 main = "worker.js"
-compatibility_date = "2026-01-01"
+compatibility_date = "2026-12-19"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
 
 [vars]
 GITHUB_REPO = "xkp88522/second-brain"

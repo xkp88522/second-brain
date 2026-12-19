@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-19 11:59",
+    "built_at": "2026-12-19 13:51",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },

@@ -82,30 +82,44 @@ def sanitize_slug(raw: str, fallback: str = "note") -> str:
 
 
 def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict]]:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    payload = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "tools": [{"google_search": {}}],
-        "generationConfig": {
-            "temperature": 0.2,
-            "maxOutputTokens": 4096,
-        },
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "x-goog-api-key": api_key,
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        err_body = e.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Gemini API HTTP {e.code}: {err_body[:600]}") from e
+    candidates_models = list(dict.fromkeys([model, "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"]))
+    last_err: Exception | None = None
+    data = None
+
+    for m in candidates_models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+        payload = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "tools": [{"google_search": {}}],
+            "generationConfig": {
+                "temperature": 0.2,
+                "maxOutputTokens": 4096,
+            },
+        }
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": api_key,
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                print(f"[Info] 使用模型：{m}")
+                break
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="replace")
+            last_err = RuntimeError(f"Gemini API ({m}) HTTP {e.code}: {err_body[:600]}")
+            if e.code == 404:
+                print(f"[警告] 模型 {m} 不可用（404），嘗試下一個備援模型…", file=sys.stderr)
+                continue
+            raise last_err from e
+
+    if data is None:
+        raise last_err or RuntimeError("所有 Gemini 模型皆呼叫失敗。")
 
     candidates = data.get("candidates") or []
     if not candidates:
@@ -520,7 +534,7 @@ def main() -> int:
         repo = json.loads(SITE_CFG_PATH.read_text(encoding="utf-8")).get("github_repo", "")
     gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    gemini_model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
+    gemini_model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 
     if not gemini_key:
         print("錯誤：缺少環境變數 GEMINI_API_KEY（請至 GitHub Repo Settings -> Secrets 新增）。", file=sys.stderr)
