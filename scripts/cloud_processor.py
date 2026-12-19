@@ -569,8 +569,8 @@ def main() -> int:
         print("錯誤：找不到要處理的 Issue。", file=sys.stderr)
         return 1
 
-    combined = f"{issue_title}\n{issue_body}".strip()
-    urls = list(dict.fromkeys(URL_RE.findall(combined)))
+    urls_raw = URL_RE.findall(issue_body) or URL_RE.findall(issue_title)
+    urls = list(dict.fromkeys(u.rstrip("….,;)") for u in urls_raw if not u.endswith("…")))
     url_preview = fetch_url_preview(urls[0]) if urls else ""
 
     prompt = build_prompt(issue_title, issue_body, urls, url_preview)

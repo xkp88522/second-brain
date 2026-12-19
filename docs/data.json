@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-19 13:51",
+    "built_at": "2026-12-19 13:55",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,13 +35,62 @@
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 1,
+    "knowledge": 4,
     "ideas": 1,
     "external": 1,
-    "skills": 2
+    "skills": 3
   },
   "digests": [],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md",
+      "section": "knowledge",
+      "title": "兩台電腦的 Claude 分工接力：隨身筆電派工 × 24 小時工廠機執行",
+      "date": "2026-12-19",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "B",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://www.youtube.com/watch?v=VSWF5vDsk40",
+      "source_name": "YouTube 實戰分享（VSWF5vDsk40）",
+      "distilled_to_skill": "sb-ai-agent-ops-playbook",
+      "tags": [
+        "Claude-Code",
+        "多機協作",
+        "自動化工作流",
+        "非同步派工",
+        "生產力"
+      ],
+      "summary": "實戰模式具高度參考價值：將 AI 工作流拆成「隨身筆電負責思考與開派工單」及「24 小時常駐主機負責背景執行」，可大幅釋放個人等待時間；惟實作須嚴格控管同步衝突、執行權限與遠端安全。",
+      "path": "01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>實戰模式具高度參考價值：將 AI 工作流拆成「隨身筆電負責思考與開派工單」及「24 小時常駐主機負責背景執行」，可大幅釋放個人等待時間；惟實作須嚴格控管同步衝突、執行權限與遠端安全。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>硬體角色解耦（想 vs. 做）</strong>：隨身筆電輕便但效能與續航有限，只負責發想、討論、決策與撰寫派工單；家中／辦公室 24 小時不休眠的主機（如 Mac mini 或桌機）當作「工廠機」，專職跑耗時研究、程式建置與自動化任務。</li><li><strong>以標準化派工單與共享倉庫接力</strong>：兩台機器透過 Git、檔案同步（如 Syncthing）或通訊頻道傳遞結構化派工單，由工廠機上的代理讀取共用的 Skills 與規則檔完成背景作業並回傳成果。</li><li><strong>與雲端無伺服器派工同構</strong>：若不想維護 24 小時實體主機，也能用「手機 LINE 派工 → GitHub Issues 派工單 → GitHub Actions 雲端執行 → 本機 Git 同步」達成同等非同步接力效果。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 核實原片內容及開發者社群近期廣泛採用的「本地常駐執行機（Always-on Runner）＋ 遠端派工」實務經驗，邏輯合理且可重現；屬創作者經驗分享，實際效益取決於任務可非同步化程度。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.youtube.com/watch?v=VSWF5vDsk40\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube 原片 — 一台 24 小時開著｜兩台電腦的 Claude 怎麼分工接力</a> — 核實「筆電負責想與派工、24H 工廠機負責做」以及派工單與實戰踩坑分享。</li><li><a href=\"https://www.anthropic.com/\" target=\"_blank\" rel=\"noopener noreferrer\">開發者社群 Claude Code 遠端／多機自動化案例</a> — 獨立佐證利用 Git、背景排程與遠端通訊觸發本地或雲端代理執行長任務已成為主流個人自動化模式。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：</li><li><strong>維運與安全風險</strong>：24 小時開機存在 Git 同步衝突、代理無人看守下誤刪檔案或無限重試燒額度風險，必須搭配最小權限白名單與 Draft-First／分支隔離機制。</li><li><strong>硬體門檻非必須</strong>：若任務偏輕量（如知識查核、摘要、靜態網頁發布），使用雲端免費額度（如 GitHub Actions）比養一台 24 小時電腦更省電且免維護。</li><li><strong>實用性評估</strong>：<code>High</code> — 「思考／決策端」與「非同步執行端」解耦是個人 AI 系統擴張的核心原則，已增量內化至 <code>sb-ai-agent-ops-playbook</code>。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：思考端（前端派工）與執行端（24H 常駐機或雲端 Actions）解耦架構，搭配結構化派工單、Git 同步與無人值守安全護欄。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-agent-ops-playbook/SKILL.md\">sb-ai-agent-ops-playbook</a>（已增量更新）</li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-19_nedctw-free-line-ai-customer-service.md",
+      "section": "knowledge",
+      "title": "張耐德（Ned）：30 分鐘免費自架開源 LINE AI 客服機器人（line-ai-cs）",
+      "date": "2026-12-19",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://nedc.tw/notes/line-ai-customer-service/",
+      "source_name": "張耐德 Ned（nedc.tw）",
+      "distilled_to_skill": "sb-line-ai-cs-design",
+      "tags": [
+        "LINE-Bot",
+        "AI客服",
+        "開源",
+        "Railway",
+        "Reply-API",
+        "轉真人機制"
+      ],
+      "summary": "開源與技術細節經交叉查核屬實：以單檔 Node.js＋Railway 部署 LINE AI 客服，嚴格限定僅依店家資料作答、走免費 Reply API 控費，並內建轉真人通知與 30 分鐘靜默機制，小店多可落在免費額度內。",
+      "path": "01_Knowledge/AI_Tech/2026-12-19_nedctw-free-line-ai-customer-service.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>開源與技術細節經交叉查核屬實：以單檔 Node.js＋Railway 部署 LINE AI 客服，嚴格限定僅依店家資料作答、走免費 Reply API 控費，並內建轉真人通知與 30 分鐘靜默機制，小店多可落在免費額度內。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>嚴格防幻覺邊界</strong>：系統提示詞明文限制只根據店家自行撰寫的 <code>SHOP_INFO</code> 作答，資料沒寫（如未列菜單或庫存）一律回覆不確定並引導找真人，杜絕 AI 亂報價引發客訴。</li><li><strong>閉環式轉真人設計</strong>：客人輸入「真人／專人」時，除回覆已通知外，立即透過 Push API 推播客人名稱與最後對話給店家，並對該客人自動靜默 30 分鐘讓真人接手，避免「說已通知卻沒人接」或機器人搶話。</li><li><strong>極致低成本結構</strong>：日常問答全走完全免費、不計則數的 LINE Reply API，僅轉真人通知才消耗每月 Push 額度；無資料庫設計降低隱私風險，搭配 Railway 閒置休眠與 Gemini 免費額度，小店幾乎零成本。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 作者公開 MIT 開源碼（<code>github.com/nedctw/line-ai-cs</code>）與 2026-12-16 實測紀錄，且 LINE Reply/Push 計費規則與 Railway 計費／休眠機制皆獲官方與獨立資料交叉證實。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://nedc.tw/notes/line-ai-customer-service/\" target=\"_blank\" rel=\"noopener noreferrer\">張耐德原文筆記 — 免費自己架 LINE AI 客服機器人</a> — 核實開源專案、防幻覺實測、30 分鐘靜默機制與完整環境變數步驟。</li><li><a href=\"https://developers.line.biz/\" target=\"_blank\" rel=\"noopener noreferrer\">LINE Messaging API 官方與開發者文件</a> — 證實透過 <code>replyToken</code> 回覆訊息完全免費且不計入每月額度，主動 Push Message 才計入官方帳號方案額度。</li><li><a href=\"https://railway.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Railway 官方定價與休眠機制</a> — 證實按秒計費與免費額度／閒置休眠特性，輕量無狀態 Node.js 服務可維持低用量。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：</li><li><strong>推薦連結揭露</strong>：文中 Railway 連結為作者推薦碼（作者已透明標註）。</li><li><strong>免費額度會變動</strong>：Railway 試用／免費方案與 Gemini 免費額度政策可能隨時間調整，高流量商家仍需評估付費成本與 Railway 冷啟動延遲。</li><li><strong>無資料庫限制</strong>：不存長期對話記憶，較適合常見問答型小店，不適合需查即時庫存或訂單系統的大型電商。</li><li><strong>實用性評估</strong>：<code>High</code> — 其中的「知識邊界防幻覺、轉真人＋靜默窗口、Reply 優先控費、單用戶限流」是實作商用 LINE AI 客服的黃金設計模式，可直接抽象成通用技能。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：Grounded-Only 嚴格知識邊界、轉真人通知＋靜默接管窗口、Reply-First 零費用架構、單用戶防暴衝限流。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-line-ai-cs-design/SKILL.md\">sb-line-ai-cs-design</a></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md",
       "section": "knowledge",
@@ -66,6 +115,31 @@
       "summary": "原片與方法論查核屬實：導入 AI Agent 應依「收件匣→交付→行銷→銷售」順序、先草稿後人工回饋迭代，並把記憶留在自有檔案；惟「99% 交給 AI、年收 120 萬美元」屬未審計口述案例，不可直接照搬。",
       "path": "01_Knowledge/AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>原片與方法論查核屬實：導入 AI Agent 應依「收件匣→交付→行銷→銷售」順序、先草稿後人工回饋迭代，並把記憶留在自有檔案；惟「99% 交給 AI、年收 120 萬美元」屬未審計口述案例，不可直接照搬。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>先找真實「偏頭痛」再做 Agent</strong>：先鎖定對方願付費解決的高痛點問題（以請教建議代替硬推銷），把工具建置排在需求驗證之後。</li><li><strong>導入順序決定成敗（Replacement Ladder）</strong>：多數人錯在先做行銷導致接單爆掉；正確順序應為 <strong>收件匣與行事曆（拿回時間）→ 客戶交付（穩定口碑）→ 行銷名單 → 銷售輔助</strong>。</li><li><strong>穩定 Agent 的四要素與資料主權</strong>：每個 Agent 必須具備 <strong>自有資料、明確藍圖（SOP）、排程、回報機制</strong>，從「只寫草稿＋比對人工修改差異更新規則」起步，且所有記憶與規則須存在自有系統而非綁定單一模型。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 原片來源確實存在且操作方法論獲主流 AI 工程指南交叉佐證；但營收案例為單方口述未經審計，二手中文摘要亦帶有課程導流性質。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.youtube.com/watch?v=YD8uRumP8cM\" target=\"_blank\" rel=\"noopener noreferrer\">Dan Martell — How to Build a 1-Person Business with AI Agents (YouTube)</a> — 證實原片確實提出 Replacement Ladder（收件匣→交付→行銷→銷售）、郵件草擬、交付訪談拆 SOP 與客服 FAQ 自動化等架構。</li><li><a href=\"https://www.anthropic.com/engineering/building-effective-agents\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic — Building Effective Agents</a> — 獨立工程佐證：生產環境中最可靠的模式正是明確工作流（Workflows）、Human-in-the-Loop 審核閘門（Approval Gates / Draft-First）以及透過回饋迭代的 Evaluator-Optimizer 循環，而非一開始就追求全自動代理。</li><li><a href=\"https://www.danmartell.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Dan Martell 官方網站</a> — 確認作者為連續創業家、《Buy Back Your Time》作者與 Martell Ventures 創辦人，其「20 人 160 萬美元 vs. 1 人＋2 兼職 120 萬美元」為個人演講中引用的投資組合案例。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：</li><li><strong>營收與比例未經審計</strong>：「99% 工作交給 AI、年收 120 萬美元」未揭露具體公司名稱、毛利結構與原有品牌流量優勢，存在明顯倖存者偏差與行銷誇飾。</li><li><strong>二手內容具商業導流</strong>：中文摘要結尾導流至「AI Agent 自學網」與學員變現方案，須區分實務方法論與課程行銷敘事。</li><li><strong>法規合規盲點</strong>：文中提及用 AI 語音代理撥打開發電話（Cold Calling），在美國受 FCC TCPA 嚴格限制、在台灣亦涉《個資法》與電信規範，切勿未經合規評估直接複製。</li><li><strong>實用性評估</strong>：<code>High</code> — 去除誇飾數據後，其中的「四要素設計規格」、「導入順序」、「草稿差異學習循環」與「模型無關的本地記憶架構」可直接應用於個人工作流與企業自動化導入。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：</li><li>AI Agent 4 要素定義模板（Data / Blueprint / Schedule / Reporting）</li><li>導入優先順序（Inbox → Delivery → Marketing → Sales）</li><li>Draft-First 差異學習循環（Human-in-the-Loop Approval Gate + Diff-to-Rule Update）</li><li>訪談式 SOP 萃取法（一次問一題拆解交付流程）</li><li>模型無關自有記憶原則（Model-Agnostic Shared Brain）</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-agent-ops-playbook/SKILL.md\">sb-ai-agent-ops-playbook</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-19_antigravity-google-flow-muse-ai-drama.md",
+      "section": "knowledge",
+      "title": "Antigravity 串接 Google Flow 與 Muse 無限畫布：可視化 AI 短劇工作流",
+      "date": "2026-12-19",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "B",
+      "practicality": "Medium",
+      "source_type": "passive-line",
+      "source_url": "https://www.youtube.com/watch?v=1c2HKgm8g3E",
+      "source_name": "YouTube 創作者實測影片（1c2HKgm8g3E）",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Antigravity",
+        "Google-Flow",
+        "Muse",
+        "無限畫布",
+        "AI短劇",
+        "多媒體工作流"
+      ],
+      "summary": "影片與工具鏈整合方向屬實：以無限畫布結合 Antigravity、Google Flow 與 Muse，將劇本拆解、角色三視圖鎖定與分鏡生片收斂在同一介面；惟「零成本」屬標題誇飾，實務仍受免費配額與抽卡重算成本限制。",
+      "path": "01_Knowledge/AI_Tech/2026-12-19_antigravity-google-flow-muse-ai-drama.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>影片與工具鏈整合方向屬實：以無限畫布結合 Antigravity、Google Flow 與 Muse，將劇本拆解、角色三視圖鎖定與分鏡生片收斂在同一介面；惟「零成本」屬標題誇飾，實務仍受免費配額與抽卡重算成本限制。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>無限畫布解決多頁切換痛點</strong>：將劇本拆解、角色設定、分鏡故事板與影片生成節點放在同一張可視化畫布，取代傳統在十幾個分頁間手動複製貼上。</li><li><strong>資產先行鎖定一致性</strong>：先用 Google Flow 產出主角三視圖與固定場景（冷暖雙場景等）鎖定視覺資產，再批量生成各鏡頭首幀，降低 AI 短劇「換鏡變臉」機率。</li><li><strong>多引擎調度與自動回填</strong>：透過 Antigravity 作為控制中枢（結合 MCP／瀏覽器自動化），依鏡頭需求切換呼叫 Google Flow 或 Muse 生成動態片段並回填至對應分鏡槽位。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 核實原片存在，且 Antigravity、Google Flow（Veo／Nano Banana 視覺工具）與 MCP 自動化工具鏈均屬 2026 年真實技術生態；惟影片屬單一創作者展示，缺乏客觀良率與總耗時量化評測。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.youtube.com/watch?v=1c2HKgm8g3E\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube 原片 — Antigravity 把 Google Flow 和 Muse 接入無限畫布</a> — 核實核心流程為劇本拆解、角色／場景資產鎖定、批量分鏡與 Flow/Muse 影片生成。</li><li><a href=\"https://www.google.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Google Flow 與 Antigravity 生態公開報導</a> — 佐證 Google Flow 支援角色／聲音資產管理與首尾幀圖生影片，Antigravity 支援 MCP 與瀏覽器控制工作流。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：</li><li><strong>「零成本」標題誇飾</strong>：免費額度僅夠小規模測試，實際製作完整多集短劇在重抽鏡頭（抽卡）、高解析影片算力與人工微調剪輯上仍有明顯時間與配額成本。</li><li><strong>工具鏈耦合度高</strong>：依賴多套快速變動的雲端介面與瀏覽器連動，平台介面改版即可能導致自動化腳本失效。</li><li><strong>實用性評估</strong>：<code>Medium</code> — 對影音／短劇創作者具備良好的流程設計參考價值（特別是「先鎖三視圖與首幀再批次生片」的資產思維），但非通用日常工作流。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>對應技能</strong>：無（屬特定影音工具鏈工作流，先歸檔作創意參考）。</li></ul>"
     }
   ],
   "ideas": [
@@ -118,7 +192,17 @@
       "kind": "知識內化",
       "summary": "Use this skill when designing, auditing, or rolling out practical AI Agent workflows for solo operators or small teams: prioritizing which business process to automate first, defining an agent's data/blueprint/schedule/reporting spec, implementing Draft-First human-in-the-loop learning loops, or designing model-agnostic shared memory architectures.",
       "path": ".agents/skills/sb-ai-agent-ops-playbook/SKILL.md",
-      "html": "<blockquote>來源：由第二大腦綜合 Dan Martell《How to Build a 1-Person Business with AI Agents》實務框架與 Anthropic《Building Effective Agents》工程指南交叉查核後內化。<br>最後更新：2026-12-19</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>規劃個人或小型團隊的 AI Agent 自動化藍圖，決定「先做哪一個 Agent」。</li><li>撰寫單一 AI Agent 的規格書、工作流與安全審核機制。</li><li>將隱性個人經驗（回信風格、客戶交付流程）萃取為 AI 可執行的 SOP。</li><li>避免工具鎖定（Vendor Lock-in），建立跨模型通用的記憶與知識底座。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 導入優先順序（Replacement Ladder）</h3>\n<p>切忌在接單能力未穩前先做行銷自動化，應按瓶頸順序逐步推進：</p>\n<ol><li><strong>收件匣與行事曆（Inbox &amp; Admin）</strong>：先自動化郵件分類、草擬與排程，立即釋放決策者的核心專注時間。</li><li><strong>客戶交付（Delivery &amp; Onboarding）</strong>：自動化歡迎信、需求收集、專案建檔與 FAQ，確保客戶付款後最短時間取得首個成果。</li><li><strong>行銷名單與內容（Marketing）</strong>：每日自動蒐集名單或從實戰問題提煉內容主題，由人工檢核品質。</li><li><strong>銷售輔助（Sales）</strong>：協助資格初篩、背景調查與演練，高價值成交保留給真人（<strong>注意</strong>：涉外呼／語音開發須先確認當地電信與個資法規）。</li></ol>\n<h3>2. 單一職責 Agent 四要素規格（4-Pillar Spec）</h3>\n<p>遵循「一個 Agent 只做好一件事（Narrow Scope）」，上線前必須明確定義四項要件：</p>\n<ol><li><strong>資料（Data）</strong>：專屬一手語料（歷史信件、通話紀錄、範本、客戶偏好），而非泛用提示詞。</li><li><strong>藍圖（Blueprint / Workflow）</strong>：明確觸發條件、執行步驟與可驗證的完成定義（Definition of Done）。</li><li><strong>排程（Schedule）</strong>：固定頻率或事件驅動（例如每日固定時段批次處理），而非全時無約束空轉。</li><li><strong>回報（Reporting）</strong>：產出精簡摘要清單（已完成／待人工審核／異常卡點），讓操作者能快速介入修正。</li></ol>\n<h3>3. Draft-First 差異學習循環（Human-in-the-Loop）</h3>\n<p>對高風險或主觀性強的任務（對外發信、財務、發布內容），必須採用審核閘門（Approval Gate）：</p>\n<ol><li><strong>階段一（純草稿）</strong>：Agent 只產出草稿，嚴禁直接送出。</li><li><strong>階段二（差異回饋）</strong>：操作者修改並寄出後，定期讓 Agent 比對「Agent 原稿 vs. 人工最終版」的差異。</li><li><strong>階段三（規則沉澱）</strong>：將差異歸納為明確規則寫入該 Agent 的設定／規範檔，穩定後再逐步提高自動化權限。</li></ol>\n<h3>4. 訪談式 SOP 萃取法（Interview-to-SOP）</h3>\n<p>當使用者說不出完整作業流程時，採「一次問一題」反向訪談：</p>\n<ul><li>依時間軸逐題追問：「從事件觸發到交付第一個成果，中間每個動作是什麼？」</li><li>將回答整理成步驟清單，並明確標記每個步驟屬於 <strong>「必須真人判斷」</strong> 或 <strong>「可交由自動化執行」</strong>。</li></ul>\n<h3>5. 資料與記憶主權（Model-Agnostic Shared Brain）</h3>\n<ul><li>所有規則、範本、客戶洞察與回饋紀錄必須以純文字／Markdown 結構化存放在自有目錄（如知識庫與技能檔），不可鎖死在單一 AI 平台的私有記憶中。</li><li>讓不同職能的 Agent 讀寫同一個共享知識底座（例如：銷售／客服紀錄的常見疑慮 → 直接供給行銷／內容 Agent 作為選題輸入）。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已先確認要解決的具體高痛點，而非為了用 AI 而找題目。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>新 Agent 範圍限縮在單一職能，且已明列 Data / Blueprint / Schedule / Reporting 四要素。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>涉及對外溝通、金流或不可逆操作時，已預設 Draft-First 人工審核閘門。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>記憶、範本與規則存放於模型無關的自有檔案，未來更換模型無須重訓。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若涉及冷開發或語音外呼，已確認符合當地《個資法》與電信合規規範。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>先做行銷再補交付</strong>：流量進來卻缺乏交付 SOP，反而放大客訴與退款。</li><li><strong>盲信「99% 全自動」口述案例</strong>：忽略人工審核、例外處理與既有人脈／品牌紅利，過度自動化容易導致災難性錯誤。</li><li><strong>一個萬能 Agent 包山包海</strong>：脈絡過長且指令衝突，穩定度遠低於多個單一職責的工作流協作。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+      "html": "<blockquote>來源：由第二大腦綜合 Dan Martell《How to Build a 1-Person Business with AI Agents》實務框架與 Anthropic《Building Effective Agents》工程指南交叉查核後內化。<br>最後更新：2026-12-19</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>規劃個人或小型團隊的 AI Agent 自動化藍圖，決定「先做哪一個 Agent」。</li><li>撰寫單一 AI Agent 的規格書、工作流與安全審核機制。</li><li>將隱性個人經驗（回信風格、客戶交付流程）萃取為 AI 可執行的 SOP。</li><li>避免工具鎖定（Vendor Lock-in），建立跨模型通用的記憶與知識底座。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 導入優先順序（Replacement Ladder）</h3>\n<p>切忌在接單能力未穩前先做行銷自動化，應按瓶頸順序逐步推進：</p>\n<ol><li><strong>收件匣與行事曆（Inbox &amp; Admin）</strong>：先自動化郵件分類、草擬與排程，立即釋放決策者的核心專注時間。</li><li><strong>客戶交付（Delivery &amp; Onboarding）</strong>：自動化歡迎信、需求收集、專案建檔與 FAQ，確保客戶付款後最短時間取得首個成果。</li><li><strong>行銷名單與內容（Marketing）</strong>：每日自動蒐集名單或從實戰問題提煉內容主題，由人工檢核品質。</li><li><strong>銷售輔助（Sales）</strong>：協助資格初篩、背景調查與演練，高價值成交保留給真人（<strong>注意</strong>：涉外呼／語音開發須先確認當地電信與個資法規）。</li></ol>\n<h3>2. 單一職責 Agent 四要素規格（4-Pillar Spec）</h3>\n<p>遵循「一個 Agent 只做好一件事（Narrow Scope）」，上線前必須明確定義四項要件：</p>\n<ol><li><strong>資料（Data）</strong>：專屬一手語料（歷史信件、通話紀錄、範本、客戶偏好），而非泛用提示詞。</li><li><strong>藍圖（Blueprint / Workflow）</strong>：明確觸發條件、執行步驟與可驗證的完成定義（Definition of Done）。</li><li><strong>排程（Schedule）</strong>：固定頻率或事件驅動（例如每日固定時段批次處理），而非全時無約束空轉。</li><li><strong>回報（Reporting）</strong>：產出精簡摘要清單（已完成／待人工審核／異常卡點），讓操作者能快速介入修正。</li></ol>\n<h3>3. Draft-First 差異學習循環（Human-in-the-Loop）</h3>\n<p>對高風險或主觀性強的任務（對外發信、財務、發布內容），必須採用審核閘門（Approval Gate）：</p>\n<ol><li><strong>階段一（純草稿）</strong>：Agent 只產出草稿，嚴禁直接送出。</li><li><strong>階段二（差異回饋）</strong>：操作者修改並寄出後，定期讓 Agent 比對「Agent 原稿 vs. 人工最終版」的差異。</li><li><strong>階段三（規則沉澱）</strong>：將差異歸納為明確規則寫入該 Agent 的設定／規範檔，穩定後再逐步提高自動化權限。</li></ol>\n<h3>4. 訪談式 SOP 萃取法（Interview-to-SOP）</h3>\n<p>當使用者說不出完整作業流程時，採「一次問一題」反向訪談：</p>\n<ul><li>依時間軸逐題追問：「從事件觸發到交付第一個成果，中間每個動作是什麼？」</li><li>將回答整理成步驟清單，並明確標記每個步驟屬於 <strong>「必須真人判斷」</strong> 或 <strong>「可交由自動化執行」</strong>。</li></ul>\n<h3>5. 資料與記憶主權（Model-Agnostic Shared Brain）</h3>\n<ul><li>所有規則、範本、客戶洞察與回饋紀錄必須以純文字／Markdown 結構化存放在自有目錄（如知識庫與技能檔），不可鎖死在單一 AI 平台的私有記憶中。</li><li>讓不同職能的 Agent 讀寫同一個共享知識底座（例如：銷售／客服紀錄的常見疑慮 → 直接供給行銷／內容 Agent 作為選題輸入）。</li></ul>\n<h3>6. 思考端與執行端解耦（Async Relay Architecture）</h3>\n<ul><li>將個人工作流拆成 <strong>前端派工機（手機／隨身筆電：負責思考、決策、開派工單）</strong> 與 <strong>後端執行機（24 小時常駐主機或雲端 GitHub Actions：負責背景跑耗時分析、建置與發布）</strong>。</li><li>兩端透過結構化派工單（如 GitHub Issues）與 Git 同步接力，並在執行端強制套用 <code>git pull --rebase</code>、最小權限白名單與防重複封存機制，避免無人值守時的同步衝突或誤操作。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已先確認要解決的具體高痛點，而非為了用 AI 而找題目。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>新 Agent 範圍限縮在單一職能，且已明列 Data / Blueprint / Schedule / Reporting 四要素。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>涉及對外溝通、金流或不可逆操作時，已預設 Draft-First 人工審核閘門。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>記憶、範本與規則存放於模型無關的自有檔案，未來更換模型無須重訓。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若涉及冷開發或語音外呼，已確認符合當地《個資法》與電信合規規範。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>先做行銷再補交付</strong>：流量進來卻缺乏交付 SOP，反而放大客訴與退款。</li><li><strong>盲信「99% 全自動」口述案例</strong>：忽略人工審核、例外處理與既有人脈／品牌紅利，過度自動化容易導致災難性錯誤。</li><li><strong>一個萬能 Agent 包山包海</strong>：脈絡過長且指令衝突，穩定度遠低於多個單一職責的工作流協作。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+    },
+    {
+      "id": "skill-sb-line-ai-cs-design",
+      "section": "skills",
+      "name": "sb-line-ai-cs-design",
+      "title": "sb-line-ai-cs-design",
+      "kind": "知識內化",
+      "summary": "Use this skill when designing, reviewing, or deploying a low-cost LINE Official Account AI customer service bot or Messaging API automation: enforcing strict knowledge-base grounding to prevent hallucinations, implementing human handoff with cooldown windows, minimizing LINE message fees via Reply-First architecture, and adding anti-abuse rate limits.",
+      "path": ".agents/skills/sb-line-ai-cs-design/SKILL.md",
+      "html": "<blockquote>來源：由第二大腦交叉查核開源實作 <code>nedctw/line-ai-cs</code>、LINE Messaging API 計費規範與輕量雲端託管實務後內化（可信度 <code>A</code>｜實用度 <code>High</code>）。<br>最後更新：2026-12-19</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>為小店、工作室、診所或個人品牌設計 LINE 官方帳號 AI 自動回覆客服。</li><li>審查 LINE Messaging API 機器人架構，降低月費成本與 AI 幻覺客訴風險。</li><li>設計「AI 自動回覆」與「真人客服接手」之間的交接流程。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 嚴格知識邊界（Grounded-Only 防幻覺）</h3>\n<ul><li>在 System Prompt 中寫死「<strong>僅能根據提供的店家資料（<code>SHOP_INFO</code>）作答</strong>」。</li><li>凡資料未明確記載的價格、庫存、預約名額、客製規則，<strong>禁止臆測回答「有」或「沒有」</strong>，必須統一回覆不確定並引導轉接真人。</li></ul>\n<h3>2. 閉環式轉真人與靜默接管窗口（Human Handoff + Cooldown）</h3>\n<ul><li>觸發條件：客人輸入關鍵字（如「真人」「專人」「客服」）或 AI 判斷超出知識邊界。</li><li>必須同時執行三個動作，缺一不可：</li></ul>\n<ol><li>用免費 Reply API 回覆客人「已通知專人協助」。</li><li>用 Push API 主動推播一則通知給店家本人（附<strong>客人顯示名稱＋最後幾句對話</strong>）。</li><li>啟動<strong>靜默窗口（建議 30 分鐘）</strong>：期間機器人不再回覆該客人，讓真人於 LINE 後台順暢接手不搶話。</li></ol>\n<h3>3. Reply-First 零費用控費架構</h3>\n<ul><li><strong>Reply Message（使用 <code>replyToken</code>）完全免費且不計入每月額度</strong>：所有常規一問一答、指令回覆皆應走 Reply API。</li><li><strong>Push Message 計入每月免費／付費額度</strong>：僅保留給真正需要主動觸發的通知（例如轉真人告警、非同步長任務完成回報）。</li><li>關閉 LINE 官方帳號內建的「自動回應訊息」，開啟「聊天」模式以利真人隨時介入。</li></ul>\n<h3>4. 輕量無狀態與防暴衝護欄</h3>\n<ul><li>單純 FAQ 客服可採無資料庫架構（不保存客人歷史對話），大幅降低個資風險與託管費用。</li><li>必備安全機制：驗證 <code>X-Line-Signature</code>（HMAC-SHA256）、加上單用戶頻率限制（例如每 10 分鐘上限 20 則），防止惡意洗訊息燒爆 AI API 額度。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>System Prompt 已明文禁止臆測資料外的價格、庫存與承諾。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>轉真人流程包含「回覆客人 ＋ 推播通知店家 ＋ 靜默 30 分鐘」完整閉環。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>常規回覆全部使用 <code>replyToken</code>（Reply API），不浪費 Push 額度。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已驗證 <code>X-Line-Signature</code> 簽章，並設定單用戶請求頻率上限。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>LINE Official Account Manager 已關閉內建「自動回應訊息」並開啟「聊天」。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>假轉真人</strong>：只回客人「已幫您轉接專人」卻沒有推播通知店家，造成客人乾等，體驗比沒有 AI 更糟。</li><li><strong>機器人搶話</strong>：真人已接手對話，機器人仍持續插嘴回覆，必須靠靜默窗口隔離。</li><li><strong>把常規回覆寫成 Push API</strong>：很快耗盡每月免費 200 則額度，平白產生訊息帳單。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-second-brain-workflow",

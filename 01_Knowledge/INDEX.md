@@ -3,12 +3,15 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：1
-- 領域分布：AI_Tech: 1
-- 可信度分布：B: 1
+- 總條目數：4
+- 領域分布：AI_Tech: 3｜Productivity: 1
+- 可信度分布：A: 1｜B: 3
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-19 | Productivity | 兩台電腦的 Claude 分工接力：隨身筆電派工 × 24 小時工廠機執行 | B | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-19_two-computer-claude-relay-workflow.md](./Productivity/2026-12-19_two-computer-claude-relay-workflow.md) |
+| 2026-12-19 | AI_Tech | 張耐德（Ned）：30 分鐘免費自架開源 LINE AI 客服機器人（line-ai-cs） | A | High | passive-line | sb-line-ai-cs-design | [2026-12-19_nedctw-free-line-ai-customer-service.md](./AI_Tech/2026-12-19_nedctw-free-line-ai-customer-service.md) |
 | 2026-12-19 | AI_Tech | Dan Martell：用 AI Agent 打造一人公司的實戰順序與四要素 | B | High | passive-github-issue | sb-ai-agent-ops-playbook | [2026-12-19_dan-martell-ai-agent-one-person-company.md](./AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md) |
+| 2026-12-19 | AI_Tech | Antigravity 串接 Google Flow 與 Muse 無限畫布：可視化 AI 短劇工作流 | B | Medium | passive-line | - | [2026-12-19_antigravity-google-flow-muse-ai-drama.md](./AI_Tech/2026-12-19_antigravity-google-flow-muse-ai-drama.md) |

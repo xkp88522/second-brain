@@ -2,6 +2,7 @@
 
 ## 本地查核筆記
 - [2026-12-19_dan-martell-ai-agent-one-person-company.md](../../../01_Knowledge/AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md)（可信度：`B`｜實用度：`High`）
+- [2026-12-19_two-computer-claude-relay-workflow.md](../../../01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md)（可信度：`B`｜實用度：`High`）
 
 ## 外部權威與一手來源
 1. **Anthropic Engineering — Building Effective Agents**

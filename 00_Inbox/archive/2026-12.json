@@ -9,5 +9,50 @@
     "urls": [],
     "status": "done",
     "processed_at": "2026-12-19T11:31:47+08:00"
+  },
+  {
+    "id": "gh-4",
+    "issue_number": 4,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/4",
+    "received_at": "2026-12-19T05:45:49Z",
+    "source": "github-issue",
+    "text": "[投遞] https://www.youtube.com/watch?v=VSWF5vDsk4…\n文章連結：\nhttps://www.youtube.com/watch?v=VSWF5vDsk40\n\n投遞內容（來自 LINE）：\nhttps://www.youtube.com/watch?v=VSWF5vDsk40",
+    "urls": [
+      "https://www.youtube.com/watch?v=VSWF5vDsk4…",
+      "https://www.youtube.com/watch?v=VSWF5vDsk40",
+      "https://www.youtube.com/watch?v=VSWF5vDsk40"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-19T13:54:57+08:00"
+  },
+  {
+    "id": "gh-3",
+    "issue_number": 3,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/3",
+    "received_at": "2026-12-19T05:45:43Z",
+    "source": "github-issue",
+    "text": "[投遞] https://www.youtube.com/watch?v=1c2HKgm8g3…\n文章連結：\nhttps://www.youtube.com/watch?v=1c2HKgm8g3E\n\n投遞內容（來自 LINE）：\nhttps://www.youtube.com/watch?v=1c2HKgm8g3E",
+    "urls": [
+      "https://www.youtube.com/watch?v=1c2HKgm8g3…",
+      "https://www.youtube.com/watch?v=1c2HKgm8g3E",
+      "https://www.youtube.com/watch?v=1c2HKgm8g3E"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-19T13:54:57+08:00"
+  },
+  {
+    "id": "gh-2",
+    "issue_number": 2,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/2",
+    "received_at": "2026-12-19T04:30:58Z",
+    "source": "github-issue",
+    "text": "[投遞] https://nedc.tw/notes/line-ai-customer-ser…\n文章連結：\nhttps://nedc.tw/notes/line-ai-customer-service/?fbclid=IwZnRzaAWPvF1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUO6Ah0OXGEHOJMsQc98Vsqn4MQMTXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8nRa3Re5rt6mxVHndOJrfyvlNZ5U5b505avK6FTVnW4mJuXcD_L379krVBLA_aem_QEziL4Tx-5qcuXvm2DCzAA\n\n投遞內容（來自 LINE）：\nhttps://nedc.tw/notes/line-ai-customer-service/?fbclid=IwZnRzaAWPvF1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUO6Ah0OXGEHOJMsQc98Vsqn4MQMTXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8nRa3Re5rt6mxVHndOJrfyvlNZ5U5b505avK6FTVnW4mJuXcD_L379krVBLA_aem_QEziL4Tx-5qcuXvm2DCzAA",
+    "urls": [
+      "https://nedc.tw/notes/line-ai-customer-ser…",
+      "https://nedc.tw/notes/line-ai-customer-service/?fbclid=IwZnRzaAWPvF1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUO6Ah0OXGEHOJMsQc98Vsqn4MQMTXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8nRa3Re5rt6mxVHndOJrfyvlNZ5U5b505avK6FTVnW4mJuXcD_L379krVBLA_aem_QEziL4Tx-5qcuXvm2DCzAA",
+      "https://nedc.tw/notes/line-ai-customer-service/?fbclid=IwZnRzaAWPvF1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUUO6Ah0OXGEHOJMsQc98Vsqn4MQMTXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8nRa3Re5rt6mxVHndOJrfyvlNZ5U5b505avK6FTVnW4mJuXcD_L379krVBLA_aem_QEziL4Tx-5qcuXvm2DCzAA"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-19T13:54:57+08:00"
   }
 ]
