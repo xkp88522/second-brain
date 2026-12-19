@@ -41,6 +41,12 @@ def main() -> int:
     parser.add_argument("--message", help="自訂 git commit 訊息")
     args = parser.parse_args()
 
+    # 若已綁定遠端且允許連線，先拉回雲端（如 LINE -> GitHub Actions）新增的筆記與技能，避免推送衝突
+    if not args.no_push and has_git_remote():
+        pull_res = run_step(["git", "pull", "--rebase", "--autostash", "origin", "main"])
+        if pull_res.returncode != 0 and "couldn't find remote ref" not in (pull_res.stderr or "").lower():
+            print(f"[提醒] git pull --rebase 略過：{pull_res.stderr.strip()}", file=sys.stderr)
+
     for script in ("update_index.py", "sync_skills.py", "build_site.py"):
         res = run_step([sys.executable, str(SCRIPTS / script)])
         if res.stdout.strip():

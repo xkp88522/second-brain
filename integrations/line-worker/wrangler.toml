@@ -1,0 +1,14 @@
+name = "second-brain-line-webhook"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+GITHUB_REPO = "xkp88522/second-brain"
+SITE_URL = "https://xkp88522.github.io/second-brain/"
+INBOX_LABEL = "inbox"
+
+# 以下敏感資訊請使用 `wrangler secret put <NAME>` 或於 Cloudflare 網頁後台 Secrets 設定（勿寫入此檔）：
+# - LINE_CHANNEL_SECRET
+# - LINE_CHANNEL_ACCESS_TOKEN
+# - GITHUB_TOKEN
+# - ALLOWED_LINE_USER_IDS

@@ -48,12 +48,12 @@ P:\第二大腦\
 
 ---
 
-## 步驟二：手機／電腦隨時丟連結給我（零伺服器 GitHub Issues 收件匣）
+## 步驟二：手機／電腦隨時丟連結給我（LINE 官方帳號全自動 ＋ 網頁投遞）
 
-網頁右上角內建 **「＋ 投遞連結」** 按鈕：
-- 綁定 GitHub Repo 後，在手機或電腦點一下就會開啟預填好 `inbox` 標籤的新增 Issue 畫面，貼上網址送出即可。
-- 每日 21:00 排程（或你手動叫我執行時）會自動透過 `scripts/github_inbox.py pull` 拉取這些連結、上網查核、歸檔並更新網頁！
-- 當然，你也可以直接把連結或想法貼在對話視窗丟給我，一樣會幫你整理並即時更新網頁。
+支援兩種零伺服器投遞方式，通通會寫入 GitHub Issues 並由 GitHub Actions 雲端呼叫 Gemini 聯網查核、約 1 分鐘內自動上線網頁：
+1. **官方 LINE 傳訊息（最推薦）**：透過 Cloudflare Worker 串接你的官方 LINE，傳網址或文字即可秒回確認，分析完成後再自動 LINE 回報極簡結論與卡片連結！詳細 4 步驟設定請見 [`integrations/line-worker/README.md`](./integrations/line-worker/README.md)。
+2. **網頁按鈕投遞**：點擊網頁右上角 **「＋ 投遞連結」** 開啟預填 `inbox` 的 GitHub Issue，送出後同樣會自動觸發雲端查核。
+3. **本機同步**：電腦端執行 `python scripts/publish_site.py` 時，會先自動 `git pull --rebase` 拉回雲端自動產出的筆記與技能，並同步到本地全域技能目錄。
 
 ---
 

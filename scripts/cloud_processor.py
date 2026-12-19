@@ -1,0 +1,652 @@
+#!/usr/bin/env python3
+r"""
+Second Brain Cloud Inbox Processor (零外部依賴，專為 GitHub Actions 設計)
+當使用者透過 LINE（經 Cloudflare Worker）或網頁建立 GitHub Issue 時自動執行：
+  1. 讀取 Issue 內容（並視需要嘗試抓取第一個網址的頁面文字作為補充）
+  2. 呼叫 Gemini API（開啟 google_search 聯網查核）依 fact-check-rubric.md 進行交叉比對與評級
+  3. 歸檔為知識卡片（01_Knowledge/）或靈感卡片（04_Ideas/）
+  4. 若可信度 S/A/B 且實用度 High 且具高度複用方法論，自動內化為標準跨代理技能（.agents/skills/sb-*/）
+  5. 寫入 00_Inbox/archive/ 避免本機重複處理，並執行 update_index.py / sync_skills.py --no-global / build_site.py
+  6. 在 GitHub Issue 留言回報結果並關閉 Issue；若有設定 LINE Secrets，主動推送結果與網頁直達連結至 LINE
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPTS_DIR = ROOT / "scripts"
+RUBRIC_PATH = ROOT / ".agents" / "skills" / "second-brain-workflow" / "references" / "fact-check-rubric.md"
+SKILLS_REGISTRY_PATH = ROOT / "SKILLS_REGISTRY.md"
+SITE_CFG_PATH = ROOT / "config" / "site.json"
+ARCHIVE_DIR = ROOT / "00_Inbox" / "archive"
+
+VALID_DOMAINS = {"AI_Tech", "Finance", "Psychology", "Business", "Productivity", "Uncategorized"}
+VALID_CREDS = {"S", "A", "B", "C", "D"}
+VALID_PRACS = {"High", "Medium", "Low"}
+URL_RE = re.compile(r"https?://[^\s<>\"'）)」】]+")
+
+
+def taipei_now() -> dt.datetime:
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+
+
+def fetch_url_preview(url: str, max_chars: int = 3500) -> str:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; SecondBrainCloud/1.0)",
+            "Accept": "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            ctype = resp.headers.get("Content-Type", "")
+            if "text" not in ctype and "html" not in ctype and "json" not in ctype:
+                return ""
+            raw = resp.read(200_000).decode("utf-8", errors="replace")
+    except Exception:
+        return ""
+
+    title_m = re.search(r"<title[^>]*>(.*?)</title>", raw, re.IGNORECASE | re.DOTALL)
+    title = html.unescape(re.sub(r"\s+", " ", title_m.group(1)).strip()) if title_m else ""
+
+    cleaned = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", raw, flags=re.IGNORECASE | re.DOTALL)
+    cleaned = re.sub(r"<[^>]+>", " ", cleaned)
+    cleaned = html.unescape(re.sub(r"\s+", " ", cleaned)).strip()
+    if len(cleaned) > max_chars:
+        cleaned = cleaned[:max_chars] + "…"
+    return f"網頁標題：{title}\n網頁內文摘錄：{cleaned}" if cleaned else ""
+
+
+def sanitize_slug(raw: str, fallback: str = "note") -> str:
+    s = re.sub(r"[^a-zA-Z0-9-]+", "-", (raw or "").strip().lower()).strip("-")
+    s = re.sub(r"-{2,}", "-", s)
+    return (s[:48].strip("-")) or fallback
+
+
+def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict]]:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    payload = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "tools": [{"google_search": {}}],
+        "generationConfig": {
+            "temperature": 0.2,
+            "maxOutputTokens": 4096,
+        },
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"Gemini API HTTP {e.code}: {err_body[:600]}") from e
+
+    candidates = data.get("candidates") or []
+    if not candidates:
+        raise RuntimeError(f"Gemini 回應無 candidates：{json.dumps(data, ensure_ascii=False)[:400]}")
+
+    parts = (candidates[0].get("content") or {}).get("parts") or []
+    text = "\n".join(p.get("text", "") for p in parts if p.get("text")).strip()
+
+    grounding_sources: list[dict] = []
+    gm = candidates[0].get("groundingMetadata") or {}
+    for ch in gm.get("groundingChunks") or []:
+        web = ch.get("web") or {}
+        if web.get("uri"):
+            grounding_sources.append(
+                {
+                    "title": (web.get("title") or web["uri"]).strip(),
+                    "url": web["uri"].strip(),
+                }
+            )
+    return text, grounding_sources
+
+
+def extract_json_object(text: str) -> dict:
+    # 1. 優先擷取 ```json ... ``` 區塊
+    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.DOTALL)
+    candidate = m.group(1) if m else text
+    # 2. 若仍有前後雜訊，取最外層 { ... }
+    start = candidate.find("{")
+    end = candidate.rfind("}")
+    if start == -1 or end == -1 or end <= start:
+        raise ValueError(f"無法從模型輸出解析 JSON：{text[:300]}")
+    raw_json = candidate[start : end + 1]
+    return json.loads(raw_json)
+
+
+def build_prompt(issue_title: str, issue_body: str, urls: list[str], url_preview: str) -> str:
+    rubric = RUBRIC_PATH.read_text(encoding="utf-8") if RUBRIC_PATH.exists() else ""
+    registry = SKILLS_REGISTRY_PATH.read_text(encoding="utf-8") if SKILLS_REGISTRY_PATH.exists() else ""
+    today = taipei_now().strftime("%Y-%m-%d")
+
+    return f"""你是使用者的「第二大腦（Second Brain）」。請務必使用 Google Search 工具進行網路交叉查核，不可只採信單一來源，也絕不可捏造不存在的來源或數據。
+請一律使用「繁體中文（台灣用語）」，保留必要英文專有名詞。今天日期：{today}。
+
+## 查核與評分標準（必須嚴格遵守）
+{rubric}
+
+## 現有技能清單（避免重複建立相同技能）
+{registry}
+
+## 使用者投遞內容
+- 標題：{issue_title}
+- 擷取到的連結：{", ".join(urls) if urls else "無"}
+- 原文內容：
+{issue_body}
+
+{f"## 連結頁面預覽（參考用）\n{url_preview}" if url_preview else ""}
+
+## 任務與輸出格式
+請上網查核上述內容的真實性、原始一手來源、第三方獨立佐證或反駁、潛在偏誤與實用價值。
+判斷這則投遞屬於：
+- `"knowledge"`：外部新聞、文章、研究、影片整理、方法論或工具分析（歸入 01_Knowledge）
+- `"idea"`：使用者自己的原創點子或商業靈感（歸入 04_Ideas）
+
+請只輸出一個合法的 JSON 物件，包在 ```json ... ``` 區塊中，Schema 如下：
+```json
+{{
+  "note_type": "knowledge 或 idea",
+  "title": "精煉繁體中文標題（15~38字）",
+  "slug": "short-english-kebab-slug",
+  "domain": "AI_Tech | Finance | Psychology | Business | Productivity | Uncategorized（若為 idea 則填 Uncategorized）",
+  "idea_category": "若為 idea 填入簡短分類如 行銷成長／產品點子，否則空字串",
+  "source_url": "最權威的一手連結或原始投遞連結（若無則空字串）",
+  "source_name": "原始作者或媒體名稱",
+  "credibility": "S | A | B | C | D",
+  "credibility_reason": "一句話說明評級依據",
+  "practicality": "High | Medium | Low",
+  "practicality_reason": "一句話說明實用價值與應用場景",
+  "tags": ["標籤1", "標籤2", "標籤3"],
+  "summary": "極簡結論（嚴格控制在 30~80 個中文字，直指核心事實、真偽判斷與行動意義）",
+  "key_points": [
+    {{"heading": "重點標題1", "detail": "精簡說明"}},
+    {{"heading": "重點標題2", "detail": "精簡說明"}},
+    {{"heading": "重點標題3", "detail": "精簡說明"}}
+  ],
+  "cross_check_sources": [
+    {{"name": "來源名稱", "url": "https://...", "finding": "證實／補充／質疑的重點"}}
+  ],
+  "biases_and_limits": "潛在偏誤、利益衝突、法規或適用條件限制",
+  "should_distill_skill": false,
+  "skill": null
+}}
+```
+
+僅當 `note_type == "knowledge"` 且 `credibility` 為 `S` / `A` / `B` 且 `practicality == "High"` 且內容包含高度可重複執行的跨任務方法論／決策框架／檢查清單時，才將 `should_distill_skill` 設為 `true` 並填寫 `skill` 物件：
+```json
+"skill": {{
+  "slug": "sb-short-english-topic",
+  "title": "技能中文名稱",
+  "description": "Third-person English description of when any AI agent should load this skill.",
+  "when_to_use": ["適用情境1", "適用情境2"],
+  "principles": ["原則一：具體可執行規則", "原則二：..."],
+  "checklist": ["檢查項目1", "檢查項目2"],
+  "anti_patterns": ["陷阱：說明與替代做法"]
+}}
+```
+"""
+
+
+def yaml_escape(s: str) -> str:
+    return (s or "").replace("\\", "\\\\").replace('"', '\\"').replace("\n", " ").strip()
+
+
+def write_knowledge_note(data: dict, grounding_sources: list[dict], today: str, skill_slug: str) -> tuple[Path, str]:
+    domain = data.get("domain", "Uncategorized")
+    if domain not in VALID_DOMAINS:
+        domain = "Uncategorized"
+    cred = str(data.get("credibility", "B")).upper()
+    if cred not in VALID_CREDS:
+        cred = "B"
+    prac = str(data.get("practicality", "Medium")).capitalize()
+    if prac not in VALID_PRACS:
+        prac = "Medium"
+
+    slug = sanitize_slug(data.get("slug", ""), fallback="note")
+    folder = ROOT / "01_Knowledge" / domain
+    folder.mkdir(parents=True, exist_ok=True)
+
+    target = folder / f"{today}_{slug}.md"
+    suffix = 2
+    while target.exists():
+        target = folder / f"{today}_{slug}-{suffix}.md"
+        suffix += 1
+
+    tags = [str(t).strip().lstrip("#") for t in (data.get("tags") or []) if str(t).strip()][:6]
+    tags_yaml = "[" + ", ".join(tags) + "]"
+
+    kp_lines = []
+    for kp in (data.get("key_points") or [])[:3]:
+        if isinstance(kp, dict):
+            kp_lines.append(f"- **{kp.get('heading', '重點')}**：{kp.get('detail', '')}")
+        else:
+            kp_lines.append(f"- {kp}")
+    if not kp_lines:
+        kp_lines.append(f"- {data.get('summary', '')}")
+
+    src_lines = []
+    seen_urls: set[str] = set()
+    for s in data.get("cross_check_sources") or []:
+        if not isinstance(s, dict):
+            continue
+        u = (s.get("url") or "").strip()
+        n = (s.get("name") or u or "外部來源").strip()
+        f = (s.get("finding") or "").strip()
+        if u.startswith("http"):
+            seen_urls.add(u)
+            src_lines.append(f"  {len(src_lines) + 1}. [{n}]({u}) — {f}")
+        elif n:
+            src_lines.append(f"  {len(src_lines) + 1}. {n} — {f}")
+
+    # 補充 Google Search Grounding 實際檢索到的佐證連結（避免無連結）
+    for gs in grounding_sources[:4]:
+        if gs["url"] not in seen_urls and len(src_lines) < 5:
+            seen_urls.add(gs["url"])
+            src_lines.append(f"  {len(src_lines) + 1}. [{gs['title']}]({gs['url']}) — Google Search 查核檢索來源")
+    if not src_lines:
+        src_lines.append("  1. （本次查核未檢索到額外公開網頁連結）")
+
+    skill_section = (
+        f"- **對應技能**：[{skill_slug}](../../.agents/skills/{skill_slug}/SKILL.md)"
+        if skill_slug and skill_slug != "none"
+        else "- **對應技能**：無（未達技能內化門檻或屬單次事件資訊）"
+    )
+
+    md = f"""---
+title: "{yaml_escape(data.get('title', '未命名知識卡片'))}"
+date: {today}
+domain: "{domain}"
+source_type: "passive-line"
+source_url: "{yaml_escape(data.get('source_url', ''))}"
+source_name: "{yaml_escape(data.get('source_name', 'LINE 投遞'))}"
+credibility: "{cred}"
+practicality: "{prac}"
+tags: {tags_yaml}
+distilled_to_skill: "{skill_slug or 'none'}"
+---
+
+# {data.get('title', '未命名知識卡片')}
+
+## 極簡結論（30～80 字）
+> {data.get('summary', '').strip()}
+
+## 核心重點（最多 3 點）
+{chr(10).join(kp_lines)}
+
+## 真實性與實用性查核
+- **可信度評級**：`{cred}` — {data.get('credibility_reason', '')}
+- **交叉比對來源**：
+{chr(10).join(src_lines)}
+- **潛在偏誤或限制**：{data.get('biases_and_limits', '無特別限制。')}
+- **實用性評估**：`{prac}` — {data.get('practicality_reason', '')}
+
+## 技能內化筆記
+{skill_section}
+"""
+    target.write_text(md, encoding="utf-8")
+    rel = target.relative_to(ROOT).as_posix()
+    return target, f"k-{rel}"
+
+
+def write_idea_note(data: dict, raw_body: str, today: str) -> tuple[Path, str]:
+    ideas_dir = ROOT / "04_Ideas"
+    ideas_dir.mkdir(parents=True, exist_ok=True)
+    max_num = 0
+    for f in ideas_dir.glob("*.md"):
+        m = re.match(r"^(\d+)-", f.name)
+        if m:
+            max_num = max(max_num, int(m.group(1)))
+    next_id = f"{max_num + 1:03d}"
+    slug = sanitize_slug(data.get("slug", ""), fallback="idea")
+    target = ideas_dir / f"{next_id}-{slug}.md"
+
+    tags = [str(t).strip().lstrip("#") for t in (data.get("tags") or []) if str(t).strip()][:6]
+    tags_yaml = "[" + ", ".join(tags) + "]"
+    kp_lines = [
+        f"- **{kp.get('heading', '重點')}**：{kp.get('detail', '')}" if isinstance(kp, dict) else f"- {kp}"
+        for kp in (data.get("key_points") or [])[:3]
+    ]
+    md = f"""---
+id: "{next_id}"
+title: "{yaml_escape(data.get('title', '未命名靈感'))}"
+date: {today}
+category: "{yaml_escape(data.get('idea_category') or '一般靈感')}"
+status: "萌芽"
+tags: {tags_yaml}
+---
+
+# #{next_id} {data.get('title', '未命名靈感')}
+
+## 核心概念（一句話）
+> {data.get('summary', '').strip()}
+
+## 延伸拆解
+{chr(10).join(kp_lines)}
+
+## 潛在風險與現實檢核
+- {data.get('biases_and_limits', '待進一步驗證市場需求與執行成本。')}
+
+## 原始紀錄（來自 LINE）
+> {raw_body.replace(chr(10), chr(10) + '> ')}
+"""
+    target.write_text(md, encoding="utf-8")
+    return target, f"idea-{next_id}"
+
+
+def write_distilled_skill(data: dict, note_path: Path, today: str) -> str:
+    cred = str(data.get("credibility", "")).upper()
+    prac = str(data.get("practicality", "")).capitalize()
+    skill = data.get("skill")
+    if not (data.get("should_distill_skill") and cred in ("S", "A", "B") and prac == "High" and isinstance(skill, dict)):
+        return "none"
+
+    raw_slug = sanitize_slug(skill.get("slug", ""), fallback="")
+    if not raw_slug:
+        return "none"
+    slug = raw_slug if raw_slug.startswith("sb-") else f"sb-{raw_slug}"
+
+    skill_dir = ROOT / ".agents" / "skills" / slug
+    refs_dir = skill_dir / "references"
+    refs_dir.mkdir(parents=True, exist_ok=True)
+
+    when_lines = "\n".join(f"- {x}" for x in (skill.get("when_to_use") or ["設計或審查相關領域工作流時"]))
+    prin_lines = "\n".join(f"{i}. {x}" for i, x in enumerate(skill.get("principles") or [], start=1))
+    chk_lines = "\n".join(f"- [ ] {x}" for x in (skill.get("checklist") or ["已依核心原則逐項檢核"]))
+    anti_lines = "\n".join(f"- {x}" for x in (skill.get("anti_patterns") or ["避免未經查核直接套用誇張案例"]))
+
+    desc = (skill.get("description") or f"Reusable distilled playbook from Second Brain: {skill.get('title', slug)}.").replace("\n", " ").strip()
+    skill_md = f"""---
+name: {slug}
+description: >-
+  {desc}
+---
+
+# {skill.get('title', slug)}
+
+> 來源：由第二大腦雲端查核高可信度（{cred}）且高實用性（{prac}）知識後內化。
+> 最後更新：{today}
+
+## 適用情境 (When to Use)
+{when_lines}
+
+## 核心原則 / 決策框架
+{prin_lines}
+
+## 操作檢查清單 (Checklist)
+{chk_lines}
+
+## 常見陷阱與反模式 (Anti-Patterns)
+{anti_lines}
+
+## 證據來源 (References)
+- 詳見 [references/sources.md](./references/sources.md)
+"""
+    (skill_dir / "SKILL.md").write_text(skill_md, encoding="utf-8")
+
+    rel_note = note_path.relative_to(ROOT).as_posix()
+    src_md = f"""# 證據來源 (References)
+
+## 本地查核筆記
+- [{note_path.name}](../../../{rel_note})（可信度：`{cred}`｜實用度：`{prac}`）
+
+## 原始來源
+- {data.get('source_name', '外部來源')}：{data.get('source_url') or '（見筆記內交叉比對來源）'}
+"""
+    (refs_dir / "sources.md").write_text(src_md, encoding="utf-8")
+    return slug
+
+
+def archive_issue(issue_number: int, issue_url: str, raw_body: str, urls: list[str]) -> None:
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    month_file = ARCHIVE_DIR / f"{taipei_now().strftime('%Y-%m')}.json"
+    existing = []
+    if month_file.exists():
+        try:
+            existing = json.loads(month_file.read_text(encoding="utf-8"))
+        except Exception:
+            existing = []
+    item_id = f"gh-{issue_number}"
+    if any(x.get("id") == item_id for x in existing):
+        return
+    existing.append(
+        {
+            "id": item_id,
+            "issue_number": issue_number,
+            "issue_url": issue_url,
+            "received_at": taipei_now().isoformat(timespec="seconds"),
+            "processed_at": taipei_now().isoformat(timespec="seconds"),
+            "source": "github-issue-cloud",
+            "text": raw_body[:1000],
+            "urls": urls,
+            "status": "done",
+        }
+    )
+    month_file.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def gh_api(repo: str, path: str, token: str, method: str = "GET", payload: dict | None = None) -> dict:
+    url = f"https://api.github.com/repos/{repo}{path}"
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
+        "User-Agent": "SecondBrainCloud/1.0",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    data = None
+    if payload is not None:
+        data = json.dumps(payload).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=headers, method=method)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def push_line_message(token: str, user_id: str, text: str) -> bool:
+    if not token or not user_id:
+        return False
+    req = urllib.request.Request(
+        "https://api.line.me/v2/bot/message/push",
+        data=json.dumps({"to": user_id, "messages": [{"type": "text", "text": text[:4900]}]}).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            return 200 <= resp.status < 300
+    except Exception as e:
+        print(f"[警告] LINE Push 推播失敗：{e}", file=sys.stderr)
+        return False
+
+
+def get_site_url(repo: str) -> str:
+    if repo and "/" in repo:
+        owner, name = repo.split("/", 1)
+        return f"https://{owner}.github.io/{name}/"
+    return "https://xkp88522.github.io/second-brain/"
+
+
+def run_local_script(script_name: str, extra_args: list[str] | None = None) -> None:
+    cmd = [sys.executable, str(SCRIPTS_DIR / script_name)] + (extra_args or [])
+    res = subprocess.run(cmd, cwd=str(ROOT), text=True, capture_output=True, encoding="utf-8", errors="replace")
+    if res.stdout.strip():
+        print(res.stdout.strip())
+    if res.returncode != 0:
+        raise RuntimeError(f"{script_name} 失敗：{res.stderr.strip()}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Second Brain Cloud Issue Processor")
+    parser.add_argument("--issue-number", type=int, help="要處理的 GitHub Issue 編號")
+    parser.add_argument("--dry-run-parse", help="測試解析指定 JSON 檔案（不呼叫 API）")
+    args = parser.parse_args()
+
+    if args.dry_run_parse:
+        parsed = extract_json_object(Path(args.dry_run_parse).read_text(encoding="utf-8"))
+        print(json.dumps({"ok": True, "keys": list(parsed.keys())}, ensure_ascii=False))
+        return 0
+
+    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if not repo and SITE_CFG_PATH.exists():
+        repo = json.loads(SITE_CFG_PATH.read_text(encoding="utf-8")).get("github_repo", "")
+    gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    gemini_model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
+
+    if not gemini_key:
+        print("錯誤：缺少環境變數 GEMINI_API_KEY（請至 GitHub Repo Settings -> Secrets 新增）。", file=sys.stderr)
+        return 1
+
+    # 讀取 Issue 資料
+    issue_num = args.issue_number
+    issue_title = ""
+    issue_body = ""
+    issue_url = ""
+
+    event_path = os.environ.get("GITHUB_EVENT_PATH", "")
+    if event_path and Path(event_path).exists() and not issue_num:
+        ev = json.loads(Path(event_path).read_text(encoding="utf-8"))
+        iss = ev.get("issue") or {}
+        if iss:
+            issue_num = int(iss["number"])
+            issue_title = iss.get("title") or ""
+            issue_body = iss.get("body") or ""
+            issue_url = iss.get("html_url") or ""
+
+    if issue_num and not issue_body:
+        if not (repo and gh_token):
+            print("錯誤：指定 --issue-number 時必須提供 GITHUB_REPOSITORY 與 GITHUB_TOKEN。", file=sys.stderr)
+            return 1
+        iss = gh_api(repo, f"/issues/{issue_num}", gh_token)
+        issue_title = iss.get("title") or ""
+        issue_body = iss.get("body") or ""
+        issue_url = iss.get("html_url") or ""
+
+    if not issue_num:
+        print("錯誤：找不到要處理的 Issue。", file=sys.stderr)
+        return 1
+
+    combined = f"{issue_title}\n{issue_body}".strip()
+    urls = list(dict.fromkeys(URL_RE.findall(combined)))
+    url_preview = fetch_url_preview(urls[0]) if urls else ""
+
+    prompt = build_prompt(issue_title, issue_body, urls, url_preview)
+    raw_reply, grounding_sources = call_gemini(prompt, gemini_key, gemini_model)
+    data = extract_json_object(raw_reply)
+
+    today = taipei_now().strftime("%Y-%m-%d")
+    note_type = (data.get("note_type") or "knowledge").strip().lower()
+
+    skill_slug = "none"
+    if note_type == "idea":
+        note_path, item_id = write_idea_note(data, issue_body, today)
+    else:
+        # 先寫入知識卡片，若有達標再內化技能並回填
+        note_path, item_id = write_knowledge_note(data, grounding_sources, today, "none")
+        skill_slug = write_distilled_skill(data, note_path, today)
+        if skill_slug != "none":
+            content = note_path.read_text(encoding="utf-8")
+            content = content.replace('distilled_to_skill: "none"', f'distilled_to_skill: "{skill_slug}"')
+            content = content.replace(
+                "- **對應技能**：無（未達技能內化門檻或屬單次事件資訊）",
+                f"- **對應技能**：[{skill_slug}](../../.agents/skills/{skill_slug}/SKILL.md)",
+            )
+            note_path.write_text(content, encoding="utf-8")
+
+    archive_issue(issue_num, issue_url, issue_body, urls)
+
+    # 重建索引、跨代理技能總表與靜態網站
+    run_local_script("update_index.py")
+    run_local_script("sync_skills.py", ["--no-global"])
+    run_local_script("build_site.py")
+
+    site_url = get_site_url(repo)
+    deep_link = f"{site_url}#item={urllib.parse.quote(item_id, safe='')}"
+    cred = str(data.get("credibility", "-")).upper()
+    prac = str(data.get("practicality", "-"))
+    title = data.get("title", issue_title)
+    summary = (data.get("summary") or "").strip()
+    rel_note = note_path.relative_to(ROOT).as_posix()
+
+    # 留言並關閉 GitHub Issue
+    if repo and gh_token:
+        skill_note = f"`{skill_slug}`" if skill_slug != "none" else "無"
+        comment_body = (
+            f"🧠 **第二大腦雲端查核完成！**\n\n"
+            f"- **標題**：{title}\n"
+            f"- **極簡結論**：{summary}\n"
+            f"- **評級**：可信度 `{cred}`｜實用度 `{prac}`\n"
+            f"- **歸檔位置**：`{rel_note}`\n"
+            f"- **內化技能**：{skill_note}\n"
+            f"- **網頁直達**（約 30 秒上線）：{deep_link}\n"
+        )
+        try:
+            gh_api(repo, f"/issues/{issue_num}/comments", gh_token, method="POST", payload={"body": comment_body})
+            gh_api(repo, f"/issues/{issue_num}", gh_token, method="PATCH", payload={"state": "closed"})
+        except Exception as e:
+            print(f"[警告] 回寫或關閉 GitHub Issue 失敗：{e}", file=sys.stderr)
+
+    # 選用：推播完成通知到使用者的 LINE（需設定 GitHub Secrets）
+    line_token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "").strip()
+    line_uid = os.environ.get("LINE_USER_ID", "").strip()
+    if line_token and line_uid:
+        skill_line = f"\n⚡ 已內化新技能：{skill_slug}" if skill_slug != "none" else ""
+        line_msg = (
+            f"✅ 第二大腦查核完成！\n\n"
+            f"📌 {title}\n"
+            f"🏷️ 可信度 {cred}｜實用度 {prac}{skill_line}\n\n"
+            f"💡 極簡結論：\n{summary}\n\n"
+            f"🔗 完整查核卡片（約 30 秒更新）：\n{deep_link}"
+        )
+        push_line_message(line_token, line_uid, line_msg)
+
+    print(
+        json.dumps(
+            {
+                "ok": True,
+                "issue_number": issue_num,
+                "note_path": rel_note,
+                "item_id": item_id,
+                "credibility": cred,
+                "practicality": prac,
+                "skill_slug": skill_slug,
+                "deep_link": deep_link,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
