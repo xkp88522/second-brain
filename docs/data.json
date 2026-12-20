@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-20 13:47",
+    "built_at": "2026-12-21 01:36",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,13 +35,37 @@
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 9,
+    "knowledge": 10,
     "ideas": 1,
     "external": 1,
-    "skills": 3
+    "skills": 4
   },
   "digests": [],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-21_claude-ai-youtube-automation-case-study.md",
+      "section": "knowledge",
+      "title": "上班族家長利用 Claude AI 營運三個 YouTube 頻道的三個月實戰經驗與方法論",
+      "date": "2026-12-21",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "B",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "",
+      "source_name": "匿名上班族家長（Threads / LINE 廣傳文章）",
+      "distilled_to_skill": "sb-ai-content-automation-ops",
+      "tags": [
+        "AI自媒體",
+        "Claude",
+        "YouTube自動化",
+        "工作流優化",
+        "一人公司"
+      ],
+      "summary": "上班族利用 Claude AI 與 24 小時電腦排程，三個月內產出大量長片與 Shorts 並達成營利。核心在於將踩坑經驗沉澱為規則檔、以留存率數據驅動改版，以及落實「人負責決策、AI 負責執行」的分工。",
+      "path": "01_Knowledge/Productivity/2026-12-21_claude-ai-youtube-automation-case-study.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>上班族利用 Claude AI 與 24 小時電腦排程，三個月內產出大量長片與 Shorts 並達成營利。核心在於將踩坑經驗沉澱為規則檔、以留存率數據驅動改版，以及落實「人負責決策、AI 負責執行」的分工。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>人機分工與 24 小時自動化</strong>：白天上班族負責選題、看樣片與決策；家中電腦 24 小時執行資料抓取、腳本、3D 動畫、配音與排程上傳。</li><li><strong>錯誤規則沉澱 (Rule-Based)</strong>：將每次踩坑（如畫面錯誤、上傳上限、API 配額）寫進 AI 的說明檔中，確保 AI 每次開工都能遵循既定標準。</li><li><strong>數據驅動與社群導流</strong>：依據留存率調整開場策略（前 6 秒放精華），並透過自動化排程將 Shorts 與長片引流至 Facebook 與 Threads。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 來自真實個人實戰經驗與後台數據分享，具備高度邏輯與具體營運細節，但缺乏第三方直接對帳查核。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li>Threads 創作者社群實務 — 多數 AI 自動化短影音與知識型頻道皆面臨相同的平台演算法與上限測試，此案例的踩坑清單符合目前自媒體生態現況。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：屬於單一成功個案分享，YouTube 演算法變動快速且自動化內容面臨平台政策與版權規範的不確定性，未必適用於所有領域。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 提供一套高度可執行的 AI 內容自動化流水線、錯誤規則沉澱與社群發布策略，對一人公司與自媒體運營極具參考價值。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-content-automation-ops/SKILL.md\">sb-ai-content-automation-ops</a></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/Uncategorized/2026-12-20_fb-short-video-link-evaluation.md",
       "section": "knowledge",
@@ -306,6 +330,16 @@
       "summary": "Use this skill when designing, auditing, or rolling out practical AI Agent workflows for solo operators or small teams: prioritizing which business process to automate first, defining an agent's data/blueprint/schedule/reporting spec, implementing Draft-First human-in-the-loop learning loops, or designing model-agnostic shared memory architectures.",
       "path": ".agents/skills/sb-ai-agent-ops-playbook/SKILL.md",
       "html": "<blockquote>來源：由第二大腦綜合 Dan Martell《How to Build a 1-Person Business with AI Agents》實務框架與 Anthropic《Building Effective Agents》工程指南交叉查核後內化。<br>最後更新：2026-12-19</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>規劃個人或小型團隊的 AI Agent 自動化藍圖，決定「先做哪一個 Agent」。</li><li>撰寫單一 AI Agent 的規格書、工作流與安全審核機制。</li><li>將隱性個人經驗（回信風格、客戶交付流程）萃取為 AI 可執行的 SOP。</li><li>避免工具鎖定（Vendor Lock-in），建立跨模型通用的記憶與知識底座。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 導入優先順序（Replacement Ladder）</h3>\n<p>切忌在接單能力未穩前先做行銷自動化，應按瓶頸順序逐步推進：</p>\n<ol><li><strong>收件匣與行事曆（Inbox &amp; Admin）</strong>：先自動化郵件分類、草擬與排程，立即釋放決策者的核心專注時間。</li><li><strong>客戶交付（Delivery &amp; Onboarding）</strong>：自動化歡迎信、需求收集、專案建檔與 FAQ，確保客戶付款後最短時間取得首個成果。</li><li><strong>行銷名單與內容（Marketing）</strong>：每日自動蒐集名單或從實戰問題提煉內容主題，由人工檢核品質。</li><li><strong>銷售輔助（Sales）</strong>：協助資格初篩、背景調查與演練，高價值成交保留給真人（<strong>注意</strong>：涉外呼／語音開發須先確認當地電信與個資法規）。</li></ol>\n<h3>2. 單一職責 Agent 四要素規格（4-Pillar Spec）</h3>\n<p>遵循「一個 Agent 只做好一件事（Narrow Scope）」，上線前必須明確定義四項要件：</p>\n<ol><li><strong>資料（Data）</strong>：專屬一手語料（歷史信件、通話紀錄、範本、客戶偏好），而非泛用提示詞。</li><li><strong>藍圖（Blueprint / Workflow）</strong>：明確觸發條件、執行步驟與可驗證的完成定義（Definition of Done）。</li><li><strong>排程（Schedule）</strong>：固定頻率或事件驅動（例如每日固定時段批次處理），而非全時無約束空轉。</li><li><strong>回報（Reporting）</strong>：產出精簡摘要清單（已完成／待人工審核／異常卡點），讓操作者能快速介入修正。</li></ol>\n<h3>3. Draft-First 差異學習循環（Human-in-the-Loop）</h3>\n<p>對高風險或主觀性強的任務（對外發信、財務、發布內容），必須採用審核閘門（Approval Gate）：</p>\n<ol><li><strong>階段一（純草稿）</strong>：Agent 只產出草稿，嚴禁直接送出。</li><li><strong>階段二（差異回饋）</strong>：操作者修改並寄出後，定期讓 Agent 比對「Agent 原稿 vs. 人工最終版」的差異。</li><li><strong>階段三（規則沉澱）</strong>：將差異歸納為明確規則寫入該 Agent 的設定／規範檔，穩定後再逐步提高自動化權限。</li></ol>\n<h3>4. 訪談式 SOP 萃取法（Interview-to-SOP）</h3>\n<p>當使用者說不出完整作業流程時，採「一次問一題」反向訪談：</p>\n<ul><li>依時間軸逐題追問：「從事件觸發到交付第一個成果，中間每個動作是什麼？」</li><li>將回答整理成步驟清單，並明確標記每個步驟屬於 <strong>「必須真人判斷」</strong> 或 <strong>「可交由自動化執行」</strong>。</li></ul>\n<h3>5. 資料與記憶主權（Model-Agnostic Shared Brain）</h3>\n<ul><li>所有規則、範本、客戶洞察與回饋紀錄必須以純文字／Markdown 結構化存放在自有目錄（如知識庫與技能檔），不可鎖死在單一 AI 平台的私有記憶中。</li><li>讓不同職能的 Agent 讀寫同一個共享知識底座（例如：銷售／客服紀錄的常見疑慮 → 直接供給行銷／內容 Agent 作為選題輸入）。</li></ul>\n<h3>6. 思考端與執行端解耦（Async Relay Architecture）</h3>\n<ul><li>將個人工作流拆成 <strong>前端派工機（手機／隨身筆電：負責思考、決策、開派工單）</strong> 與 <strong>後端執行機（24 小時常駐主機或雲端 GitHub Actions：負責背景跑耗時分析、建置與發布）</strong>。</li><li>兩端透過結構化派工單（如 GitHub Issues）與 Git 同步接力，並在執行端強制套用 <code>git pull --rebase</code>、最小權限白名單與防重複封存機制，避免無人值守時的同步衝突或誤操作。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已先確認要解決的具體高痛點，而非為了用 AI 而找題目。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>新 Agent 範圍限縮在單一職能，且已明列 Data / Blueprint / Schedule / Reporting 四要素。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>涉及對外溝通、金流或不可逆操作時，已預設 Draft-First 人工審核閘門。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>記憶、範本與規則存放於模型無關的自有檔案，未來更換模型無須重訓。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若涉及冷開發或語音外呼，已確認符合當地《個資法》與電信合規規範。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>先做行銷再補交付</strong>：流量進來卻缺乏交付 SOP，反而放大客訴與退款。</li><li><strong>盲信「99% 全自動」口述案例</strong>：忽略人工審核、例外處理與既有人脈／品牌紅利，過度自動化容易導致災難性錯誤。</li><li><strong>一個萬能 Agent 包山包海</strong>：脈絡過長且指令衝突，穩定度遠低於多個單一職責的工作流協作。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+    },
+    {
+      "id": "skill-sb-ai-content-automation-ops",
+      "section": "skills",
+      "name": "sb-ai-content-automation-ops",
+      "title": "sb-ai-content-automation-ops",
+      "kind": "知識內化",
+      "summary": "Use this skill when designing, auditing, or executing an AI-driven content generation pipeline (YouTube/Shorts/Social Media) for solo operators, enforcing rule-based iteration, retention-driven optimization, and anti-abuse scheduling.",
+      "path": ".agents/skills/sb-ai-content-automation-ops/SKILL.md",
+      "html": "<blockquote>來源：由第二大腦雲端查核高可信度（B）且高實用性（High）知識後內化。<br>最後更新：2026-12-21</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>Designing automated content pipelines for multi-channel publishing with limited human time.</li><li>Troubleshooting low retention rates or high failure rates in AI-generated video workflows.</li><li>Translating operational failures into persistent AI instruction rules.</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<ol><li>Human-in-the-loop for decision making: Humans handle ideation, review, and final quality gates; computers handle 24/7 generation and execution.</li><li>Rule-Based Iteration: Every time an error or sub-optimal output occurs, convert it into an explicit rule within the AI system prompt.</li><li>Retention-First Structure: Optimize the first 6-35% of content based on analytics to prevent early drop-off.</li></ol>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Verify AI output constraints (e.g., character anatomy, official fact-checking sources).</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Check thumbnail clarity on mobile view (short text, high contrast, branded elements).</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Enforce scheduling rate limits to prevent social platform bans or API quota exhaustions.</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li>Trap: Expecting AI to magically produce perfect results on the first prompt without a cumulative rulebook. Alternative: Build and maintain a strict SOP rules file.</li><li>Trap: Posting YouTube links directly in main text on Facebook/Threads leading to lower reach. Alternative: Place links in the first comment/reply.</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-sb-line-ai-cs-design",
