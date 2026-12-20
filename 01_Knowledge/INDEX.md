@@ -3,9 +3,9 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：8
-- 領域分布：AI_Tech: 3｜Productivity: 2｜Uncategorized: 3
-- 可信度分布：A: 1｜B: 4｜C: 3
+- 總條目數：9
+- 領域分布：AI_Tech: 4｜Productivity: 2｜Uncategorized: 3
+- 可信度分布：A: 1｜B: 5｜C: 3
 
 ## 條目清單
 
@@ -15,6 +15,7 @@
 | 2026-12-20 | Uncategorized | Facebook 影音短連結內容分析與查核限制 | C | Low | passive-line | - | [2026-12-20_facebook-video-link-verification.md](./Uncategorized/2026-12-20_facebook-video-link-verification.md) |
 | 2026-12-20 | Uncategorized | Facebook 短影片分享連結無法直接解析 | C | Low | passive-line | - | [2026-12-20_facebook-short-video-unparseable.md](./Uncategorized/2026-12-20_facebook-short-video-unparseable.md) |
 | 2026-12-20 | Productivity | AI時代YouTube自媒體經營：免花費課程與個人經驗結合法 | B | High | passive-line | - | [2026-12-20_ai-youtube-content-creation-guide.md](./Productivity/2026-12-20_ai-youtube-content-creation-guide.md) |
+| 2026-12-20 | AI_Tech | h3-colab-queue：Google Colab MiniMax H3 專用 GPU 佇列與防斷線守衛工具 | B | Medium | passive-line | - | [2026-12-20_h3-colab-queue-gpu-manager.md](./AI_Tech/2026-12-20_h3-colab-queue-gpu-manager.md) |
 | 2026-12-19 | Productivity | 兩台電腦的 Claude 分工接力：隨身筆電派工 × 24 小時工廠機執行 | B | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-19_two-computer-claude-relay-workflow.md](./Productivity/2026-12-19_two-computer-claude-relay-workflow.md) |
 | 2026-12-19 | AI_Tech | 張耐德（Ned）：30 分鐘免費自架開源 LINE AI 客服機器人（line-ai-cs） | A | High | passive-line | sb-line-ai-cs-design | [2026-12-19_nedctw-free-line-ai-customer-service.md](./AI_Tech/2026-12-19_nedctw-free-line-ai-customer-service.md) |
 | 2026-12-19 | AI_Tech | Dan Martell：用 AI Agent 打造一人公司的實戰順序與四要素 | B | High | passive-github-issue | sb-ai-agent-ops-playbook | [2026-12-19_dan-martell-ai-agent-one-person-company.md](./AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md) |

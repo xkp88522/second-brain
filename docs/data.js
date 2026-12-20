@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-20 13:40",
+    "built_at": "2026-12-20 13:47",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 8,
+    "knowledge": 9,
     "ideas": 1,
     "external": 1,
     "skills": 3
@@ -131,6 +131,29 @@ window.SECOND_BRAIN_DATA = {
       "summary": "作者分享不用花費數萬元購買AI自媒體課程，透過自身經歷、結合AI進行市場調查、注入個人獨特觀點並搭配AI剪輯工具（如Editkin），在不到一個月內達成百萬觀看與合作夥伴計畫的方法論。",
       "path": "01_Knowledge/Productivity/2026-12-20_ai-youtube-content-creation-guide.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>作者分享不用花費數萬元購買AI自媒體課程，透過自身經歷、結合AI進行市場調查、注入個人獨特觀點並搭配AI剪輯工具（如Editkin），在不到一個月內達成百萬觀看與合作夥伴計畫的方法論。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>自我探索與題材發掘</strong>：先盤點自身興趣、踩過的坑與專業領域，再交由AI分類整理，作為長期經營的獨家題材。</li><li><strong>AI輔助市場與留言研究</strong>：利用AI搜尋高流量影片與文章，並透過觀看區留言精準捕捉觀眾痛點與未被解答的需求。</li><li><strong>注入個人觀點與差異化</strong>：在AI產出基礎上加入個人反思與不同切入角度，強調「個人獨特生命經驗」是無法被AI取代的核心價值。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 基於個人親身實測經驗與實用操作邏輯，具備高度參考價值但缺乏大規模外部數據交叉佐證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://creatoracademy.youtube.com/\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube Creator Official Guidance</a> — 官方長期強調內容原創性、觀眾留存率與解決真實受眾需求，與文章核心觀點一致。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：屬於個人短期內（不到一個月）的成功案例分享，能否長期維持並變現仍需更多時間與跨領域數據驗證。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 提供清晰的AI自媒體工作流與「自身經驗＋AI輔助」的切入框架，能直接用於避開昂貴課程並落地執行。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-20_h3-colab-queue-gpu-manager.md",
+      "section": "knowledge",
+      "title": "h3-colab-queue：Google Colab MiniMax H3 專用 GPU 佇列與防斷線守衛工具",
+      "date": "2026-12-20",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "B",
+      "practicality": "Medium",
+      "source_type": "passive-line",
+      "source_url": "https://github.com/greenQQQ/h3-colab-queue",
+      "source_name": "greenQQQ (GitHub)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Google Colab",
+        "GPU 佇列",
+        "MiniMax H3",
+        "開源工具"
+      ],
+      "summary": "此開源專案為 dseditor/h3-colab-skill 提供 GPU 佇列管理、虛擬機自動關機防護及本地狀態頁面，協助最佳化 Google Colab 上的 AI 運算資源管理。",
+      "path": "01_Knowledge/AI_Tech/2026-12-20_h3-colab-queue-gpu-manager.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>此開源專案為 dseditor/h3-colab-skill 提供 GPU 佇列管理、虛擬機自動關機防護及本地狀態頁面，協助最佳化 Google Colab 上的 AI 運算資源管理。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>GPU 佇列管理</strong>：為 Colab 環境提供任務排隊機制，避免多任務同時執行導致資源耗盡或崩潰。</li><li><strong>VM 防斷線與自動關機守衛</strong>：監控虛擬機狀態，防止逾時閒置關機並保護運算進度。</li><li><strong>本地狀態頁面</strong>：提供簡易的本地介面供使用者即時檢視目前運作狀態與佇列進度。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 來自開發者公開開源專getRepository，有具體程式碼與功能說明，屬可靠單一來源但尚未大規模第三方實證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/greenQQQ/h3-colab-queue\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Repository: greenQQQ/h3-colab-queue</a> — 確認該專案為 dseditor/h3-colab-skill 的輔助工具，包含 docs、examples 與 tests 等結構。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：專屬於特定的 MiniMax H3 Colab 技能模組，通用性受限於 Google Colab 的服務條款與免費/付費資源配額限制。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>Medium</code> — 針對在 Google Colab 上執行 MiniMax H3 模型的使用者提供 GPU 佇列管理與自動關機防護，對特定開發族群具中度參考價值。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
     },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md",
