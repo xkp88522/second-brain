@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-20 09:47",
+    "built_at": "2026-12-20 13:40",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 7,
+    "knowledge": 8,
     "ideas": 1,
     "external": 1,
     "skills": 3
@@ -107,6 +107,30 @@ window.SECOND_BRAIN_DATA = {
       "summary": "使用者投遞之 Facebook 連結為社群短影片分享網址，因平台動態重新導向與反爬蟲限制，無法解析其核心知識內容，暫無法作為有效知識或技能內化。",
       "path": "01_Knowledge/Uncategorized/2026-12-20_facebook-short-video-unparseable.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>使用者投遞之 Facebook 連結為社群短影片分享網址，因平台動態重新導向與反爬蟲限制，無法解析其核心知識內容，暫無法作為有效知識或技能內化。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>連結性質</strong>：指向 Facebook 平台的短影片分享短網址（share/v/...）。</li><li><strong>解析限制</strong>：社群軟體動態網頁內容包含大量前端動態載入與反向追蹤參數，無法自動抓取內文文字。</li><li><strong>後續建議</strong>：若需建檔為知識點，建議補充影片文字摘要、逐字稿或原始報導連結。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>C</code> — 投遞內容僅為 Facebook 動態短影片分享捷徑，無法取得實際影片內容、文字脈絡或一手原始出處。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.facebook.com/share/v/19WZAmWsKi/?mibextid=wwXIfr\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook Share Link</a> — 僅導向一般社群影音介面，缺乏具體公開之知識文本或科學數據。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：社群平台短網址具備時效性與動態轉址特性，且缺乏公開文字脈絡，不符合第二大腦嚴格的一手查核標準。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>Low</code> — 缺乏具體文本、數據或方法論，無法轉換為實際工作流或決策參考。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-20_ai-youtube-content-creation-guide.md",
+      "section": "knowledge",
+      "title": "AI時代YouTube自媒體經營：免花費課程與個人經驗結合法",
+      "date": "2026-12-20",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "B",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "",
+      "source_name": "LINE 投遞者分享",
+      "distilled_to_skill": "none",
+      "tags": [
+        "YouTube經營",
+        "AI自媒體",
+        "內容創作",
+        "Editkin",
+        "個人經驗"
+      ],
+      "summary": "作者分享不用花費數萬元購買AI自媒體課程，透過自身經歷、結合AI進行市場調查、注入個人獨特觀點並搭配AI剪輯工具（如Editkin），在不到一個月內達成百萬觀看與合作夥伴計畫的方法論。",
+      "path": "01_Knowledge/Productivity/2026-12-20_ai-youtube-content-creation-guide.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>作者分享不用花費數萬元購買AI自媒體課程，透過自身經歷、結合AI進行市場調查、注入個人獨特觀點並搭配AI剪輯工具（如Editkin），在不到一個月內達成百萬觀看與合作夥伴計畫的方法論。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>自我探索與題材發掘</strong>：先盤點自身興趣、踩過的坑與專業領域，再交由AI分類整理，作為長期經營的獨家題材。</li><li><strong>AI輔助市場與留言研究</strong>：利用AI搜尋高流量影片與文章，並透過觀看區留言精準捕捉觀眾痛點與未被解答的需求。</li><li><strong>注入個人觀點與差異化</strong>：在AI產出基礎上加入個人反思與不同切入角度，強調「個人獨特生命經驗」是無法被AI取代的核心價值。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 基於個人親身實測經驗與實用操作邏輯，具備高度參考價值但缺乏大規模外部數據交叉佐證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://creatoracademy.youtube.com/\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube Creator Official Guidance</a> — 官方長期強調內容原創性、觀眾留存率與解決真實受眾需求，與文章核心觀點一致。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：屬於個人短期內（不到一個月）的成功案例分享，能否長期維持並變現仍需更多時間與跨領域數據驗證。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 提供清晰的AI自媒體工作流與「自身經驗＋AI輔助」的切入框架，能直接用於避開昂貴課程並落地執行。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：無（未達技能內化門檻或屬單次事件資訊）</li></ul>"
     },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md",
