@@ -80,5 +80,18 @@
       "https://www.facebook.com/share/v/19WZAmWsKi/?mibextid=wwXIfr"
     ],
     "status": "done"
+  },
+  {
+    "id": "gh-8",
+    "issue_number": 8,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/8",
+    "received_at": "2026-12-20T09:47:54+08:00",
+    "processed_at": "2026-12-20T09:47:54+08:00",
+    "source": "github-issue-cloud",
+    "text": "文章連結：\nhttps://www.facebook.com/share/v/1FfgkjskKW/?mibextid=wwXIfr\n\n投遞內容（來自 LINE）：\nhttps://www.facebook.com/share/v/1FfgkjskKW/?mibextid=wwXIfr",
+    "urls": [
+      "https://www.facebook.com/share/v/1FfgkjskKW/?mibextid=wwXIfr"
+    ],
+    "status": "done"
   }
 ]

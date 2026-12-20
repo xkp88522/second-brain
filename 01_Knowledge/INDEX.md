@@ -3,15 +3,16 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：6
-- 領域分布：AI_Tech: 3｜Productivity: 1｜Uncategorized: 2
-- 可信度分布：A: 1｜B: 3｜C: 2
+- 總條目數：7
+- 領域分布：AI_Tech: 3｜Productivity: 1｜Uncategorized: 3
+- 可信度分布：A: 1｜B: 3｜C: 3
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 2026-12-20 | Uncategorized | Facebook 影音短片連結評估與社群雜訊過濾 | C | Low | passive-line | - | [2026-12-20_fb-short-video-link-evaluation.md](./Uncategorized/2026-12-20_fb-short-video-link-evaluation.md) |
+| 2026-12-20 | Uncategorized | Facebook 影音短連結內容分析與查核限制 | C | Low | passive-line | - | [2026-12-20_facebook-video-link-verification.md](./Uncategorized/2026-12-20_facebook-video-link-verification.md) |
 | 2026-12-20 | Uncategorized | Facebook 短影片分享連結無法直接解析 | C | Low | passive-line | - | [2026-12-20_facebook-short-video-unparseable.md](./Uncategorized/2026-12-20_facebook-short-video-unparseable.md) |
 | 2026-12-19 | Productivity | 兩台電腦的 Claude 分工接力：隨身筆電派工 × 24 小時工廠機執行 | B | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-19_two-computer-claude-relay-workflow.md](./Productivity/2026-12-19_two-computer-claude-relay-workflow.md) |
 | 2026-12-19 | AI_Tech | 張耐德（Ned）：30 分鐘免費自架開源 LINE AI 客服機器人（line-ai-cs） | A | High | passive-line | sb-line-ai-cs-design | [2026-12-19_nedctw-free-line-ai-customer-service.md](./AI_Tech/2026-12-19_nedctw-free-line-ai-customer-service.md) |
