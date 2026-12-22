@@ -1,0 +1,42 @@
+---
+name: sb-opensource-ai-tool-eval
+description: >-
+  Use this skill when evaluating, selecting, or adopting open-source and local-first
+  AI tools (stock analysis, browser assistants like Nod, local short-clip editors
+  like SupoClip, local vector search, or AI desktop coworkers): checking BYOK cost
+  control, preview-stage stability risks, and local setup prerequisites.
+---
+
+# 開源與本地端 AI 工具選型與導入評估法 (Open-Source AI Tool Evaluation)
+
+> 來源：由第二大腦查核高可信度（B）且高實用性（High）GitHub 開源 AI 工具實務整理後內化。
+> 最後更新：2026-12-22
+
+## 適用情境 (When to Use)
+- 評估以 GitHub 開源工具取代高月費 SaaS（如股票 AI 分析、長片轉直式短片、瀏覽器重複任務助理、本地筆記向量檢索）。
+- 規劃「免軟體授權費＋自備 API Key（BYOK）」的低成本個人生產力工具鏈。
+- 審查標榜「免費開源」的早期 AI 專案是否適合導入正式工作流。
+
+## 核心原則 / 決策框架
+
+### 1. BYOK 成本與隱私優先（Bring Your Own Key & Local-First）
+- 優先選擇支援自備 API Key（BYOK）與本地端資料處理（如本地向量檢索、本地剪輯）的開源專案，避免訂閱費鎖定與敏感資料外流。
+
+### 2. 成熟度與 Preview 風險分級
+- 導入前必查專案狀態（Stars 趨勢、近期 Commit 頻率、是否標註 `Preview` / 測試版），將早期工具限縮在可容錯的輔助場景，避免直接掛載於不可逆的核心業務。
+
+### 3. 技術門檻與維運成本評估
+- 「免軟體費」不等於「零成本」：須明確盤點環境前置條件（GitHub/CLI 操作、依賴安裝、API Key 申請與配額控管），確認維護時間低於手動作業成本。
+
+## 操作檢查清單 (Checklist)
+- [ ] 已確認專案開源授權條款（個人／商用授權限制，例如免費僅限個人創作者）。
+- [ ] 已評估專案是否處於 Preview 階段，並備有資料備份或替代方案。
+- [ ] 已設定自備 API Key 的費用上限（Budget Alert / Rate Limit）。
+- [ ] 已盤點主要替代工具類別（如瀏覽器自動化 `Nod`、開源短片剪輯 `SupoClip`、本地向量檢索、AI 桌面助理等）是否真正契合現有瓶頸。
+
+## 常見陷阱與反模式 (Anti-Patterns)
+- **只看 Star 數與「免費」就全面替換現有流程**：忽略 Preview 專案的 API 變動與維護成本，導致工作流中斷。
+- **未設 API 額度上限**：本地自動化腳本或股票推播工具若出現迴圈錯誤，可能瞬間燒光 BYOK 額度。
+
+## 證據來源 (References)
+- 詳見 [references/sources.md](./references/sources.md)

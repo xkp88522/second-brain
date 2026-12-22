@@ -8,7 +8,7 @@ source_name: "YouTube 創作者實測影片（1c2HKgm8g3E）"
 credibility: "B"
 practicality: "Medium"
 tags: [Antigravity, Google-Flow, Muse, 無限畫布, AI短劇, 多媒體工作流]
-distilled_to_skill: "none"
+distilled_to_skill: "sb-ai-film-production-workflow"
 ---
 
 # Antigravity 串接 Google Flow 與 Muse 無限畫布：可視化 AI 短劇工作流
@@ -32,4 +32,4 @@ distilled_to_skill: "none"
 - **實用性評估**：`Medium` — 對影音／短劇創作者具備良好的流程設計參考價值（特別是「先鎖三視圖與首幀再批次生片」的資產思維），但非通用日常工作流。
 
 ## 技能內化筆記（若具備高度複用價值）
-- **對應技能**：無（屬特定影音工具鏈工作流，先歸檔作創意參考）。
+- **對應技能**：已整合內化為 [`sb-ai-film-production-workflow`](../../.agents/skills/sb-ai-film-production-workflow/SKILL.md)

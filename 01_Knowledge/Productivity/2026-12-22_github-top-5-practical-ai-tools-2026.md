@@ -8,7 +8,7 @@ source_name: "GitHub 社群整理"
 credibility: "B"
 practicality: "High"
 tags: [GitHub, AI工具, 開源專案, 生產力, 自動化]
-distilled_to_skill: "none"
+distilled_to_skill: "sb-opensource-ai-tool-eval"
 ---
 
 # GitHub 5大開源實用 AI 工具解析：股票分析與本地短影音剪輯
@@ -29,4 +29,4 @@ distilled_to_skill: "none"
 - **實用性評估**：`High` — 提供多個高實用性本地端或開源 AI 代理與工具，能直接應用於投資追蹤、筆記檢索與自動化工作流。
 
 ## 技能內化筆記
-- **對應技能**：無（未達技能內化門檻或屬單次事件資訊）
+- **對應技能**：已內化為 [`sb-opensource-ai-tool-eval`](../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md)

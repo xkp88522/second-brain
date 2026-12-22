@@ -8,7 +8,7 @@ source_name: "AI 內容創作者"
 credibility: "B"
 practicality: "High"
 tags: [ChatGPT, AI短劇, 專案管理, 提示詞工程, 影視創作]
-distilled_to_skill: "none"
+distilled_to_skill: "sb-ai-film-production-workflow"
 ---
 
 # 利用 ChatGPT 專案功能打造多部門 AI 影視製作劇組
@@ -29,4 +29,4 @@ distilled_to_skill: "none"
 - **實用性評估**：`High` — 提供可直接落實於 ChatGPT 專案的多部門分工與提示詞框架，能有效解決長篇 AI 創作的失憶與版本混亂問題。
 
 ## 技能內化筆記
-- **對應技能**：無（未達技能內化門檻或屬單次事件資訊）
+- **對應技能**：已內化為 [`sb-ai-film-production-workflow`](../../.agents/skills/sb-ai-film-production-workflow/SKILL.md)

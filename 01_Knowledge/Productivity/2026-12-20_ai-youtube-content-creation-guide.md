@@ -8,7 +8,7 @@ source_name: "LINE 投遞者分享"
 credibility: "B"
 practicality: "High"
 tags: [YouTube經營, AI自媒體, 內容創作, Editkin, 個人經驗]
-distilled_to_skill: "none"
+distilled_to_skill: "sb-ai-content-automation-ops"
 ---
 
 # AI時代YouTube自媒體經營：免花費課程與個人經驗結合法
@@ -29,4 +29,4 @@ distilled_to_skill: "none"
 - **實用性評估**：`High` — 提供清晰的AI自媒體工作流與「自身經驗＋AI輔助」的切入框架，能直接用於避開昂貴課程並落地執行。
 
 ## 技能內化筆記
-- **對應技能**：無（未達技能內化門檻或屬單次事件資訊）
+- **對應技能**：已內化並整合至 [`sb-ai-content-automation-ops`](../../.agents/skills/sb-ai-content-automation-ops/SKILL.md)
