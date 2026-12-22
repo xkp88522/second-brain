@@ -1,6 +1,7 @@
 # 證據來源 (References)
 
 ## 本地查核筆記
+- [2026-12-23_anthropic-ai-interaction-paradigm-shift.md](../../../01_Knowledge/AI_Tech/2026-12-23_anthropic-ai-interaction-paradigm-shift.md)（可信度：`B`｜實用度：`High`）
 - [2026-12-23_2026-top-ai-skills-ranking.md](../../../01_Knowledge/AI_Tech/2026-12-23_2026-top-ai-skills-ranking.md)（可信度：`B`｜實用度：`Medium`）
 - [2026-12-19_dan-martell-ai-agent-one-person-company.md](../../../01_Knowledge/AI_Tech/2026-12-19_dan-martell-ai-agent-one-person-company.md)（可信度：`B`｜實用度：`High`）
 - [2026-12-19_two-computer-claude-relay-workflow.md](../../../01_Knowledge/Productivity/2026-12-19_two-computer-claude-relay-workflow.md)（可信度：`B`｜實用度：`High`）

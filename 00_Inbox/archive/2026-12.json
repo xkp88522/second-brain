@@ -187,5 +187,16 @@
       "https://www.youtube.com/watch?v=Y0-sjLHNud8"
     ],
     "status": "done"
+  },
+  {
+    "id": "gh-23",
+    "issue_number": 23,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/23",
+    "received_at": "2026-12-23T01:08:59+08:00",
+    "processed_at": "2026-12-23T01:08:59+08:00",
+    "source": "github-issue-cloud",
+    "text": "文章連結：\n\n投遞內容（來自 LINE）：\n如果你现在用 AI，还是像半年前那样一步一步盯着它，其实已经落后了。Anthropic 最近 update 了新的玩法，以前很多有用的方法现在照用反而会拖慢它。\n\n1️⃣ 不要再凶 AI：以前写一堆「一定要、绝对不要」，结果没变好，成本还多出 23%。现在讲清楚要什么结果和原因就好，比如回客人 email，讲清楚语气要客气一点，因为他等了三天。\n2️⃣ MD file 要瘦身：不是不要 MD file，是塞太多旧 rule，它看不过来反而乱，定期丢给 AI 把过时的删掉就好。\n3️⃣ 做 skill 的方式换了：不用先写死 steps，先讲清楚目标和要看到的 output，比如 sales report 要有哪些 data、什么 format。先让它做，不满意再慢慢调，调到 OK 直接叫它把做法存成 skill，下次照做。只有顺序错一步就出事的流程，才需要先写死 steps。\n4️⃣ 不用每步点 approve，把收不回来的事锁住：Anthropic 测过，人一直点 approve 只拦下 14% 的危险操作，交给 AI 检查反而拦下 89%。可以改回来的放心交给它；删 file、发 email、过账这种收不回来的直接锁死，不要只在 chat 里口头交代。\n5️⃣ 不要只听它讲做完了：开工前先定好标准，做完叫它拿 screenshot 当证据，再开个新 chat 让另一个 AI 挑错，因为它没参与做，比较不会护着自己。\n\n所以现在用 AI，其实更像在带人，你定好目标和底线，做完看证据就好。",
+    "urls": [],
+    "status": "done"
   }
 ]
