@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-22 13:06",
+    "built_at": "2026-12-22 19:17",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 13,
+    "knowledge": 14,
     "ideas": 1,
     "external": 1,
     "skills": 6
@@ -65,6 +65,30 @@ window.SECOND_BRAIN_DATA = {
       "summary": "盤點 5 款 GitHub 熱門開源 AI 工具，涵蓋多市場股票分析、n8n 瀏覽器助理、開源短片剪輯、本地筆記向量檢索及吳恩達 AI 桌面同事，多數免軟體費並支援自備 API Key。",
       "path": "01_Knowledge/Productivity/2026-12-22_github-top-5-practical-ai-tools-2026.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>盤點 5 款 GitHub 熱門開源 AI 工具，涵蓋多市場股票分析、n8n 瀏覽器助理、開源短片剪輯、本地筆記向量檢索及吳恩達 AI 桌面同事，多數免軟體費並支援自備 API Key。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>股票分析工具</strong>：支援全球多主要股市自動分析，透過 API Key 串接 AI 解讀並推播至通訊軟體。</li><li><strong>Nod (n8n AI 助理)</strong>：n8n 團隊開發的瀏覽器操作 AI 助理，能自動處理網站表單、報價草擬等重複任務。</li><li><strong>SupoClip 開源剪輯</strong>：開源版長片轉直式短片工具，個人創作者免授權費，支援打分與動態字幕。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 工具皆真實存在於 GitHub 並受開發者關注，但屬開源社群專案，部分處於預覽階段或需技術門檻設定。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub 平台趨勢</a> — 經交叉比對，文中所述之各專案在 GitHub 上皆具備相對應的星數與開源屬性（如 n8n 的 Nod、OpenWorker 等）。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：多數工具需要一定的技術設定基礎（如 GitHub 操作、命令列或 API Key 申請），部分專案仍處於 Preview 或測試階段，穩定性需自行評估。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 提供多個高實用性本地端或開源 AI 代理與工具，能直接應用於投資追蹤、筆記檢索與自動化工作流。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：已內化為 <a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\"><code>sb-opensource-ai-tool-eval</code></a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-22_line-ai-cs-design.md",
+      "section": "knowledge",
+      "title": "免費 LINE 智慧秘書：Google Apps Script 串接 Gemini 實作教學",
+      "date": "2026-12-22",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://www.youtube.com/watch?v=LRzQuIM8GsE",
+      "source_name": "J3M 一分鐘AI教學",
+      "distilled_to_skill": "sb-line-ai-cs-design",
+      "tags": [
+        "LINE Bot",
+        "Google Apps Script",
+        "Gemini API",
+        "AI 客服",
+        "自動化"
+      ],
+      "summary": "介紹透過 Google Apps Script 免費串接 Google Gemini API 與 LINE Messaging API，打造零伺服器成本的個人專屬 LINE AI 智慧秘書。",
+      "path": "01_Knowledge/AI_Tech/2026-12-22_line-ai-cs-design.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>介紹透過 Google Apps Script 免費串接 Google Gemini API 與 LINE Messaging API，打造零伺服器成本的個人專屬 LINE AI 智慧秘書。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>免伺服器架構</strong>：利用 Google Apps Script (GAS) 作為後端 Webhook 接收與發送 LINE 訊息，無需額外租用雲端主機花費。</li><li><strong>Gemini API 串接</strong>：透過呼叫 Google Gemini API 處理自然語言理解與生成，賦予 LINE Bot 強大的對話與問答能力。</li><li><strong>零程式基礎門檻</strong>：提供標準化的程式碼範本與設定教學，讓非專業工程師也能在短時間內完成部署上線。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 技術架構基於 Google Apps Script 與官方 Gemini API，經實際操作與多數開發者社群證實可行。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://developers.google.com/apps-script\" target=\"_blank\" rel=\"noopener noreferrer\">Google Developers - Apps Script</a> — 證實 GAS 透過 Webhook 接收外部請求並串接 REST API 的可行性與免伺服器優勢。</li><li><a href=\"https://developers.line.biz/en/services/messaging-api/\" target=\"_blank\" rel=\"noopener noreferrer\">LINE Developers Messaging API</a> — 確認 LINE 官方帳號與外部伺服器進行互動的基本規範與 Webhook 設定方式。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：Google Apps Script 每日執行次數與執行時間有限制（針對免費帳號），若遇高流量或大量長文本互動可能會觸發配額上限。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 提供零成本、免架設伺服器的 LINE AI 客服與秘書建置方案，對個人與小團隊極具實用與落地價值。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-line-ai-cs-design/SKILL.md\">sb-line-ai-cs-design</a></li></ul>"
     },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-22_claude-desktop-skills-installation-guide.md",
@@ -431,7 +455,7 @@ window.SECOND_BRAIN_DATA = {
       "kind": "知識內化",
       "summary": "Use this skill when designing, reviewing, or deploying a low-cost LINE Official Account AI customer service bot or Messaging API automation: enforcing strict knowledge-base grounding to prevent hallucinations, implementing human handoff with cooldown windows, minimizing LINE message fees via Reply-First architecture, and adding anti-abuse rate limits.",
       "path": ".agents/skills/sb-line-ai-cs-design/SKILL.md",
-      "html": "<blockquote>來源：由第二大腦交叉查核開源實作 <code>nedctw/line-ai-cs</code>、LINE Messaging API 計費規範與輕量雲端託管實務後內化（可信度 <code>A</code>｜實用度 <code>High</code>）。<br>最後更新：2026-12-19</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>為小店、工作室、診所或個人品牌設計 LINE 官方帳號 AI 自動回覆客服。</li><li>審查 LINE Messaging API 機器人架構，降低月費成本與 AI 幻覺客訴風險。</li><li>設計「AI 自動回覆」與「真人客服接手」之間的交接流程。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 嚴格知識邊界（Grounded-Only 防幻覺）</h3>\n<ul><li>在 System Prompt 中寫死「<strong>僅能根據提供的店家資料（<code>SHOP_INFO</code>）作答</strong>」。</li><li>凡資料未明確記載的價格、庫存、預約名額、客製規則，<strong>禁止臆測回答「有」或「沒有」</strong>，必須統一回覆不確定並引導轉接真人。</li></ul>\n<h3>2. 閉環式轉真人與靜默接管窗口（Human Handoff + Cooldown）</h3>\n<ul><li>觸發條件：客人輸入關鍵字（如「真人」「專人」「客服」）或 AI 判斷超出知識邊界。</li><li>必須同時執行三個動作，缺一不可：</li></ul>\n<ol><li>用免費 Reply API 回覆客人「已通知專人協助」。</li><li>用 Push API 主動推播一則通知給店家本人（附<strong>客人顯示名稱＋最後幾句對話</strong>）。</li><li>啟動<strong>靜默窗口（建議 30 分鐘）</strong>：期間機器人不再回覆該客人，讓真人於 LINE 後台順暢接手不搶話。</li></ol>\n<h3>3. Reply-First 零費用控費架構</h3>\n<ul><li><strong>Reply Message（使用 <code>replyToken</code>）完全免費且不計入每月額度</strong>：所有常規一問一答、指令回覆皆應走 Reply API。</li><li><strong>Push Message 計入每月免費／付費額度</strong>：僅保留給真正需要主動觸發的通知（例如轉真人告警、非同步長任務完成回報）。</li><li>關閉 LINE 官方帳號內建的「自動回應訊息」，開啟「聊天」模式以利真人隨時介入。</li></ul>\n<h3>4. 輕量無狀態與防暴衝護欄</h3>\n<ul><li>單純 FAQ 客服可採無資料庫架構（不保存客人歷史對話），大幅降低個資風險與託管費用。</li><li>必備安全機制：驗證 <code>X-Line-Signature</code>（HMAC-SHA256）、加上單用戶頻率限制（例如每 10 分鐘上限 20 則），防止惡意洗訊息燒爆 AI API 額度。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>System Prompt 已明文禁止臆測資料外的價格、庫存與承諾。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>轉真人流程包含「回覆客人 ＋ 推播通知店家 ＋ 靜默 30 分鐘」完整閉環。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>常規回覆全部使用 <code>replyToken</code>（Reply API），不浪費 Push 額度。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已驗證 <code>X-Line-Signature</code> 簽章，並設定單用戶請求頻率上限。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>LINE Official Account Manager 已關閉內建「自動回應訊息」並開啟「聊天」。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>假轉真人</strong>：只回客人「已幫您轉接專人」卻沒有推播通知店家，造成客人乾等，體驗比沒有 AI 更糟。</li><li><strong>機器人搶話</strong>：真人已接手對話，機器人仍持續插嘴回覆，必須靠靜默窗口隔離。</li><li><strong>把常規回覆寫成 Push API</strong>：很快耗盡每月免費 200 則額度，平白產生訊息帳單。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+      "html": "<blockquote>來源：由第二大腦交叉查核開源實作 <code>nedctw/line-ai-cs</code>、LINE Messaging API 計費規範與輕量雲端託管實務後內化（可信度 <code>A</code>｜實用度 <code>High</code>）。<br>最後更新：2026-12-22</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>為小店、工作室、診所或個人品牌設計 LINE 官方帳號 AI 自動回覆客服。</li><li>審查 LINE Messaging API 機器人架構，降低月費成本與 AI 幻覺客訴風險。</li><li>設計「AI 自動回覆」與「真人客服接手」之間的交接流程。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 嚴格知識邊界（Grounded-Only 防幻覺）</h3>\n<ul><li>在 System Prompt 中寫死「<strong>僅能根據提供的店家資料（<code>SHOP_INFO</code>）作答</strong>」。</li><li>凡資料未明確記載的價格、庫存、預約名額、客製規則，<strong>禁止臆測回答「有」或「沒有」</strong>，必須統一回覆不確定並引導轉接真人。</li></ul>\n<h3>2. 閉環式轉真人與靜默接管窗口（Human Handoff + Cooldown）</h3>\n<ul><li>觸發條件：客人輸入關鍵字（如「真人」「專人」「客服」）或 AI 判斷超出知識邊界。</li><li>必須同時執行三個動作，缺一不可：</li></ul>\n<ol><li>用免費 Reply API 回覆客人「已通知專人協助」。</li><li>用 Push API 主動推播一則通知給店家本人（附<strong>客人顯示名稱＋最後幾句對話</strong>）。</li><li>啟動<strong>靜默窗口（建議 30 分鐘）</strong>：期間機器人不再回覆該客人，讓真人於 LINE 後台順暢接手不搶話。</li></ol>\n<h3>3. Reply-First 零費用控費架構</h3>\n<ul><li><strong>Reply Message（使用 <code>replyToken</code>）完全免費且不計入每月額度</strong>：所有常規一問一答、指令回覆皆應走 Reply API。</li><li><strong>Push Message 計入每月免費／付費額度</strong>：僅保留給真正需要主動觸發的通知（例如轉真人告警、非同步長任務完成回報）。</li><li>關閉 LINE 官方帳號內建的「自動回應訊息」，開啟「聊天」模式以利真人隨時介入。</li></ul>\n<h3>4. 輕量無狀態與防暴衝護欄</h3>\n<ul><li>單純 FAQ 客服可採無資料庫架構（不保存客人歷史對話），大幅降低個資風險與託管費用。</li><li>必備安全機制：驗證 <code>X-Line-Signature</code>（HMAC-SHA256）、加上單用戶頻率限制（例如每 10 分鐘上限 20 則），防止惡意洗訊息燒爆 AI API 額度。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>System Prompt 已明文禁止臆測資料外的價格、庫存與承諾。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>轉真人流程包含「回覆客人 ＋ 推播通知店家 ＋ 靜默 30 分鐘」完整閉環。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>常規回覆全部使用 <code>replyToken</code>（Reply API），不浪費 Push 額度。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已驗證 <code>X-Line-Signature</code> 簽章，並設定單用戶請求頻率上限。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>LINE Official Account Manager 已關閉內建「自動回應訊息」並開啟「聊天」。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>假轉真人</strong>：只回客人「已幫您轉接專人」卻沒有推播通知店家，造成客人乾等，體驗比沒有 AI 更糟。</li><li><strong>機器人搶話</strong>：真人已接手對話，機器人仍持續插嘴回覆，必須靠靜默窗口隔離。</li><li><strong>把常規回覆寫成 Push API</strong>：很快耗盡每月免費 200 則額度，平白產生訊息帳單。</li></ul>\n<h3>增量補充（2026-12-22：免費 LINE 智慧秘書：Google Apps Script 串接 Gemini 實作教學）</h3>\n<ul><li>原則一：利用 Google Apps Script 建立免伺服器的 Webhook 後端</li><li>原則二：妥善控管免費 API 呼叫額度與執行逾時限制</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認 LINE Messaging API 的 Channel Access Token 與 Secret 設定正確</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>檢查 Google Apps Script 部署權限是否設為「任何人皆可存取」</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：忽略 GAS 執行時間限制導致大量併發時請求逾時，應適當簡化對話上下文</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-sb-opensource-ai-tool-eval",

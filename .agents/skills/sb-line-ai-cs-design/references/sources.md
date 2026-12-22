@@ -1,6 +1,7 @@
 # 證據來源 (References)
 
 ## 本地查核筆記
+- [2026-12-22_line-ai-cs-design.md](../../../01_Knowledge/AI_Tech/2026-12-22_line-ai-cs-design.md)（可信度：`A`｜實用度：`High`）
 - [2026-12-19_nedctw-free-line-ai-customer-service.md](../../../01_Knowledge/AI_Tech/2026-12-19_nedctw-free-line-ai-customer-service.md)（可信度：`A`｜實用度：`High`）
 
 ## 外部權威與一手來源

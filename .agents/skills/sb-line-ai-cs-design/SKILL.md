@@ -10,7 +10,7 @@ description: >-
 # LINE AI 客服與低成本機器人設計原則 (LINE AI Customer Service Design)
 
 > 來源：由第二大腦交叉查核開源實作 `nedctw/line-ai-cs`、LINE Messaging API 計費規範與輕量雲端託管實務後內化（可信度 `A`｜實用度 `High`）。
-> 最後更新：2026-12-19
+> 最後更新：2026-12-22
 
 ## 適用情境 (When to Use)
 - 為小店、工作室、診所或個人品牌設計 LINE 官方帳號 AI 自動回覆客服。
@@ -50,6 +50,15 @@ description: >-
 - **假轉真人**：只回客人「已幫您轉接專人」卻沒有推播通知店家，造成客人乾等，體驗比沒有 AI 更糟。
 - **機器人搶話**：真人已接手對話，機器人仍持續插嘴回覆，必須靠靜默窗口隔離。
 - **把常規回覆寫成 Push API**：很快耗盡每月免費 200 則額度，平白產生訊息帳單。
+
+### 增量補充（2026-12-22：免費 LINE 智慧秘書：Google Apps Script 串接 Gemini 實作教學）
+- 原則一：利用 Google Apps Script 建立免伺服器的 Webhook 後端
+- 原則二：妥善控管免費 API 呼叫額度與執行逾時限制
+- **補充檢查點**：
+  - [ ] 確認 LINE Messaging API 的 Channel Access Token 與 Secret 設定正確
+  - [ ] 檢查 Google Apps Script 部署權限是否設為「任何人皆可存取」
+- **補充避坑提醒**：
+  - 陷阱：忽略 GAS 執行時間限制導致大量併發時請求逾時，應適當簡化對話上下文
 
 ## 證據來源 (References)
 - 詳見 [references/sources.md](./references/sources.md)
