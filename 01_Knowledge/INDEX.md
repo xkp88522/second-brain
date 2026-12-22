@@ -3,14 +3,15 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：10
-- 領域分布：AI_Tech: 4｜Productivity: 3｜Uncategorized: 3
-- 可信度分布：A: 1｜B: 6｜C: 3
+- 總條目數：11
+- 領域分布：AI_Tech: 5｜Productivity: 3｜Uncategorized: 3
+- 可信度分布：A: 1｜B: 7｜C: 3
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-22 | AI_Tech | 利用 ChatGPT 專案功能打造多部門 AI 影視製作劇組 | B | High | passive-line | - | [2026-12-22_chatgpt-project-ai-film-crew-management.md](./AI_Tech/2026-12-22_chatgpt-project-ai-film-crew-management.md) |
 | 2026-12-21 | Productivity | 上班族家長利用 Claude AI 營運三個 YouTube 頻道的三個月實戰經驗與方法論 | B | High | passive-line | sb-ai-content-automation-ops | [2026-12-21_claude-ai-youtube-automation-case-study.md](./Productivity/2026-12-21_claude-ai-youtube-automation-case-study.md) |
 | 2026-12-20 | Uncategorized | Facebook 影音短片連結評估與社群雜訊過濾 | C | Low | passive-line | - | [2026-12-20_fb-short-video-link-evaluation.md](./Uncategorized/2026-12-20_fb-short-video-link-evaluation.md) |
 | 2026-12-20 | Uncategorized | Facebook 影音短連結內容分析與查核限制 | C | Low | passive-line | - | [2026-12-20_facebook-video-link-verification.md](./Uncategorized/2026-12-20_facebook-video-link-verification.md) |
