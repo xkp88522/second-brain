@@ -1,6 +1,7 @@
 # 證據來源 (References)
 
 ## 本地查核筆記
+- [2026-12-22_claude-desktop-skills-installation-guide.md](../../../01_Knowledge/AI_Tech/2026-12-22_claude-desktop-skills-installation-guide.md)（可信度：`B`｜實用度：`High`）
 - [2026-12-22_github-top-5-practical-ai-tools-2026.md](../../../01_Knowledge/Productivity/2026-12-22_github-top-5-practical-ai-tools-2026.md)（可信度：`B`｜實用度：`High`）
 - [2026-12-20_h3-colab-queue-gpu-manager.md](../../../01_Knowledge/AI_Tech/2026-12-20_h3-colab-queue-gpu-manager.md)（可信度：`B`｜實用度：`Medium`）
 

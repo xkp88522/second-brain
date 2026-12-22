@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-22 10:10",
+    "built_at": "2026-12-22 13:06",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 12,
+    "knowledge": 13,
     "ideas": 1,
     "external": 1,
     "skills": 6
@@ -65,6 +65,30 @@ window.SECOND_BRAIN_DATA = {
       "summary": "盤點 5 款 GitHub 熱門開源 AI 工具，涵蓋多市場股票分析、n8n 瀏覽器助理、開源短片剪輯、本地筆記向量檢索及吳恩達 AI 桌面同事，多數免軟體費並支援自備 API Key。",
       "path": "01_Knowledge/Productivity/2026-12-22_github-top-5-practical-ai-tools-2026.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>盤點 5 款 GitHub 熱門開源 AI 工具，涵蓋多市場股票分析、n8n 瀏覽器助理、開源短片剪輯、本地筆記向量檢索及吳恩達 AI 桌面同事，多數免軟體費並支援自備 API Key。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>股票分析工具</strong>：支援全球多主要股市自動分析，透過 API Key 串接 AI 解讀並推播至通訊軟體。</li><li><strong>Nod (n8n AI 助理)</strong>：n8n 團隊開發的瀏覽器操作 AI 助理，能自動處理網站表單、報價草擬等重複任務。</li><li><strong>SupoClip 開源剪輯</strong>：開源版長片轉直式短片工具，個人創作者免授權費，支援打分與動態字幕。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 工具皆真實存在於 GitHub 並受開發者關注，但屬開源社群專案，部分處於預覽階段或需技術門檻設定。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub 平台趨勢</a> — 經交叉比對，文中所述之各專案在 GitHub 上皆具備相對應的星數與開源屬性（如 n8n 的 Nod、OpenWorker 等）。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：多數工具需要一定的技術設定基礎（如 GitHub 操作、命令列或 API Key 申請），部分專案仍處於 Preview 或測試階段，穩定性需自行評估。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 提供多個高實用性本地端或開源 AI 代理與工具，能直接應用於投資追蹤、筆記檢索與自動化工作流。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：已內化為 <a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\"><code>sb-opensource-ai-tool-eval</code></a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-22_claude-desktop-skills-installation-guide.md",
+      "section": "knowledge",
+      "title": "利用 Claude 桌面版快速安裝 AI Skills 與 5 個實用工具解析",
+      "date": "2026-12-22",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "B",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "",
+      "source_name": "LINE 投遞分享",
+      "distilled_to_skill": "sb-opensource-ai-tool-eval",
+      "tags": [
+        "Claude",
+        "AI Agents",
+        "Skills",
+        "工作流優化",
+        "開源工具"
+      ],
+      "summary": "介紹透過 Claude 桌面版 Code 分頁直接呼叫安裝社群開源 AI Skills 的方法，並解析 archify、huashu-design、i-have-adhd、antialgorithm 與 task-observer 等 5 個實用工具的應用場景。",
+      "path": "01_Knowledge/AI_Tech/2026-12-22_claude-desktop-skills-installation-guide.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>介紹透過 Claude 桌面版 Code 分頁直接呼叫安裝社群開源 AI Skills 的方法，並解析 archify、huashu-design、i-have-adhd、antialgorithm 與 task-observer 等 5 個實用工具的應用場景。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>Claude 桌面版安裝機制</strong>：需具備 Pro 付費方案（月繳 20 美元起），透過 Code 分頁將 GitHub 網址貼給 Claude 並指令安裝相關依賴（如 Node.js 或 Python）。</li><li><strong>四大精選工具功能</strong>：包含用講的就能生成網頁圖表的 archify、一鍵產出簡報與圖文的 huashu-design、提供重點先行回答的 i-have-adhd，以及激發多元創意的 antialgorithm。</li><li><strong>反思與反覆優化機制</strong>：透過 task-observer 在背景觀察使用者的修正習慣，持續優化並更新 Skill 的運作規則，達成符合個人方法論的 AI 協作。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 內容基於 Claude 桌面版功能與開源社群實際應用的專家經驗分享，邏輯合理但缺少官方大規模公開文件的多重驗證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://support.anthropic.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic Claude Desktop Documentation</a> — Claude 桌面版支援本地端程式碼互動與專案管理功能，與社群以文字指令安裝自定義技能（Skills）的模式相容。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：需要 Claude Pro 付費方案才能使用桌面版 Code 功能，且部分 Skills 需本機預先安裝 Node.js 或 Python 環境支援。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 具備高度可操作性，能直接指引獨立工作者透過 Claude 桌面版快速套用結構化工作流與各類生成工具。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\">sb-opensource-ai-tool-eval</a></li></ul>"
     },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-22_chatgpt-project-ai-film-crew-management.md",
@@ -417,7 +441,7 @@ window.SECOND_BRAIN_DATA = {
       "kind": "知識內化",
       "summary": "Use this skill when evaluating, selecting, or adopting open-source and local-first AI tools (stock analysis, browser assistants like Nod, local short-clip editors like SupoClip, local vector search, or AI desktop coworkers): checking BYOK cost control, preview-stage stability risks, and local setup prerequisites.",
       "path": ".agents/skills/sb-opensource-ai-tool-eval/SKILL.md",
-      "html": "<blockquote>來源：由第二大腦查核高可信度（B）且高實用性（High）GitHub 開源 AI 工具實務整理後內化。<br>最後更新：2026-12-22</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>評估以 GitHub 開源工具取代高月費 SaaS（如股票 AI 分析、長片轉直式短片、瀏覽器重複任務助理、本地筆記向量檢索）。</li><li>規劃「免軟體授權費＋自備 API Key（BYOK）」的低成本個人生產力工具鏈。</li><li>審查標榜「免費開源」的早期 AI 專案是否適合導入正式工作流。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. BYOK 成本與隱私優先（Bring Your Own Key &amp; Local-First）</h3>\n<ul><li>優先選擇支援自備 API Key（BYOK）與本地端資料處理（如本地向量檢索、本地剪輯）的開源專案，避免訂閱費鎖定與敏感資料外流。</li></ul>\n<h3>2. 成熟度與 Preview 風險分級</h3>\n<ul><li>導入前必查專案狀態（Stars 趨勢、近期 Commit 頻率、是否標註 <code>Preview</code> / 測試版），將早期工具限縮在可容錯的輔助場景，避免直接掛載於不可逆的核心業務。</li></ul>\n<h3>3. 技術門檻與維運成本評估</h3>\n<ul><li>「免軟體費」不等於「零成本」：須明確盤點環境前置條件（GitHub/CLI 操作、依賴安裝、API Key 申請與配額控管），確認維護時間低於手動作業成本。</li></ul>\n<h3>4. 免費雲端算力／Colab 輔助工具的佇列與條款檢核</h3>\n<ul><li>針對掛載於 Google Colab 等免費／限額 GPU 環境的開源輔助工具（如 <code>h3-colab-queue</code> 佇列管理與 VM 防斷線守衛），應評估其是否具備 <strong>單任務排隊防 OOM 崩潰</strong>、<strong>斷線／逾時保護</strong> 與 <strong>本地狀態監控</strong>。</li><li>導入前須核對雲端平台的服務條款（ToS）與防閒置政策，避免因自動保活腳本觸發帳號或 GPU 配額限制，且不可將其視為無上限正式生產伺服器。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已確認專案開源授權條款（個人／商用授權限制，例如免費僅限個人創作者）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已評估專案是否處於 Preview 階段，並備有資料備份或替代方案。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已設定自備 API Key 的費用上限（Budget Alert / Rate Limit）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已盤點主要替代工具類別（如瀏覽器自動化 <code>Nod</code>、開源短片剪輯 <code>SupoClip</code>、本地向量檢索、AI 桌面助理等）是否真正契合現有瓶頸。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若為 Google Colab / 雲端 GPU 輔助腳本，已確認具佇列防 OOM 機制且符合平台 ToS 與配額限制。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>只看 Star 數與「免費」就全面替換現有流程</strong>：忽略 Preview 專案的 API 變動與維護成本，導致工作流中斷。</li><li><strong>未設 API 額度上限</strong>：本地自動化腳本或股票推播工具若出現迴圈錯誤，可能瞬間燒光 BYOK 額度。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+      "html": "<blockquote>來源：由第二大腦查核高可信度（B）且高實用性（High）GitHub 開源 AI 工具實務整理後內化。<br>最後更新：2026-12-22</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>評估以 GitHub 開源工具取代高月費 SaaS（如股票 AI 分析、長片轉直式短片、瀏覽器重複任務助理、本地筆記向量檢索）。</li><li>規劃「免軟體授權費＋自備 API Key（BYOK）」的低成本個人生產力工具鏈。</li><li>審查標榜「免費開源」的早期 AI 專案是否適合導入正式工作流。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. BYOK 成本與隱私優先（Bring Your Own Key &amp; Local-First）</h3>\n<ul><li>優先選擇支援自備 API Key（BYOK）與本地端資料處理（如本地向量檢索、本地剪輯）的開源專案，避免訂閱費鎖定與敏感資料外流。</li></ul>\n<h3>2. 成熟度與 Preview 風險分級</h3>\n<ul><li>導入前必查專案狀態（Stars 趨勢、近期 Commit 頻率、是否標註 <code>Preview</code> / 測試版），將早期工具限縮在可容錯的輔助場景，避免直接掛載於不可逆的核心業務。</li></ul>\n<h3>3. 技術門檻與維運成本評估</h3>\n<ul><li>「免軟體費」不等於「零成本」：須明確盤點環境前置條件（GitHub/CLI 操作、依賴安裝、API Key 申請與配額控管），確認維護時間低於手動作業成本。</li></ul>\n<h3>4. 免費雲端算力／Colab 輔助工具的佇列與條款檢核</h3>\n<ul><li>針對掛載於 Google Colab 等免費／限額 GPU 環境的開源輔助工具（如 <code>h3-colab-queue</code> 佇列管理與 VM 防斷線守衛），應評估其是否具備 <strong>單任務排隊防 OOM 崩潰</strong>、<strong>斷線／逾時保護</strong> 與 <strong>本地狀態監控</strong>。</li><li>導入前須核對雲端平台的服務條款（ToS）與防閒置政策，避免因自動保活腳本觸發帳號或 GPU 配額限制，且不可將其視為無上限正式生產伺服器。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已確認專案開源授權條款（個人／商用授權限制，例如免費僅限個人創作者）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已評估專案是否處於 Preview 階段，並備有資料備份或替代方案。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已設定自備 API Key 的費用上限（Budget Alert / Rate Limit）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已盤點主要替代工具類別（如瀏覽器自動化 <code>Nod</code>、開源短片剪輯 <code>SupoClip</code>、本地向量檢索、AI 桌面助理等）是否真正契合現有瓶頸。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若為 Google Colab / 雲端 GPU 輔助腳本，已確認具佇列防 OOM 機制且符合平台 ToS 與配額限制。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>只看 Star 數與「免費」就全面替換現有流程</strong>：忽略 Preview 專案的 API 變動與維護成本，導致工作流中斷。</li><li><strong>未設 API 額度上限</strong>：本地自動化腳本或股票推播工具若出現迴圈錯誤，可能瞬間燒光 BYOK 額度。</li></ul>\n<h3>增量補充（2026-12-22：利用 Claude 桌面版快速安裝 AI Skills 與 5 個實用工具解析）</h3>\n<ul><li>環境預檢：確認本機是否具備 Node.js 18+ 或 Python 環境，並交由 Claude 協助安裝缺少的相依套件。</li><li>分流應用：依據需求選擇對應的 Skill（如架構圖、簡報設計、回答精簡化或創意發想），避免過度消耗用量。</li><li>反覆優化：啟用監控機制（如 task-observer），根據日常修正行為持續校準 Skill 的運作原則。</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認 Claude 桌面版方案與 Code 分頁存取權限</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>提供正確的 GitHub 技能儲存庫網址給 Claude</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>檢查本機執行環境（Node.js / Python）是否齊全</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>驗證工具輸出結果是否符合預期規範</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：在免費版網頁版 Claude 嘗試使用需要 Code 分頁與本地環境支援的 Skills 安裝指令。</li><li>替代做法：升級至 Pro 方案並使用桌面版，或改用手動配置設定檔的方式部署。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-second-brain-workflow",
