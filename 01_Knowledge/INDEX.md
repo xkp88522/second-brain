@@ -3,14 +3,15 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：14
-- 領域分布：AI_Tech: 7｜Productivity: 4｜Uncategorized: 3
-- 可信度分布：A: 2｜B: 9｜C: 3
+- 總條目數：15
+- 領域分布：AI_Tech: 8｜Productivity: 4｜Uncategorized: 3
+- 可信度分布：A: 2｜B: 10｜C: 3
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-23 | AI_Tech | 2026年十大必學AI技能與工具排行評析 | B | Medium | passive-line | sb-ai-agent-ops-playbook | [2026-12-23_2026-top-ai-skills-ranking.md](./AI_Tech/2026-12-23_2026-top-ai-skills-ranking.md) |
 | 2026-12-22 | Productivity | GitHub 5大開源實用 AI 工具解析：股票分析與本地短影音剪輯 | B | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-22_github-top-5-practical-ai-tools-2026.md](./Productivity/2026-12-22_github-top-5-practical-ai-tools-2026.md) |
 | 2026-12-22 | AI_Tech | 免費 LINE 智慧秘書：Google Apps Script 串接 Gemini 實作教學 | A | High | passive-line | sb-line-ai-cs-design | [2026-12-22_line-ai-cs-design.md](./AI_Tech/2026-12-22_line-ai-cs-design.md) |
 | 2026-12-22 | AI_Tech | 利用 Claude 桌面版快速安裝 AI Skills 與 5 個實用工具解析 | B | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-22_claude-desktop-skills-installation-guide.md](./AI_Tech/2026-12-22_claude-desktop-skills-installation-guide.md) |

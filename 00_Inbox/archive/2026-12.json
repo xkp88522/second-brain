@@ -174,5 +174,18 @@
       "https://www.youtube.com/watch?v=LRzQuIM8GsE"
     ],
     "status": "done"
+  },
+  {
+    "id": "gh-22",
+    "issue_number": 22,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/22",
+    "received_at": "2026-12-23T01:01:02+08:00",
+    "processed_at": "2026-12-23T01:01:02+08:00",
+    "source": "github-issue-cloud",
+    "text": "文章連結：\nhttps://www.youtube.com/watch?v=Y0-sjLHNud8\n\n投遞內容（來自 LINE）：\nhttps://www.youtube.com/watch?v=Y0-sjLHNud8",
+    "urls": [
+      "https://www.youtube.com/watch?v=Y0-sjLHNud8"
+    ],
+    "status": "done"
   }
 ]
