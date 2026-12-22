@@ -294,23 +294,23 @@ def build_prompt(issue_title: str, issue_body: str, urls: list[str], url_preview
     {{"name": "來源名稱", "url": "https://...", "finding": "證實／補充／質疑的重點"}}
   ],
   "biases_and_limits": "潛在偏誤、利益衝突、法規或適用條件限制",
-  "should_distill_skill": false,
-  "skill": null
+  "should_distill_skill": true,
+  "skill": {{
+    "slug": "既有或新建的 sb-short-english-topic（優先複用現有技能清單中的相近 slug 做增量補充）",
+    "title": "技能中文名稱",
+    "description": "Third-person English description of when any AI agent should load this skill.",
+    "when_to_use": ["適用情境1", "適用情境2"],
+    "principles": ["原則一：具體可執行規則", "原則二：..."],
+    "checklist": ["檢查項目1", "檢查項目2"],
+    "anti_patterns": ["陷阱：說明與替代做法"]
+  }}
 }}
 ```
 
-僅當 `note_type == "knowledge"` 且 `credibility` 為 `S` / `A` / `B` 且 `practicality == "High"` 且內容包含高度可重複執行的跨任務方法論／決策框架／檢查清單時，才將 `should_distill_skill` 設為 `true` 並填寫 `skill` 物件：
-```json
-"skill": {{
-  "slug": "sb-short-english-topic",
-  "title": "技能中文名稱",
-  "description": "Third-person English description of when any AI agent should load this skill.",
-  "when_to_use": ["適用情境1", "適用情境2"],
-  "principles": ["原則一：具體可執行規則", "原則二：..."],
-  "checklist": ["檢查項目1", "檢查項目2"],
-  "anti_patterns": ["陷阱：說明與替代做法"]
-}}
-```
+### 主動技能內化規則（務必嚴格遵守）
+- 凡 `note_type == "knowledge"` 且 `credibility` 為 `S` / `A` / `B` 且 `practicality` 為 `High` 或 `Medium` 時，**預設必須主動整理並內化為技能**（`should_distill_skill: true`）。
+- **優先整併（Merge-First）**：先比對上方「現有技能清單」，若主題或工具領域相近，**必須直接沿用該既有 `sb-*` 的 slug**，並在 `principles` / `checklist` / `anti_patterns` 中提供本次新增的可執行補充要點（系統會自動增量附加，不會覆蓋既有內容）；僅在屬全新獨立領域方法論時建立新 `sb-<topic-slug>`。
+- 僅當 `credibility` 為 `C` / `D`（未證實、誇大、不實或無法解析之連結）或 `practicality == "Low"`（純一次性雜訊）時，才設為 `"should_distill_skill": false, "skill": null`。
 """
 
 
@@ -464,7 +464,12 @@ def write_distilled_skill(data: dict, note_path: Path, today: str) -> str:
     cred = str(data.get("credibility", "")).upper()
     prac = str(data.get("practicality", "")).capitalize()
     skill = data.get("skill")
-    if not (data.get("should_distill_skill") and cred in ("S", "A", "B") and prac == "High" and isinstance(skill, dict)):
+    if not (
+        data.get("should_distill_skill")
+        and cred in ("S", "A", "B")
+        and prac in ("High", "Medium")
+        and isinstance(skill, dict)
+    ):
         return "none"
 
     raw_slug = sanitize_slug(skill.get("slug", ""), fallback="")
@@ -475,11 +480,60 @@ def write_distilled_skill(data: dict, note_path: Path, today: str) -> str:
     skill_dir = ROOT / ".agents" / "skills" / slug
     refs_dir = skill_dir / "references"
     refs_dir.mkdir(parents=True, exist_ok=True)
+    skill_md_path = skill_dir / "SKILL.md"
+    sources_md_path = refs_dir / "sources.md"
+    rel_note = note_path.relative_to(ROOT).as_posix()
 
-    when_lines = "\n".join(f"- {x}" for x in (skill.get("when_to_use") or ["設計或審查相關領域工作流時"]))
-    prin_lines = "\n".join(f"{i}. {x}" for i, x in enumerate(skill.get("principles") or [], start=1))
-    chk_lines = "\n".join(f"- [ ] {x}" for x in (skill.get("checklist") or ["已依核心原則逐項檢核"]))
-    anti_lines = "\n".join(f"- {x}" for x in (skill.get("anti_patterns") or ["避免未經查核直接套用誇張案例"]))
+    when_items = [str(x).strip() for x in (skill.get("when_to_use") or []) if str(x).strip()]
+    prin_items = [str(x).strip() for x in (skill.get("principles") or []) if str(x).strip()]
+    chk_items = [str(x).strip() for x in (skill.get("checklist") or []) if str(x).strip()]
+    anti_items = [str(x).strip() for x in (skill.get("anti_patterns") or []) if str(x).strip()]
+
+    if skill_md_path.exists():
+        # 安全增量整併（Merge-First）：保留原有技能內容，於證據來源區前附加本次新原則與檢查點
+        existing_md = skill_md_path.read_text(encoding="utf-8")
+        existing_md = re.sub(r"(> 最後更新：)[^\n]+", rf"\g<1>{today}", existing_md, count=1)
+
+        note_title = (data.get("title") or note_path.stem).strip()
+        add_blocks = [f"### 增量補充（{today}：{note_title}）"]
+        if prin_items:
+            add_blocks.extend(f"- {p}" for p in prin_items)
+        if chk_items:
+            add_blocks.append("- **補充檢查點**：")
+            add_blocks.extend(f"  - [ ] {c}" for c in chk_items)
+        if anti_items:
+            add_blocks.append("- **補充避坑提醒**：")
+            add_blocks.extend(f"  - {a}" for a in anti_items)
+        addition = "\n".join(add_blocks) + "\n\n"
+
+        anchor = "## 證據來源 (References)"
+        if anchor in existing_md:
+            existing_md = existing_md.replace(anchor, addition + anchor, 1)
+        else:
+            existing_md = existing_md.rstrip() + "\n\n" + addition
+        skill_md_path.write_text(existing_md, encoding="utf-8")
+
+        # 追加來源紀錄（避免重複）
+        new_src_line = f"- [{note_path.name}](../../../{rel_note})（可信度：`{cred}`｜實用度：`{prac}`）"
+        if sources_md_path.exists():
+            src_text = sources_md_path.read_text(encoding="utf-8")
+            if note_path.name not in src_text:
+                if "## 本地查核筆記" in src_text:
+                    src_text = src_text.replace("## 本地查核筆記\n", f"## 本地查核筆記\n{new_src_line}\n", 1)
+                else:
+                    src_text = src_text.rstrip() + f"\n{new_src_line}\n"
+                sources_md_path.write_text(src_text, encoding="utf-8")
+        else:
+            sources_md_path.write_text(
+                f"# 證據來源 (References)\n\n## 本地查核筆記\n{new_src_line}\n",
+                encoding="utf-8",
+            )
+        return slug
+
+    when_lines = "\n".join(f"- {x}" for x in (when_items or ["設計或審查相關領域工作流時"]))
+    prin_lines = "\n".join(f"{i}. {x}" for i, x in enumerate(prin_items or [data.get("summary", "")], start=1))
+    chk_lines = "\n".join(f"- [ ] {x}" for x in (chk_items or ["已依核心原則逐項檢核"]))
+    anti_lines = "\n".join(f"- {x}" for x in (anti_items or ["避免未經查核直接套用誇張案例"]))
 
     desc = (skill.get("description") or f"Reusable distilled playbook from Second Brain: {skill.get('title', slug)}.").replace("\n", " ").strip()
     skill_md = f"""---
@@ -490,7 +544,7 @@ description: >-
 
 # {skill.get('title', slug)}
 
-> 來源：由第二大腦雲端查核高可信度（{cred}）且高實用性（{prac}）知識後內化。
+> 來源：由第二大腦雲端主動內化（可信度 `{cred}`｜實用度 `{prac}`）。
 > 最後更新：{today}
 
 ## 適用情境 (When to Use)
@@ -508,9 +562,8 @@ description: >-
 ## 證據來源 (References)
 - 詳見 [references/sources.md](./references/sources.md)
 """
-    (skill_dir / "SKILL.md").write_text(skill_md, encoding="utf-8")
+    skill_md_path.write_text(skill_md, encoding="utf-8")
 
-    rel_note = note_path.relative_to(ROOT).as_posix()
     src_md = f"""# 證據來源 (References)
 
 ## 本地查核筆記
@@ -519,7 +572,7 @@ description: >-
 ## 原始來源
 - {data.get('source_name', '外部來源')}：{data.get('source_url') or '（見筆記內交叉比對來源）'}
 """
-    (refs_dir / "sources.md").write_text(src_md, encoding="utf-8")
+    sources_md_path.write_text(src_md, encoding="utf-8")
     return slug
 
 

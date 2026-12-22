@@ -54,17 +54,20 @@ description: >-
 ### Step 4：總結與每日簡報
 1. 參照 `03_Templates/daily-digest.md`，撰寫今日簡報至 `02_Digests/YYYY-MM-DD.md`。
 
-### Step 5：學習內化為跨代理技能
-檢查本日歸檔的所有知識卡片，若符合以下 **任一條件**，立即執行技能內化（或增量更新既有技能）：
-- 該內容同時滿足 **`credibility` ∈ {S, A, B}** 且 **`practicality == High`**，且包含可重複應用的方法論、決策框架、檢查清單、技術模式或避坑法則。
-- 或同一主題在 `01_Knowledge/` 已累積 ≥ 2 篇相關卡片，值得抽象為專項技能。
-
-內化步驟：
-1. 優先檢查 `SKILLS_REGISTRY.md` 與 `.agents/skills/`：若已有相近主題技能（`sb-*`），直接增量更新其 `SKILL.md` 與 `references/sources.md`，避免技能碎片化。
-2. 若為全新主題，參照 `03_Templates/distilled-skill.md` 建立：
-   - `.agents/skills/sb-<topic-slug>/SKILL.md`
-   - `.agents/skills/sb-<topic-slug>/references/sources.md`
-3. 回填對應知識卡片 frontmatter 的 `distilled_to_skill: "sb-<topic-slug>"`。
+### Step 5：主動整理並內化為跨代理技能（Proactive Merge-First）
+1. **巡檢全部未內化的合格知識卡片**（包含本日新增與先前由雲端／手動歸檔者）：
+   ```powershell
+   python P:\第二大腦\scripts\audit_undistilled.py
+   ```
+2. **主動內化門檻**：
+   - 凡滿足 **`credibility` ∈ {S, A, B}** 且 **`practicality` ∈ {High, Medium}** 的知識卡片，皆**主動整理並內化**為可複用的操作原則、檢查清單或選型準則。
+   - **安全護欄**：`credibility` 為 `C` / `D` 或 `practicality == Low`（如無法解析連結、純八卦雜訊）嚴禁內化為技能。
+3. **內化步驟（優先增量整併，避免技能碎片化）**：
+   1. 讀取 `SKILLS_REGISTRY.md` 與 `.agents/skills/sb-*`：若已有相近主題技能，直接增量更新其 `SKILL.md`（補充新原則／檢查點／反模式）與 `references/sources.md`。
+   2. 若為全新主題，參照 `03_Templates/distilled-skill.md` 建立：
+      - `.agents/skills/sb-<topic-slug>/SKILL.md`
+      - `.agents/skills/sb-<topic-slug>/references/sources.md`
+   3. 回填對應知識卡片 frontmatter 的 `distilled_to_skill: "sb-<topic-slug>"` 並更新文末「技能內化筆記」連結。
 
 ### Step 6：一鍵更新索引、同步跨代理技能、重建網頁並發布至 GitHub Pages
 執行發布管線腳本：

@@ -19,8 +19,10 @@
    - 用 **極簡文字（30～80 字）** 提煉結論、查核結果與行動價值。
    - 產出每日簡報至 `02_Digests/YYYY-MM-DD.md`。
    - 執行 `python scripts/publish_site.py` 重新建置響應式網頁資料（`docs/`）並自動 commit & push 至 GitHub Pages，讓使用者隨時透過手機或電腦瀏覽最新內容。
-5. **學習（Distill into Cross-Agent Skills）**
-   - 僅將 **可信度 S/A/B 且 實用度 High**、具備跨任務複用價值的方法論／框架／原則，內化為標準 Agent Skill（遵循 `03_Templates/distilled-skill.md`），命名為 `.agents/skills/sb-<topic-slug>/SKILL.md`。
+5. **學習（Proactive Skill Distillation — 主動整理並內化為跨代理技能）**
+   - **預設主動內化**：凡進入 `01_Knowledge/` 且 **可信度 ∈ {S, A, B}** 且 **實用度 ∈ {High, Medium}** 的知識卡片，皆必須**主動整理並內化為標準 Agent Skill**（`C`/`D` 存疑不實或 `Low` 雜訊仍嚴禁內化，避免污染代理行為）。
+   - **優先增量整併（Merge-First）**：內化前先比對 `SKILLS_REGISTRY.md` 與 `.agents/skills/sb-*`；若與既有技能屬相近主題，優先將可執行原則、檢查項目與避坑提醒增量整併至既有技能，避免碎片化；若屬全新獨立方法論，則依 `03_Templates/distilled-skill.md` 建立新技能 `.agents/skills/sb-<topic-slug>/SKILL.md`。
+   - **定期主動巡檢**：每次執行每日例行作業或處理新投遞時，順帶執行 `python scripts/audit_undistilled.py`，主動補齊知識庫中任何尚未內化的合格卡片。
    - 每次新增或更新技能後，必須執行 `python scripts/sync_skills.py`（或 `publish_site.py` 一併執行），將技能同步至全域 `~/.gemini/config/skills/` 並更新 `SKILLS_REGISTRY.md`，確保本機所有對話及其他代理（Antigravity、Claude Code、Cursor、Codex 等）皆可直接讀取。
 
 ## 目錄地圖
