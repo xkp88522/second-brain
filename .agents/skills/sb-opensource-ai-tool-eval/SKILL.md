@@ -56,5 +56,11 @@ description: >-
   - 陷阱：在免費版網頁版 Claude 嘗試使用需要 Code 分頁與本地環境支援的 Skills 安裝指令。
   - 替代做法：升級至 Pro 方案並使用桌面版，或改用手動配置設定檔的方式部署。
 
+### 增量補充（2026-12-24：本地推論／語音／系統腳本授權與閉源套件對照）
+- **授權條款精細分級**：除區分個人／商用外，須明確檢查 `AGPL-3.0`（修改後對外提供網路服務具開源傳染性，如 `VoiceStudio`）與 `NOASSERTION`（授權不明，僅限個人檢視原始碼後自用，如 `cleanyourtv`），商用優先選 `Apache-2.0` / `MIT`（如 `Magnitude`）。
+- **本地資源分層與協議整合**：評估本地 AI 引擎時，優先檢查是否支援 **GPU/RAM/SSD 分層卸載**（突破 VRAM 上限）及是否提供 **本地 API / MCP** 介面以取代高月費雲端 SaaS。
+- **系統清理腳本可逆原則**：涉及 ADB 或系統設定修改的開源工具，僅採用「非破壞性停用（Reversible Disable）」且附帶還原指令的方案。
+- **閉源商業 AI 套件對照**：面對 All-in-One 閉源 AI 辦公軟體（如 `AI Office Studio`），先核對機密資料留存邊界與訂閱鎖定風險，非必要不取代可控的本地端／BYOK 工作流。
+
 ## 證據來源 (References)
 - 詳見 [references/sources.md](./references/sources.md)

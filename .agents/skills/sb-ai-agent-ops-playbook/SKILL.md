@@ -86,5 +86,10 @@ description: >-
   - 陷阱：在提示詞中寫入大量冗長且互相衝突的強制規則，導致 AI 認知負荷過高或成本增加。
   - 陷阱：依賴人工手動點擊每一步 Approve 來攔截風險，忽略人為疲勞盲點（實測僅攔下 14%）。
 
+### 增量補充（2026-12-24：Lauren Tan (poteto) `pstack` 與 `brainmaxxing` 工程工作流）
+- **動手前需求重述對齊**：寫碼或執行複雜任務前，先讓 AI 重述需求與邊界條件並蒐集一手證據（`pstack` 反垃圾碼原則），避免方向錯誤造成重工。
+- **執行期實證抓錯**：不採信 AI 口頭回報「已完成」，強制以實際執行結果、測試輸出或 Runtime Verification 作為驗收依據。
+- **三階段記憶反思循環（`brainmaxxing`）**：任務收尾跑 `/reflect` 沉澱教訓、定期跑 `/ruminate` 挖掘歷史脈絡、並用 `/meditate` 主動修剪過時或互相矛盾的規則筆記，確保同類錯誤不重複發生。
+
 ## 證據來源 (References)
 - 詳見 [references/sources.md](./references/sources.md)

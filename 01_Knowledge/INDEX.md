@@ -3,14 +3,19 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：16
-- 領域分布：AI_Tech: 9｜Productivity: 4｜Uncategorized: 3
-- 可信度分布：A: 2｜B: 11｜C: 3
+- 總條目數：21
+- 領域分布：AI_Tech: 12｜Productivity: 6｜Uncategorized: 3
+- 可信度分布：A: 4｜B: 12｜C: 3｜S: 2
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-24 | Productivity | CleanYourTV：透過 Wi-Fi ADB 一鍵淨化 Android/Google TV 廣告與臃腫軟體 | A | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_cleanyourtv-android-tv-debloat.md](./Productivity/2026-12-24_cleanyourtv-android-tv-debloat.md) |
+| 2026-12-24 | Productivity | AI Office Studio：整合文書、PDF 與行事曆的跨平台閉源 AI 辦公套件評估 | B | Medium | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_ai-office-suite-eval.md](./Productivity/2026-12-24_ai-office-suite-eval.md) |
+| 2026-12-24 | AI_Tech | VoiceStudio：開源全本地端 ElevenLabs 替代方案（支援 646 語言與 MCP） | S | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_voicestudio-local-elevenlabs-alternative.md](./AI_Tech/2026-12-24_voicestudio-local-elevenlabs-alternative.md) |
+| 2026-12-24 | AI_Tech | Magnitude：跨 GPU/RAM/SSD 分層執行的 Rust 開源本地推論引擎 | S | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_magnitude-local-inference-engine.md](./AI_Tech/2026-12-24_magnitude-local-inference-engine.md) |
+| 2026-12-24 | AI_Tech | Lauren Tan (poteto) 開源 AI 工程技能：pstack 與 brainmaxxing 實戰解析 | A | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md](./AI_Tech/2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md) |
 | 2026-12-23 | AI_Tech | Anthropic 最新 AI 互動範式：從細節糾結轉向目標驅動與防禦鎖定 | B | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-23_anthropic-ai-interaction-paradigm-shift.md](./AI_Tech/2026-12-23_anthropic-ai-interaction-paradigm-shift.md) |
 | 2026-12-23 | AI_Tech | 2026年十大必學AI技能與工具排行評析 | B | Medium | passive-line | sb-ai-agent-ops-playbook | [2026-12-23_2026-top-ai-skills-ranking.md](./AI_Tech/2026-12-23_2026-top-ai-skills-ranking.md) |
 | 2026-12-22 | Productivity | GitHub 5大開源實用 AI 工具解析：股票分析與本地短影音剪輯 | B | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-22_github-top-5-practical-ai-tools-2026.md](./Productivity/2026-12-22_github-top-5-practical-ai-tools-2026.md) |

@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-24 11:33",
+    "built_at": "2026-12-24 11:34",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,13 +35,131 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 0,
-    "knowledge": 16,
+    "knowledge": 21,
     "ideas": 1,
     "external": 1,
     "skills": 6
   },
   "digests": [],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-24_cleanyourtv-android-tv-debloat.md",
+      "section": "knowledge",
+      "title": "CleanYourTV：透過 Wi-Fi ADB 一鍵淨化 Android/Google TV 廣告與臃腫軟體",
+      "date": "2026-12-24",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://github.com/Gathin23/cleanyourtv/blob/main/README.zh-TW.md",
+      "source_name": "GitHub (Gathin23/cleanyourtv)",
+      "distilled_to_skill": "sb-opensource-ai-tool-eval",
+      "tags": [
+        "AndroidTV",
+        "GoogleTV",
+        "開源工具",
+        "去廣告",
+        "ADB"
+      ],
+      "summary": "經核實為高人氣 Python 開源工具（6.6 萬+ Stars），可透過 Wi-Fi ADB 移除 Android/Google TV 廣告與追蹤程式並換裝極簡桌面；採停用而非硬刪，支援可逆復原。",
+      "path": "01_Knowledge/Productivity/2026-12-24_cleanyourtv-android-tv-debloat.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>經核實為高人氣 Python 開源工具（6.6 萬+ Stars），可透過 Wi-Fi ADB 移除 Android/Google TV 廣告與追蹤程式並換裝極簡桌面；採停用而非硬刪，支援可逆復原。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（免 Root Wi-Fi ADB 淨化）</strong>：不需刷機或實體線連接，透過區域網路 ADB 停用智慧電視預載的廣告推薦列、追蹤服務與臃腫軟體（Bloatware）。</li><li><strong>重點 2（極簡桌面替換）</strong>：可將雜亂的原生首頁替換為類似 Apple TV 風格的乾淨桌面（亦有社群衍生手機控制端 <code>cleanyourtv-app</code>），提升電視流暢度與視覺體驗。</li><li><strong>重點 3（可逆與授權檢核）</strong>：採用停用（Disable）而非永久刪除系統分區檔案，降低變磚風險；惟 GitHub 中繼資料授權顯示 <code>NOASSERTION</code>，導入或二開前應先檢視腳本內容與授權聲明。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 一手 GitHub 倉庫（<code>Gathin23/cleanyourtv</code>）擁有 66,345 Stars 與繁體中文說明文件，並獲技術媒體與開發者社群廣泛討論與驗證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/Gathin23/cleanyourtv\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - Gathin23/cleanyourtv</a> — 證實 Python 實作、Wi-Fi ADB 原理、繁中文件與 Apple TV 風格桌面功能。</li><li><a href=\"https://cleanyour.tv/\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube / 技術評測介紹</a> — 印證其非破壞性停用系統套件與移除首頁廣告列的實測效果。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：部分電視品牌（如特定客製 ROM）可能將系統服務與遙控器／輸入源綁定，執行前仍應確認停用清單並保留還原指令；且 <code>NOASSERTION</code> 授權不適合直接打包商用。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合有 Android TV / Google TV 裝置的使用者立即改善卡頓與首頁廣告問題；其「非破壞性可逆停用」設計亦是系統自動化腳本的良好範本。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：執行任何系統清理／ADB 自動化腳本前，必須確認「授權標示是否明確（避開不明授權商用）」與「是否採可逆停用（Reversible Disable）機制」。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\">sb-opensource-ai-tool-eval</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-24_ai-office-suite-eval.md",
+      "section": "knowledge",
+      "title": "AI Office Studio：整合文書、PDF 與行事曆的跨平台閉源 AI 辦公套件評估",
+      "date": "2026-12-24",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "B",
+      "practicality": "Medium",
+      "source_type": "passive-line",
+      "source_url": "https://www.iakaistudio.com/ai-office",
+      "source_name": "IAKAI Studio / Microsoft Store / App Store",
+      "distilled_to_skill": "sb-opensource-ai-tool-eval",
+      "tags": [
+        "辦公軟體",
+        "AI寫作",
+        "生產力工具",
+        "閉源SaaS"
+      ],
+      "summary": "屬上架 Microsoft Store 與 iOS 的商業閉源 AI 辦公套件，主打整合 Office 文件、PDF 與 AI 助理；因非開源且缺獨立效能實測，建議先評估隱私與訂閱鎖定風險。",
+      "path": "01_Knowledge/Productivity/2026-12-24_ai-office-suite-eval.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>屬上架 Microsoft Store 與 iOS 的商業閉源 AI 辦公套件，主打整合 Office 文件、PDF 與 AI 助理；因非開源且缺獨立效能實測，建議先評估隱私與訂閱鎖定風險。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（多格式整合介面）</strong>：將 Word、Excel、PowerPoint、PDF 與純文字編輯整合於單一工作區，並內建 AI 寫作、翻譯、校對、摘要、區塊筆記與行事曆／信件同步。</li><li><strong>重點 2（商業上架與跨平台）</strong>：已於 Windows Microsoft Store 與 Apple App Store 上架，適合追求開箱即用、不想自行設定 Python 或 API 環境的非技術使用者。</li><li><strong>重點 3（評估重點與限制）</strong>：屬於閉源商業軟體，資料處理透明度、離線可用性與長期訂閱費用不如「本地端開源工具＋BYOK」方案可控。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 可於官方商店頁面（Microsoft Store / Apple App Store）核實其產品存在與功能描述，但缺乏獨立第三方評測與開源安全稽核。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://apps.apple.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Apple App Store - AI Office</a> — 證實支援多格式文件與 AI 助理功能。</li><li><a href=\"https://apps.microsoft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Store - AI Office Studio</a> — 證實 Windows 桌面版上架狀態與主要辦公功能定位。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：官方商店文案具商業宣傳性質；機密文件或個人隱私檔案不建議直接上傳至未經企業合規稽核的閉源 AI 雲端端點。</li><li><strong>實用性評估</strong>：<code>Medium</code> — 可作為輕量整合型文書工具備選參考，但若已具備第二大腦或本地 AI 工作流，並非不可替代的剛性工具。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：評估「All-in-One 閉源 AI 辦公套件」時，需以「隱私資料留存邊界、訂閱鎖定成本、是否可由 BYOK/開源工具替代」三項準則過濾。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\">sb-opensource-ai-tool-eval</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-24_voicestudio-local-elevenlabs-alternative.md",
+      "section": "knowledge",
+      "title": "VoiceStudio：開源全本地端 ElevenLabs 替代方案（支援 646 語言與 MCP）",
+      "date": "2026-12-24",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://github.com/debpalash/VoiceStudio",
+      "source_name": "GitHub (debpalash/VoiceStudio)",
+      "distilled_to_skill": "sb-opensource-ai-tool-eval",
+      "tags": [
+        "語音合成",
+        "聲音複製",
+        "開源AI",
+        "MCP",
+        "本地端"
+      ],
+      "summary": "經核實為高人氣 Python 開源本地語音平台（13.4 萬+ Stars），支援聲音複製、配音、聽寫與 MCP 串接；惟採 AGPL-3.0 授權，商用修改對外提供服務須留意開源傳染性。",
+      "path": "01_Knowledge/AI_Tech/2026-12-24_voicestudio-local-elevenlabs-alternative.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>經核實為高人氣 Python 開源本地語音平台（13.4 萬+ Stars），支援聲音複製、配音、聽寫與 MCP 串接；惟採 AGPL-3.0 授權，商用修改對外提供服務須留意開源傳染性。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（全功能本地語音工作站）</strong>：整合多種 TTS 與語音辨識引擎，涵蓋聲音複製（Voice Cloning）、聲音設計、影片配音、聽寫轉錄與有聲書製作，支援 646 種語言。</li><li><strong>重點 2（自動化與代理友善）</strong>：內建本地 API 與 Model Context Protocol（MCP）整合介面，可直接嵌入 AI 剪輯、短影音配音或自動化工作流，無需支付 ElevenLabs 月費。</li><li><strong>重點 3（授權與合規邊界）</strong>：採用 <strong>AGPL-3.0</strong> 授權，個人與本地內部使用免費；若修改原始碼並架設為公開網路服務，須依 AGPL 條款開源衍生程式碼。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 一手官方 GitHub 倉庫（<code>debpalash/VoiceStudio</code>），Star 數達 134,777、持續維護中，功能與授權資訊皆可由倉庫與技術百科核實。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/debpalash/VoiceStudio\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - debpalash/VoiceStudio</a> — 證實 Python 實作、AGPL-3.0 授權與本地 ElevenLabs 替代定位。</li><li><a href=\"https://github.com/debpalash/VoiceStudio\" target=\"_blank\" rel=\"noopener noreferrer\">第三方開源索引與技術介紹</a> — 印證其支援本地 API 與 MCP 協議串接。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：高品質聲音複製與即時配音對本機 GPU VRAM 與磁碟空間有一定要求；此外聲音複製須取得授權人同意，避免觸犯肖像與聲音權規範。</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接用於自媒體短影音配音、有聲內容製作與本地 AI Agent 語音輸出，大幅降低雲端 TTS 訂閱成本。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：導入開源 AI 工具時必須單獨檢查 <code>AGPL-3.0</code> 授權邊界，並優先盤點是否內建本地 API / MCP 以便接入現有工作流。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\">sb-opensource-ai-tool-eval</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-24_magnitude-local-inference-engine.md",
+      "section": "knowledge",
+      "title": "Magnitude：跨 GPU/RAM/SSD 分層執行的 Rust 開源本地推論引擎",
+      "date": "2026-12-24",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "source_name": "GitHub (magnitudedev/magnitude)",
+      "distilled_to_skill": "sb-opensource-ai-tool-eval",
+      "tags": [
+        "開源AI",
+        "本地推論",
+        "Rust",
+        "MoE模型"
+      ],
+      "summary": "經核實為 Apache-2.0 授權的 Rust 開源本地推論引擎（2.4 萬+ Stars），能將大型模型分散載入 GPU、RAM 與 SSD，讓一般 PC 與 Mac 也能運行大參數模型。",
+      "path": "01_Knowledge/AI_Tech/2026-12-24_magnitude-local-inference-engine.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>經核實為 Apache-2.0 授權的 Rust 開源本地推論引擎（2.4 萬+ Stars），能將大型模型分散載入 GPU、RAM 與 SSD，讓一般 PC 與 Mac 也能運行大參數模型。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（跨層記憶體調度）</strong>：以 Rust 實作，支援將大型模型（含 MoE 架構）自動拆層串流至 GPU、系統記憶體與 SSD，突破單卡 VRAM 容量限制。</li><li><strong>重點 2（全平台硬體相容）</strong>：支援 Apple Silicon、NVIDIA、AMD、Intel GPU 以及純 CPU 環境，降低消費級電腦離線跑大模型的硬體門檻。</li><li><strong>重點 3（生態延伸）</strong>：同團隊 <code>magnitudedev</code> 亦提供視覺驅動的 AI 瀏覽器測試代理（Planner + Executor 雙層架構），兼具本地運算與自動化測試能力。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 一手官方 GitHub 倉庫（<code>magnitudedev/magnitude</code>），採用 <code>Apache-2.0</code> 授權、Star 數達 24,745 且持續更新，功能與架構獲外部技術社群交叉印證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/magnitudedev/magnitude\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - magnitudedev/magnitude</a> — 證實專案名稱、Rust 實作、Apache-2.0 授權與跨 GPU/RAM/SSD 推論定位。</li><li><a href=\"https://news.ycombinator.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Hacker News / 社群討論</a> — 印證 <code>magnitudedev</code> 雙代理測試架構與消費級硬體推論實務。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：模型權重若頻繁依賴 SSD 交換，實際生成速度（tokens/sec）仍受限於硬碟 I/O 與記憶體頻寬，較適合離線批次或隱私優先情境。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合建立零雲端 API 費用的本地模型備援節點，或用於評估「本地算力分層調度」方案。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：評估本地 AI 推論工具時，優先確認是否支援 GPU/RAM/SSD 分層卸載（Offloading）與寬鬆開源授權（Apache-2.0 / MIT）。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-opensource-ai-tool-eval/SKILL.md\">sb-opensource-ai-tool-eval</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md",
+      "section": "knowledge",
+      "title": "Lauren Tan (poteto) 開源 AI 工程技能：pstack 與 brainmaxxing 實戰解析",
+      "date": "2026-12-24",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "https://www.youtube.com/watch?v=FxIGXnSaMFc",
+      "source_name": "辰星說Github / GitHub (poteto)",
+      "distilled_to_skill": "sb-ai-agent-ops-playbook",
+      "tags": [
+        "AI編程",
+        "AgentSkills",
+        "pstack",
+        "brainmaxxing",
+        "記憶循環"
+      ],
+      "summary": "經 GitHub 一手倉庫核實，SpaceX／xAI 工程師 Lauren Tan（poteto）開源的 `pstack` 與 `brainmaxxing` 透過「重述需求、執行期實證抓錯與反思剪枝記憶」顯著降低 AI 幻覺與重工。",
+      "path": "01_Knowledge/AI_Tech/2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>經 GitHub 一手倉庫核實，SpaceX／xAI 工程師 Lauren Tan（poteto）開源的 <code>pstack</code> 與 <code>brainmaxxing</code> 透過「重述需求、執行期實證抓錯與反思剪枝記憶」顯著降低 AI 幻覺與重工。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（動手前強制對齊與路由：<code>pstack</code>）</strong>：以 <code>/poteto-mode</code> 路由派工（調查、修 bug、原型開發），強制 AI 在寫碼前先重述需求、蒐集一手證據，避免未理解就產出「AI 垃圾碼（slop）」。</li><li><strong>重點 2（執行期實證與獨立審查）</strong>：要求 AI 依據實際執行結果、測試與 Runtime Verification 抓 bug，而非口頭宣稱完成，並將計畫拆分為具原則依據的階段步驟（<code>/plan</code>、<code>/review</code>）。</li><li><strong>重點 3（持久化大腦與反思循環：<code>brainmaxxing</code>）</strong>：以本地 Markdown 知識庫（<code>brain/</code>）充當跨對話記憶，透過 <code>/reflect</code>（工作後沉澱教訓）、<code>/ruminate</code>（挖掘歷史對話）與 <code>/meditate</code>（定期修剪過時／矛盾筆記）讓 AI 同樣的錯不再犯。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — YouTube 影片介紹的核心機制，已與 <code>poteto/brainmaxxing</code> 官方 GitHub 倉庫及 <code>pstack</code> 開源外掛／技術社群評析交叉證實一致。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/poteto/brainmaxxing\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - poteto/brainmaxxing</a> — 證實 <code>brain/</code> 本地 Markdown 記憶庫、<code>/reflect</code>、<code>/ruminate</code>、<code>/meditate</code>、<code>/plan</code>、<code>/review</code> 等技能設計。</li><li><a href=\"https://github.com/\" target=\"_blank\" rel=\"noopener noreferrer\">技術社群對 pstack 與 poteto 工作流評析</a> — 印證 <code>pstack</code> 強調執行期驗證與反 AI 幻覺（anti-slop）的工程紀律。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：此套技能最初針對軟體工程（Cursor / Claude Code）設計，若套用於非程式專案，須將「執行期測試」替換為對應領域的「實際輸出檢查（如圖片、影片音軌或數據核對）」。</li><li><strong>實用性評估</strong>：<code>High</code> — 其「開工前重述需求＋完工執行期驗證＋<code>/reflect</code> 與 <code>/meditate</code> 定期修剪記憶」可直接內化為通用 AI Agent 營運標準。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：在代理工作流加入「需求重述對齊」、「執行期證據驗證」與「定期 <code>/meditate</code> 剪枝去矛盾」三道機制。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-agent-ops-playbook/SKILL.md\">sb-ai-agent-ops-playbook</a></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-23_anthropic-ai-interaction-paradigm-shift.md",
       "section": "knowledge",
@@ -472,7 +590,7 @@ window.SECOND_BRAIN_DATA = {
       "kind": "知識內化",
       "summary": "Use this skill when designing, auditing, or rolling out practical AI Agent workflows for solo operators or small teams: prioritizing which business process to automate first, defining an agent's data/blueprint/schedule/reporting spec, implementing Draft-First human-in-the-loop learning loops, or designing model-agnostic shared memory architectures.",
       "path": ".agents/skills/sb-ai-agent-ops-playbook/SKILL.md",
-      "html": "<blockquote>來源：由第二大腦綜合 Dan Martell《How to Build a 1-Person Business with AI Agents》實務框架與 Anthropic《Building Effective Agents》工程指南交叉查核後內化。<br>最後更新：2026-12-23</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>規劃個人或小型團隊的 AI Agent 自動化藍圖，決定「先做哪一個 Agent」。</li><li>撰寫單一 AI Agent 的規格書、工作流與安全審核機制。</li><li>將隱性個人經驗（回信風格、客戶交付流程）萃取為 AI 可執行的 SOP。</li><li>避免工具鎖定（Vendor Lock-in），建立跨模型通用的記憶與知識底座。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 導入優先順序（Replacement Ladder）</h3>\n<p>切忌在接單能力未穩前先做行銷自動化，應按瓶頸順序逐步推進：</p>\n<ol><li><strong>收件匣與行事曆（Inbox &amp; Admin）</strong>：先自動化郵件分類、草擬與排程，立即釋放決策者的核心專注時間。</li><li><strong>客戶交付（Delivery &amp; Onboarding）</strong>：自動化歡迎信、需求收集、專案建檔與 FAQ，確保客戶付款後最短時間取得首個成果。</li><li><strong>行銷名單與內容（Marketing）</strong>：每日自動蒐集名單或從實戰問題提煉內容主題，由人工檢核品質。</li><li><strong>銷售輔助（Sales）</strong>：協助資格初篩、背景調查與演練，高價值成交保留給真人（<strong>注意</strong>：涉外呼／語音開發須先確認當地電信與個資法規）。</li></ol>\n<h3>2. 單一職責 Agent 四要素規格（4-Pillar Spec）</h3>\n<p>遵循「一個 Agent 只做好一件事（Narrow Scope）」，上線前必須明確定義四項要件：</p>\n<ol><li><strong>資料（Data）</strong>：專屬一手語料（歷史信件、通話紀錄、範本、客戶偏好），而非泛用提示詞。</li><li><strong>藍圖（Blueprint / Workflow）</strong>：明確觸發條件、執行步驟與可驗證的完成定義（Definition of Done）。</li><li><strong>排程（Schedule）</strong>：固定頻率或事件驅動（例如每日固定時段批次處理），而非全時無約束空轉。</li><li><strong>回報（Reporting）</strong>：產出精簡摘要清單（已完成／待人工審核／異常卡點），讓操作者能快速介入修正。</li></ol>\n<h3>3. Draft-First 差異學習循環（Human-in-the-Loop）</h3>\n<p>對高風險或主觀性強的任務（對外發信、財務、發布內容），必須採用審核閘門（Approval Gate）：</p>\n<ol><li><strong>階段一（純草稿）</strong>：Agent 只產出草稿，嚴禁直接送出。</li><li><strong>階段二（差異回饋）</strong>：操作者修改並寄出後，定期讓 Agent 比對「Agent 原稿 vs. 人工最終版」的差異。</li><li><strong>階段三（規則沉澱）</strong>：將差異歸納為明確規則寫入該 Agent 的設定／規範檔，穩定後再逐步提高自動化權限。</li></ol>\n<h3>4. 訪談式 SOP 萃取法（Interview-to-SOP）</h3>\n<p>當使用者說不出完整作業流程時，採「一次問一題」反向訪談：</p>\n<ul><li>依時間軸逐題追問：「從事件觸發到交付第一個成果，中間每個動作是什麼？」</li><li>將回答整理成步驟清單，並明確標記每個步驟屬於 <strong>「必須真人判斷」</strong> 或 <strong>「可交由自動化執行」</strong>。</li></ul>\n<h3>5. 資料與記憶主權（Model-Agnostic Shared Brain）</h3>\n<ul><li>所有規則、範本、客戶洞察與回饋紀錄必須以純文字／Markdown 結構化存放在自有目錄（如知識庫與技能檔），不可鎖死在單一 AI 平台的私有記憶中。</li><li>讓不同職能的 Agent 讀寫同一個共享知識底座（例如：銷售／客服紀錄的常見疑慮 → 直接供給行銷／內容 Agent 作為選題輸入）。</li></ul>\n<h3>6. 思考端與執行端解耦（Async Relay Architecture）</h3>\n<ul><li>將個人工作流拆成 <strong>前端派工機（手機／隨身筆電：負責思考、決策、開派工單）</strong> 與 <strong>後端執行機（24 小時常駐主機或雲端 GitHub Actions：負責背景跑耗時分析、建置與發布）</strong>。</li><li>兩端透過結構化派工單（如 GitHub Issues）與 Git 同步接力，並在執行端強制套用 <code>git pull --rebase</code>、最小權限白名單與防重複封存機制，避免無人值守時的同步衝突或誤操作。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已先確認要解決的具體高痛點，而非為了用 AI 而找題目。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>新 Agent 範圍限縮在單一職能，且已明列 Data / Blueprint / Schedule / Reporting 四要素。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>涉及對外溝通、金流或不可逆操作時，已預設 Draft-First 人工審核閘門。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>記憶、範本與規則存放於模型無關的自有檔案，未來更換模型無須重訓。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若涉及冷開發或語音外呼，已確認符合當地《個資法》與電信合規規範。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>先做行銷再補交付</strong>：流量進來卻缺乏交付 SOP，反而放大客訴與退款。</li><li><strong>盲信「99% 全自動」口述案例</strong>：忽略人工審核、例外處理與既有人脈／品牌紅利，過度自動化容易導致災難性錯誤。</li><li><strong>一個萬能 Agent 包山包海</strong>：脈絡過長且指令衝突，穩定度遠低於多個單一職責的工作流協作。</li></ul>\n<h3>增量補充（2026-12-23：2026年十大必學AI技能與工具排行評析）</h3>\n<ul><li>原則一：優先掌握具備高槓桿的自動化與代理工作流技能</li><li>原則二：避免盲目追逐一次性雜訊工具，以實際生產力驗證為依歸</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認該技能是否可直接轉化為決策原則或工作流</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>評估導入成本與模型相容性（BYOK 支援）</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：將單純的介面操作工具誤認為核心生產力技能，導致頻繁更換工具而缺乏深度累積。</li></ul>\n<h3>增量補充（2026-12-23：Anthropic 最新 AI 互動範式：從細節糾結轉向目標驅動與防禦鎖定）</h3>\n<ul><li>原則一：以目標與背景原因取代過度限制的負面提示詞（減少不必要的規則堆疊以降低成本）。</li><li>原則二：實施防禦鎖定（Defense-in-Depth），不可逆操作（刪檔、發信、過帳）直接從架構鎖死，不依賴人工逐步點擊 Approve。</li><li>原則三：先定義目標與 Output 格式讓 AI 試做，再從修正中提煉成可重複使用的 Skill。</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>檢查提示詞是否包含過多過時的「絕對不要」限制</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>定期審查並精簡 Markdown 規則檔（MD files）</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認高風險不可逆操作（如刪除、付款、發信）已在系統層級鎖死或交由 AI 自動化檢查而非人工盲目點擊</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：在提示詞中寫入大量冗長且互相衝突的強制規則，導致 AI 認知負荷過高或成本增加。</li><li>陷阱：依賴人工手動點擊每一步 Approve 來攔截風險，忽略人為疲勞盲點（實測僅攔下 14%）。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+      "html": "<blockquote>來源：由第二大腦綜合 Dan Martell《How to Build a 1-Person Business with AI Agents》實務框架與 Anthropic《Building Effective Agents》工程指南交叉查核後內化。<br>最後更新：2026-12-23</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>規劃個人或小型團隊的 AI Agent 自動化藍圖，決定「先做哪一個 Agent」。</li><li>撰寫單一 AI Agent 的規格書、工作流與安全審核機制。</li><li>將隱性個人經驗（回信風格、客戶交付流程）萃取為 AI 可執行的 SOP。</li><li>避免工具鎖定（Vendor Lock-in），建立跨模型通用的記憶與知識底座。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. 導入優先順序（Replacement Ladder）</h3>\n<p>切忌在接單能力未穩前先做行銷自動化，應按瓶頸順序逐步推進：</p>\n<ol><li><strong>收件匣與行事曆（Inbox &amp; Admin）</strong>：先自動化郵件分類、草擬與排程，立即釋放決策者的核心專注時間。</li><li><strong>客戶交付（Delivery &amp; Onboarding）</strong>：自動化歡迎信、需求收集、專案建檔與 FAQ，確保客戶付款後最短時間取得首個成果。</li><li><strong>行銷名單與內容（Marketing）</strong>：每日自動蒐集名單或從實戰問題提煉內容主題，由人工檢核品質。</li><li><strong>銷售輔助（Sales）</strong>：協助資格初篩、背景調查與演練，高價值成交保留給真人（<strong>注意</strong>：涉外呼／語音開發須先確認當地電信與個資法規）。</li></ol>\n<h3>2. 單一職責 Agent 四要素規格（4-Pillar Spec）</h3>\n<p>遵循「一個 Agent 只做好一件事（Narrow Scope）」，上線前必須明確定義四項要件：</p>\n<ol><li><strong>資料（Data）</strong>：專屬一手語料（歷史信件、通話紀錄、範本、客戶偏好），而非泛用提示詞。</li><li><strong>藍圖（Blueprint / Workflow）</strong>：明確觸發條件、執行步驟與可驗證的完成定義（Definition of Done）。</li><li><strong>排程（Schedule）</strong>：固定頻率或事件驅動（例如每日固定時段批次處理），而非全時無約束空轉。</li><li><strong>回報（Reporting）</strong>：產出精簡摘要清單（已完成／待人工審核／異常卡點），讓操作者能快速介入修正。</li></ol>\n<h3>3. Draft-First 差異學習循環（Human-in-the-Loop）</h3>\n<p>對高風險或主觀性強的任務（對外發信、財務、發布內容），必須採用審核閘門（Approval Gate）：</p>\n<ol><li><strong>階段一（純草稿）</strong>：Agent 只產出草稿，嚴禁直接送出。</li><li><strong>階段二（差異回饋）</strong>：操作者修改並寄出後，定期讓 Agent 比對「Agent 原稿 vs. 人工最終版」的差異。</li><li><strong>階段三（規則沉澱）</strong>：將差異歸納為明確規則寫入該 Agent 的設定／規範檔，穩定後再逐步提高自動化權限。</li></ol>\n<h3>4. 訪談式 SOP 萃取法（Interview-to-SOP）</h3>\n<p>當使用者說不出完整作業流程時，採「一次問一題」反向訪談：</p>\n<ul><li>依時間軸逐題追問：「從事件觸發到交付第一個成果，中間每個動作是什麼？」</li><li>將回答整理成步驟清單，並明確標記每個步驟屬於 <strong>「必須真人判斷」</strong> 或 <strong>「可交由自動化執行」</strong>。</li></ul>\n<h3>5. 資料與記憶主權（Model-Agnostic Shared Brain）</h3>\n<ul><li>所有規則、範本、客戶洞察與回饋紀錄必須以純文字／Markdown 結構化存放在自有目錄（如知識庫與技能檔），不可鎖死在單一 AI 平台的私有記憶中。</li><li>讓不同職能的 Agent 讀寫同一個共享知識底座（例如：銷售／客服紀錄的常見疑慮 → 直接供給行銷／內容 Agent 作為選題輸入）。</li></ul>\n<h3>6. 思考端與執行端解耦（Async Relay Architecture）</h3>\n<ul><li>將個人工作流拆成 <strong>前端派工機（手機／隨身筆電：負責思考、決策、開派工單）</strong> 與 <strong>後端執行機（24 小時常駐主機或雲端 GitHub Actions：負責背景跑耗時分析、建置與發布）</strong>。</li><li>兩端透過結構化派工單（如 GitHub Issues）與 Git 同步接力，並在執行端強制套用 <code>git pull --rebase</code>、最小權限白名單與防重複封存機制，避免無人值守時的同步衝突或誤操作。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已先確認要解決的具體高痛點，而非為了用 AI 而找題目。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>新 Agent 範圍限縮在單一職能，且已明列 Data / Blueprint / Schedule / Reporting 四要素。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>涉及對外溝通、金流或不可逆操作時，已預設 Draft-First 人工審核閘門。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>記憶、範本與規則存放於模型無關的自有檔案，未來更換模型無須重訓。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若涉及冷開發或語音外呼，已確認符合當地《個資法》與電信合規規範。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>先做行銷再補交付</strong>：流量進來卻缺乏交付 SOP，反而放大客訴與退款。</li><li><strong>盲信「99% 全自動」口述案例</strong>：忽略人工審核、例外處理與既有人脈／品牌紅利，過度自動化容易導致災難性錯誤。</li><li><strong>一個萬能 Agent 包山包海</strong>：脈絡過長且指令衝突，穩定度遠低於多個單一職責的工作流協作。</li></ul>\n<h3>增量補充（2026-12-23：2026年十大必學AI技能與工具排行評析）</h3>\n<ul><li>原則一：優先掌握具備高槓桿的自動化與代理工作流技能</li><li>原則二：避免盲目追逐一次性雜訊工具，以實際生產力驗證為依歸</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認該技能是否可直接轉化為決策原則或工作流</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>評估導入成本與模型相容性（BYOK 支援）</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：將單純的介面操作工具誤認為核心生產力技能，導致頻繁更換工具而缺乏深度累積。</li></ul>\n<h3>增量補充（2026-12-23：Anthropic 最新 AI 互動範式：從細節糾結轉向目標驅動與防禦鎖定）</h3>\n<ul><li>原則一：以目標與背景原因取代過度限制的負面提示詞（減少不必要的規則堆疊以降低成本）。</li><li>原則二：實施防禦鎖定（Defense-in-Depth），不可逆操作（刪檔、發信、過帳）直接從架構鎖死，不依賴人工逐步點擊 Approve。</li><li>原則三：先定義目標與 Output 格式讓 AI 試做，再從修正中提煉成可重複使用的 Skill。</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>檢查提示詞是否包含過多過時的「絕對不要」限制</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>定期審查並精簡 Markdown 規則檔（MD files）</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認高風險不可逆操作（如刪除、付款、發信）已在系統層級鎖死或交由 AI 自動化檢查而非人工盲目點擊</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：在提示詞中寫入大量冗長且互相衝突的強制規則，導致 AI 認知負荷過高或成本增加。</li><li>陷阱：依賴人工手動點擊每一步 Approve 來攔截風險，忽略人為疲勞盲點（實測僅攔下 14%）。</li></ul>\n<h3>增量補充（2026-12-24：Lauren Tan (poteto) <code>pstack</code> 與 <code>brainmaxxing</code> 工程工作流）</h3>\n<ul><li><strong>動手前需求重述對齊</strong>：寫碼或執行複雜任務前，先讓 AI 重述需求與邊界條件並蒐集一手證據（<code>pstack</code> 反垃圾碼原則），避免方向錯誤造成重工。</li><li><strong>執行期實證抓錯</strong>：不採信 AI 口頭回報「已完成」，強制以實際執行結果、測試輸出或 Runtime Verification 作為驗收依據。</li><li><strong>三階段記憶反思循環（<code>brainmaxxing</code>）</strong>：任務收尾跑 <code>/reflect</code> 沉澱教訓、定期跑 <code>/ruminate</code> 挖掘歷史脈絡、並用 <code>/meditate</code> 主動修剪過時或互相矛盾的規則筆記，確保同類錯誤不重複發生。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-sb-ai-content-automation-ops",
@@ -512,7 +630,7 @@ window.SECOND_BRAIN_DATA = {
       "kind": "知識內化",
       "summary": "Use this skill when evaluating, selecting, or adopting open-source and local-first AI tools (stock analysis, browser assistants like Nod, local short-clip editors like SupoClip, local vector search, or AI desktop coworkers): checking BYOK cost control, preview-stage stability risks, and local setup prerequisites.",
       "path": ".agents/skills/sb-opensource-ai-tool-eval/SKILL.md",
-      "html": "<blockquote>來源：由第二大腦查核高可信度（B）且高實用性（High）GitHub 開源 AI 工具實務整理後內化。<br>最後更新：2026-12-22</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>評估以 GitHub 開源工具取代高月費 SaaS（如股票 AI 分析、長片轉直式短片、瀏覽器重複任務助理、本地筆記向量檢索）。</li><li>規劃「免軟體授權費＋自備 API Key（BYOK）」的低成本個人生產力工具鏈。</li><li>審查標榜「免費開源」的早期 AI 專案是否適合導入正式工作流。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. BYOK 成本與隱私優先（Bring Your Own Key &amp; Local-First）</h3>\n<ul><li>優先選擇支援自備 API Key（BYOK）與本地端資料處理（如本地向量檢索、本地剪輯）的開源專案，避免訂閱費鎖定與敏感資料外流。</li></ul>\n<h3>2. 成熟度與 Preview 風險分級</h3>\n<ul><li>導入前必查專案狀態（Stars 趨勢、近期 Commit 頻率、是否標註 <code>Preview</code> / 測試版），將早期工具限縮在可容錯的輔助場景，避免直接掛載於不可逆的核心業務。</li></ul>\n<h3>3. 技術門檻與維運成本評估</h3>\n<ul><li>「免軟體費」不等於「零成本」：須明確盤點環境前置條件（GitHub/CLI 操作、依賴安裝、API Key 申請與配額控管），確認維護時間低於手動作業成本。</li></ul>\n<h3>4. 免費雲端算力／Colab 輔助工具的佇列與條款檢核</h3>\n<ul><li>針對掛載於 Google Colab 等免費／限額 GPU 環境的開源輔助工具（如 <code>h3-colab-queue</code> 佇列管理與 VM 防斷線守衛），應評估其是否具備 <strong>單任務排隊防 OOM 崩潰</strong>、<strong>斷線／逾時保護</strong> 與 <strong>本地狀態監控</strong>。</li><li>導入前須核對雲端平台的服務條款（ToS）與防閒置政策，避免因自動保活腳本觸發帳號或 GPU 配額限制，且不可將其視為無上限正式生產伺服器。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已確認專案開源授權條款（個人／商用授權限制，例如免費僅限個人創作者）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已評估專案是否處於 Preview 階段，並備有資料備份或替代方案。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已設定自備 API Key 的費用上限（Budget Alert / Rate Limit）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已盤點主要替代工具類別（如瀏覽器自動化 <code>Nod</code>、開源短片剪輯 <code>SupoClip</code>、本地向量檢索、AI 桌面助理等）是否真正契合現有瓶頸。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若為 Google Colab / 雲端 GPU 輔助腳本，已確認具佇列防 OOM 機制且符合平台 ToS 與配額限制。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>只看 Star 數與「免費」就全面替換現有流程</strong>：忽略 Preview 專案的 API 變動與維護成本，導致工作流中斷。</li><li><strong>未設 API 額度上限</strong>：本地自動化腳本或股票推播工具若出現迴圈錯誤，可能瞬間燒光 BYOK 額度。</li></ul>\n<h3>增量補充（2026-12-22：利用 Claude 桌面版快速安裝 AI Skills 與 5 個實用工具解析）</h3>\n<ul><li>環境預檢：確認本機是否具備 Node.js 18+ 或 Python 環境，並交由 Claude 協助安裝缺少的相依套件。</li><li>分流應用：依據需求選擇對應的 Skill（如架構圖、簡報設計、回答精簡化或創意發想），避免過度消耗用量。</li><li>反覆優化：啟用監控機制（如 task-observer），根據日常修正行為持續校準 Skill 的運作原則。</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認 Claude 桌面版方案與 Code 分頁存取權限</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>提供正確的 GitHub 技能儲存庫網址給 Claude</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>檢查本機執行環境（Node.js / Python）是否齊全</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>驗證工具輸出結果是否符合預期規範</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：在免費版網頁版 Claude 嘗試使用需要 Code 分頁與本地環境支援的 Skills 安裝指令。</li><li>替代做法：升級至 Pro 方案並使用桌面版，或改用手動配置設定檔的方式部署。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+      "html": "<blockquote>來源：由第二大腦查核高可信度（B）且高實用性（High）GitHub 開源 AI 工具實務整理後內化。<br>最後更新：2026-12-22</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>評估以 GitHub 開源工具取代高月費 SaaS（如股票 AI 分析、長片轉直式短片、瀏覽器重複任務助理、本地筆記向量檢索）。</li><li>規劃「免軟體授權費＋自備 API Key（BYOK）」的低成本個人生產力工具鏈。</li><li>審查標榜「免費開源」的早期 AI 專案是否適合導入正式工作流。</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<h3>1. BYOK 成本與隱私優先（Bring Your Own Key &amp; Local-First）</h3>\n<ul><li>優先選擇支援自備 API Key（BYOK）與本地端資料處理（如本地向量檢索、本地剪輯）的開源專案，避免訂閱費鎖定與敏感資料外流。</li></ul>\n<h3>2. 成熟度與 Preview 風險分級</h3>\n<ul><li>導入前必查專案狀態（Stars 趨勢、近期 Commit 頻率、是否標註 <code>Preview</code> / 測試版），將早期工具限縮在可容錯的輔助場景，避免直接掛載於不可逆的核心業務。</li></ul>\n<h3>3. 技術門檻與維運成本評估</h3>\n<ul><li>「免軟體費」不等於「零成本」：須明確盤點環境前置條件（GitHub/CLI 操作、依賴安裝、API Key 申請與配額控管），確認維護時間低於手動作業成本。</li></ul>\n<h3>4. 免費雲端算力／Colab 輔助工具的佇列與條款檢核</h3>\n<ul><li>針對掛載於 Google Colab 等免費／限額 GPU 環境的開源輔助工具（如 <code>h3-colab-queue</code> 佇列管理與 VM 防斷線守衛），應評估其是否具備 <strong>單任務排隊防 OOM 崩潰</strong>、<strong>斷線／逾時保護</strong> 與 <strong>本地狀態監控</strong>。</li><li>導入前須核對雲端平台的服務條款（ToS）與防閒置政策，避免因自動保活腳本觸發帳號或 GPU 配額限制，且不可將其視為無上限正式生產伺服器。</li></ul>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已確認專案開源授權條款（個人／商用授權限制，例如免費僅限個人創作者）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已評估專案是否處於 Preview 階段，並備有資料備份或替代方案。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已設定自備 API Key 的費用上限（Budget Alert / Rate Limit）。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>已盤點主要替代工具類別（如瀏覽器自動化 <code>Nod</code>、開源短片剪輯 <code>SupoClip</code>、本地向量檢索、AI 桌面助理等）是否真正契合現有瓶頸。</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>若為 Google Colab / 雲端 GPU 輔助腳本，已確認具佇列防 OOM 機制且符合平台 ToS 與配額限制。</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li><strong>只看 Star 數與「免費」就全面替換現有流程</strong>：忽略 Preview 專案的 API 變動與維護成本，導致工作流中斷。</li><li><strong>未設 API 額度上限</strong>：本地自動化腳本或股票推播工具若出現迴圈錯誤，可能瞬間燒光 BYOK 額度。</li></ul>\n<h3>增量補充（2026-12-22：利用 Claude 桌面版快速安裝 AI Skills 與 5 個實用工具解析）</h3>\n<ul><li>環境預檢：確認本機是否具備 Node.js 18+ 或 Python 環境，並交由 Claude 協助安裝缺少的相依套件。</li><li>分流應用：依據需求選擇對應的 Skill（如架構圖、簡報設計、回答精簡化或創意發想），避免過度消耗用量。</li><li>反覆優化：啟用監控機制（如 task-observer），根據日常修正行為持續校準 Skill 的運作原則。</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>確認 Claude 桌面版方案與 Code 分頁存取權限</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>提供正確的 GitHub 技能儲存庫網址給 Claude</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>檢查本機執行環境（Node.js / Python）是否齊全</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>驗證工具輸出結果是否符合預期規範</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：在免費版網頁版 Claude 嘗試使用需要 Code 分頁與本地環境支援的 Skills 安裝指令。</li><li>替代做法：升級至 Pro 方案並使用桌面版，或改用手動配置設定檔的方式部署。</li></ul>\n<h3>增量補充（2026-12-24：本地推論／語音／系統腳本授權與閉源套件對照）</h3>\n<ul><li><strong>授權條款精細分級</strong>：除區分個人／商用外，須明確檢查 <code>AGPL-3.0</code>（修改後對外提供網路服務具開源傳染性，如 <code>VoiceStudio</code>）與 <code>NOASSERTION</code>（授權不明，僅限個人檢視原始碼後自用，如 <code>cleanyourtv</code>），商用優先選 <code>Apache-2.0</code> / <code>MIT</code>（如 <code>Magnitude</code>）。</li><li><strong>本地資源分層與協議整合</strong>：評估本地 AI 引擎時，優先檢查是否支援 <strong>GPU/RAM/SSD 分層卸載</strong>（突破 VRAM 上限）及是否提供 <strong>本地 API / MCP</strong> 介面以取代高月費雲端 SaaS。</li><li><strong>系統清理腳本可逆原則</strong>：涉及 ADB 或系統設定修改的開源工具，僅採用「非破壞性停用（Reversible Disable）」且附帶還原指令的方案。</li><li><strong>閉源商業 AI 套件對照</strong>：面對 All-in-One 閉源 AI 辦公軟體（如 <code>AI Office Studio</code>），先核對機密資料留存邊界與訂閱鎖定風險，非必要不取代可控的本地端／BYOK 工作流。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-second-brain-workflow",

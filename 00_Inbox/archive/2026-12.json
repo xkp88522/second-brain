@@ -198,5 +198,80 @@
     "text": "文章連結：\n\n投遞內容（來自 LINE）：\n如果你现在用 AI，还是像半年前那样一步一步盯着它，其实已经落后了。Anthropic 最近 update 了新的玩法，以前很多有用的方法现在照用反而会拖慢它。\n\n1️⃣ 不要再凶 AI：以前写一堆「一定要、绝对不要」，结果没变好，成本还多出 23%。现在讲清楚要什么结果和原因就好，比如回客人 email，讲清楚语气要客气一点，因为他等了三天。\n2️⃣ MD file 要瘦身：不是不要 MD file，是塞太多旧 rule，它看不过来反而乱，定期丢给 AI 把过时的删掉就好。\n3️⃣ 做 skill 的方式换了：不用先写死 steps，先讲清楚目标和要看到的 output，比如 sales report 要有哪些 data、什么 format。先让它做，不满意再慢慢调，调到 OK 直接叫它把做法存成 skill，下次照做。只有顺序错一步就出事的流程，才需要先写死 steps。\n4️⃣ 不用每步点 approve，把收不回来的事锁住：Anthropic 测过，人一直点 approve 只拦下 14% 的危险操作，交给 AI 检查反而拦下 89%。可以改回来的放心交给它；删 file、发 email、过账这种收不回来的直接锁死，不要只在 chat 里口头交代。\n5️⃣ 不要只听它讲做完了：开工前先定好标准，做完叫它拿 screenshot 当证据，再开个新 chat 让另一个 AI 挑错，因为它没参与做，比较不会护着自己。\n\n所以现在用 AI，其实更像在带人，你定好目标和底线，做完看证据就好。",
     "urls": [],
     "status": "done"
+  },
+  {
+    "id": "gh-25",
+    "issue_number": 25,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/25",
+    "received_at": "2026-12-23T13:45:02Z",
+    "source": "github-issue",
+    "text": "[投遞] https://github.com/Gathin23/cleanyourtv/bl…\n文章連結：\nhttps://github.com/Gathin23/cleanyourtv/blob/main/README.zh-TW.md?fbclid=IwVERFWAWYr6FleHRuA2FlbQIxMABwZG9mBWZkaWQWUUpzWzjo8hh-bb-DOq9-zYqkRt6uH3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9fGI9fGZDcLWnR7qQoWdV4c2TOAGBqOXyZcviutqFnn-6GIJNEAv417tNC5g_aem_sIdkiyqYnJikbEkbhGBX9A\n\n投遞內容（來自 LINE）：\nhttps://github.com/Gathin23/cleanyourtv/blob/main/README.zh-TW.md?fbclid=IwVERFWAWYr6FleHRuA2FlbQIxMABwZG9mBWZkaWQWUUpzWzjo8hh-bb-DOq9-zYqkRt6uH3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9fGI9fGZDcLWnR7qQoWdV4c2TOAGBqOXyZcviutqFnn-6GIJNEAv417tNC5g_aem_sIdkiyqYnJikbEkbhGBX9A",
+    "urls": [
+      "https://github.com/Gathin23/cleanyourtv/bl…",
+      "https://github.com/Gathin23/cleanyourtv/blob/main/README.zh-TW.md?fbclid=IwVERFWAWYr6FleHRuA2FlbQIxMABwZG9mBWZkaWQWUUpzWzjo8hh-bb-DOq9-zYqkRt6uH3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9fGI9fGZDcLWnR7qQoWdV4c2TOAGBqOXyZcviutqFnn-6GIJNEAv417tNC5g_aem_sIdkiyqYnJikbEkbhGBX9A",
+      "https://github.com/Gathin23/cleanyourtv/blob/main/README.zh-TW.md?fbclid=IwVERFWAWYr6FleHRuA2FlbQIxMABwZG9mBWZkaWQWUUpzWzjo8hh-bb-DOq9-zYqkRt6uH3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9fGI9fGZDcLWnR7qQoWdV4c2TOAGBqOXyZcviutqFnn-6GIJNEAv417tNC5g_aem_sIdkiyqYnJikbEkbhGBX9A"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-24T11:34:26+08:00"
+  },
+  {
+    "id": "gh-24",
+    "issue_number": 24,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/24",
+    "received_at": "2026-12-22T17:09:06Z",
+    "source": "github-issue",
+    "text": "[投遞] https://www.youtube.com/watch?v=FxIGXnSaMF…\n文章連結：\nhttps://www.youtube.com/watch?v=FxIGXnSaMFc\n\n投遞內容（來自 LINE）：\nhttps://www.youtube.com/watch?v=FxIGXnSaMFc",
+    "urls": [
+      "https://www.youtube.com/watch?v=FxIGXnSaMF…",
+      "https://www.youtube.com/watch?v=FxIGXnSaMFc",
+      "https://www.youtube.com/watch?v=FxIGXnSaMFc"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-24T11:34:26+08:00"
+  },
+  {
+    "id": "gh-19",
+    "issue_number": 19,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/19",
+    "received_at": "2026-12-22T05:02:05Z",
+    "source": "github-issue",
+    "text": "[投遞] https://www.iakaistudio.com/ai-office\n文章連結：\nhttps://www.iakaistudio.com/ai-office\n\n投遞內容（來自 LINE）：\nhttps://www.iakaistudio.com/ai-office",
+    "urls": [
+      "https://www.iakaistudio.com/ai-office",
+      "https://www.iakaistudio.com/ai-office",
+      "https://www.iakaistudio.com/ai-office"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-24T11:34:26+08:00"
+  },
+  {
+    "id": "gh-18",
+    "issue_number": 18,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/18",
+    "received_at": "2026-12-22T01:17:45Z",
+    "source": "github-issue",
+    "text": "[投遞] https://github.com/debpalash/VoiceStudio?f…\n文章連結：\nhttps://github.com/debpalash/VoiceStudio?fbclid=IwdGRleAWWrwJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUlp5JszcKpTHUvJFcYEV0SJwYdeZ3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_T5ACKZ4lia_jhsynpoHlvvF3G0pa8MzHwNjKO6FWWknzySGZx3pwtklvvag_aem_ptf16M6m8CI2od7eeS6Rkg\n\n投遞內容（來自 LINE）：\nhttps://github.com/debpalash/VoiceStudio?fbclid=IwdGRleAWWrwJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUlp5JszcKpTHUvJFcYEV0SJwYdeZ3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_T5ACKZ4lia_jhsynpoHlvvF3G0pa8MzHwNjKO6FWWknzySGZx3pwtklvvag_aem_ptf16M6m8CI2od7eeS6Rkg",
+    "urls": [
+      "https://github.com/debpalash/VoiceStudio?f…",
+      "https://github.com/debpalash/VoiceStudio?fbclid=IwdGRleAWWrwJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUlp5JszcKpTHUvJFcYEV0SJwYdeZ3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_T5ACKZ4lia_jhsynpoHlvvF3G0pa8MzHwNjKO6FWWknzySGZx3pwtklvvag_aem_ptf16M6m8CI2od7eeS6Rkg",
+      "https://github.com/debpalash/VoiceStudio?fbclid=IwdGRleAWWrwJleHRuA2FlbQIxMQBwZG9mBWZkaWQWUUlp5JszcKpTHUvJFcYEV0SJwYdeZ3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_T5ACKZ4lia_jhsynpoHlvvF3G0pa8MzHwNjKO6FWWknzySGZx3pwtklvvag_aem_ptf16M6m8CI2od7eeS6Rkg"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-24T11:34:26+08:00"
+  },
+  {
+    "id": "gh-17",
+    "issue_number": 17,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/17",
+    "received_at": "2026-12-22T01:16:54Z",
+    "source": "github-issue",
+    "text": "[投遞] https://github.com/magnitudedev/magnitude\n文章連結：\nhttps://github.com/magnitudedev/magnitude\n\n投遞內容（來自 LINE）：\nhttps://github.com/magnitudedev/magnitude",
+    "urls": [
+      "https://github.com/magnitudedev/magnitude",
+      "https://github.com/magnitudedev/magnitude",
+      "https://github.com/magnitudedev/magnitude"
+    ],
+    "status": "done",
+    "processed_at": "2026-12-24T11:34:26+08:00"
   }
 ]
