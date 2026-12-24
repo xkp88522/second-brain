@@ -3,9 +3,9 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：21
-- 領域分布：AI_Tech: 12｜Productivity: 6｜Uncategorized: 3
-- 可信度分布：A: 4｜B: 12｜C: 3｜S: 2
+- 總條目數：25
+- 領域分布：AI_Tech: 15｜Productivity: 7｜Uncategorized: 3
+- 可信度分布：A: 5｜B: 12｜C: 3｜S: 5
 
 ## 條目清單
 
@@ -16,6 +16,10 @@
 | 2026-12-24 | AI_Tech | VoiceStudio：開源全本地端 ElevenLabs 替代方案（支援 646 語言與 MCP） | S | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_voicestudio-local-elevenlabs-alternative.md](./AI_Tech/2026-12-24_voicestudio-local-elevenlabs-alternative.md) |
 | 2026-12-24 | AI_Tech | Magnitude：跨 GPU/RAM/SSD 分層執行的 Rust 開源本地推論引擎 | S | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_magnitude-local-inference-engine.md](./AI_Tech/2026-12-24_magnitude-local-inference-engine.md) |
 | 2026-12-24 | AI_Tech | Lauren Tan (poteto) 開源 AI 工程技能：pstack 與 brainmaxxing 實戰解析 | A | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md](./AI_Tech/2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md) |
+| 2026-12-23 | Productivity | sickn33/agentic-awesome-skills：收錄逾 3,900 項跨代理可重用技能的開源套件 | A | High | active-daily | - | [2026-12-23_github-agentic-awesome-skills.md](./Productivity/2026-12-23_github-agentic-awesome-skills.md) |
+| 2026-12-23 | AI_Tech | NVIDIA/NOCA：將代理運行時與主機控制隔離的開源電腦操作代理 | S | High | active-daily | - | [2026-12-23_github-nvidia-noca.md](./AI_Tech/2026-12-23_github-nvidia-noca.md) |
+| 2026-12-23 | AI_Tech | google/skills：Google 官方開源 Agent Skills 標準技能庫 | S | High | active-daily | - | [2026-12-23_github-google-skills.md](./AI_Tech/2026-12-23_github-google-skills.md) |
+| 2026-12-23 | AI_Tech | alibaba/open-code-review：確定性管線結合 LLM 代理的開源程式碼審查 CLI | S | High | active-daily | - | [2026-12-23_github-alibaba-open-code-review.md](./AI_Tech/2026-12-23_github-alibaba-open-code-review.md) |
 | 2026-12-23 | AI_Tech | Anthropic 最新 AI 互動範式：從細節糾結轉向目標驅動與防禦鎖定 | B | High | passive-line | sb-ai-agent-ops-playbook | [2026-12-23_anthropic-ai-interaction-paradigm-shift.md](./AI_Tech/2026-12-23_anthropic-ai-interaction-paradigm-shift.md) |
 | 2026-12-23 | AI_Tech | 2026年十大必學AI技能與工具排行評析 | B | Medium | passive-line | sb-ai-agent-ops-playbook | [2026-12-23_2026-top-ai-skills-ranking.md](./AI_Tech/2026-12-23_2026-top-ai-skills-ranking.md) |
 | 2026-12-22 | Productivity | GitHub 5大開源實用 AI 工具解析：股票分析與本地短影音剪輯 | B | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-22_github-top-5-practical-ai-tools-2026.md](./Productivity/2026-12-22_github-top-5-practical-ai-tools-2026.md) |

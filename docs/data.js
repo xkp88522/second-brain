@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-24 11:59",
+    "built_at": "2026-12-24 12:02",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@ window.SECOND_BRAIN_DATA = {
   ],
   "stats": {
     "digests": 7,
-    "knowledge": 21,
+    "knowledge": 25,
     "ideas": 1,
     "external": 1,
     "skills": 6
@@ -223,6 +223,102 @@ window.SECOND_BRAIN_DATA = {
       "summary": "經 GitHub 一手倉庫核實，SpaceX／xAI 工程師 Lauren Tan（poteto）開源的 `pstack` 與 `brainmaxxing` 透過「重述需求、執行期實證抓錯與反思剪枝記憶」顯著降低 AI 幻覺與重工。",
       "path": "01_Knowledge/AI_Tech/2026-12-24_lauren-tan-pstack-brainmaxxing-skills.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>經 GitHub 一手倉庫核實，SpaceX／xAI 工程師 Lauren Tan（poteto）開源的 <code>pstack</code> 與 <code>brainmaxxing</code> 透過「重述需求、執行期實證抓錯與反思剪枝記憶」顯著降低 AI 幻覺與重工。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（動手前強制對齊與路由：<code>pstack</code>）</strong>：以 <code>/poteto-mode</code> 路由派工（調查、修 bug、原型開發），強制 AI 在寫碼前先重述需求、蒐集一手證據，避免未理解就產出「AI 垃圾碼（slop）」。</li><li><strong>重點 2（執行期實證與獨立審查）</strong>：要求 AI 依據實際執行結果、測試與 Runtime Verification 抓 bug，而非口頭宣稱完成，並將計畫拆分為具原則依據的階段步驟（<code>/plan</code>、<code>/review</code>）。</li><li><strong>重點 3（持久化大腦與反思循環：<code>brainmaxxing</code>）</strong>：以本地 Markdown 知識庫（<code>brain/</code>）充當跨對話記憶，透過 <code>/reflect</code>（工作後沉澱教訓）、<code>/ruminate</code>（挖掘歷史對話）與 <code>/meditate</code>（定期修剪過時／矛盾筆記）讓 AI 同樣的錯不再犯。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — YouTube 影片介紹的核心機制，已與 <code>poteto/brainmaxxing</code> 官方 GitHub 倉庫及 <code>pstack</code> 開源外掛／技術社群評析交叉證實一致。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/poteto/brainmaxxing\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - poteto/brainmaxxing</a> — 證實 <code>brain/</code> 本地 Markdown 記憶庫、<code>/reflect</code>、<code>/ruminate</code>、<code>/meditate</code>、<code>/plan</code>、<code>/review</code> 等技能設計。</li><li><a href=\"https://github.com/\" target=\"_blank\" rel=\"noopener noreferrer\">技術社群對 pstack 與 poteto 工作流評析</a> — 印證 <code>pstack</code> 強調執行期驗證與反 AI 幻覺（anti-slop）的工程紀律。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：此套技能最初針對軟體工程（Cursor / Claude Code）設計，若套用於非程式專案，須將「執行期測試」替換為對應領域的「實際輸出檢查（如圖片、影片音軌或數據核對）」。</li><li><strong>實用性評估</strong>：<code>High</code> — 其「開工前重述需求＋完工執行期驗證＋<code>/reflect</code> 與 <code>/meditate</code> 定期修剪記憶」可直接內化為通用 AI Agent 營運標準。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：在代理工作流加入「需求重述對齊」、「執行期證據驗證」與「定期 <code>/meditate</code> 剪枝去矛盾」三道機制。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-agent-ops-playbook/SKILL.md\">sb-ai-agent-ops-playbook</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-23_github-agentic-awesome-skills.md",
+      "section": "knowledge",
+      "title": "sickn33/agentic-awesome-skills：收錄逾 3,900 項跨代理可重用技能的開源套件",
+      "date": "2026-12-23",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source_name": "GitHub (sickn33/agentic-awesome-skills)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Agent-Skills",
+        "Antigravity",
+        "Claude-Code",
+        "Cursor",
+        "MIT"
+      ],
+      "summary": "前身為 Antigravity Awesome Skills（MIT 授權，54,329 Stars），匯集 3,913+ 跨 Claude Code、Cursor、Codex 與 Gemini CLI 的 `SKILL.md`，並透過 AAS Core 提供本地檢索與執行前計畫預覽。",
+      "path": "01_Knowledge/Productivity/2026-12-23_github-agentic-awesome-skills.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>前身為 Antigravity Awesome Skills（MIT 授權，54,329 Stars），匯集 3,913+ 跨 Claude Code、Cursor、Codex 與 Gemini CLI 的 <code>SKILL.md</code>，並透過 AAS Core 提供本地檢索與執行前計畫預覽。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（超大規模跨代理技能庫）</strong>：涵蓋軟體架構、除錯、測試穩定化、文件與數據分析等 3,913+ 模組化技能，支援多數主流 AI 程式代理。</li><li><strong>重點 2（AAS Core 本地目錄與 Plan Preview）</strong>：內建本地索引檢索、代理自主選取技能與執行前計畫預覽，並提供 CLI、MCP 與外掛整合。</li><li><strong>重點 3（MIT 授權易於取用）</strong>：核心框架採 MIT 授權（原創文件 CC BY 4.0），適合挑選特定領域技能做為參考或局部導入。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 累積 54,329 Stars（單日 +828）的知名社群開源專案，授權條款與多工具相容性資訊透明。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/sickn33/agentic-awesome-skills\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - sickn33/agentic-awesome-skills</a> — 官方倉庫、AAS Core CLI 與 MCP 說明</li><li><a href=\"https://antigravityskills.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Antigravity Skills 社群目錄</a> — 驗證技能分類與各代理整合方式</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：社群匯集專案品質可能參差不齊，個別匯入技能仍須檢查各自授權與安全性後再導入。</li><li><strong>實用性評估</strong>：<code>High</code> — 可作為擴充個人技能庫的靈感來源與範本參考，切忌一次性全量安裝造成 Context 負擔。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：導入社群技能庫時應「按需挑選＋安全審核＋計畫預覽」，避免盲目全量掛載。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-23_github-nvidia-noca.md",
+      "section": "knowledge",
+      "title": "NVIDIA/NOCA：將代理運行時與主機控制隔離的開源電腦操作代理",
+      "date": "2026-12-23",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/NVIDIA/NOCA",
+      "source_name": "GitHub (NVIDIA/NOCA)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "NVIDIA",
+        "ComputerUse",
+        "AI-Agent",
+        "沙盒安全",
+        "Apache-2.0"
+      ],
+      "summary": "NVIDIA 官方開源（Apache-2.0，9,442 Stars），將 Agent 運行於 OpenShell 沙盒並與桌面/瀏覽器/終端機控制器隔離，以外部安全策略與畫面狀態驗證降低電腦操作代理的誤操作風險。",
+      "path": "01_Knowledge/AI_Tech/2026-12-23_github-nvidia-noca.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>NVIDIA 官方開源（Apache-2.0，9,442 Stars），將 Agent 運行於 OpenShell 沙盒並與桌面/瀏覽器/終端機控制器隔離，以外部安全策略與畫面狀態驗證降低電腦操作代理的誤操作風險。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（執行期與目標機雙層隔離）</strong>：Agent 本體在 NVIDIA OpenShell 沙盒中推論，透過受控介面驅動隔離目標機上的桌面、瀏覽器與終端機，避免模型直接取得主機最高權限。</li><li><strong>重點 2（外部防禦鎖定與狀態驗證）</strong>：安全策略、工具核准與點擊前畫面狀態變化驗證皆在模型外部強制執行，實踐高風險動作的架構級防呆。</li><li><strong>重點 3（Apache-2.0 商用友善）</strong>：具備 CLI 與完整研究工具鏈，適合評估或借鏡至需要自動化操控瀏覽器與桌面環境的 AI 工作流。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — NVIDIA 官方 GitHub 組織發布，具備 9,442 Stars（單日 +2,518）與明確 Apache-2.0 授權。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/NVIDIA/NOCA\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - NVIDIA/NOCA</a> — 官方開源倉庫與架構文件</li><li><a href=\"https://www.nvidia.com/\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA / 技術解析報導</a> — 確認 OpenShell 沙盒隔離與外部策略驗證設計</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：定位為實驗性研究工具與 Harness，跨平台桌面自動化仍依賴隔離目標機環境配置。</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接用於設計或強化 AI Agent 的安全沙盒架構與電腦操作驗證流程。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：高權限電腦操作代理應採「沙盒推論＋目標機隔離＋外部狀態驗證」架構，後續可評估併入 <code>sb-ai-agent-ops-playbook</code> 或 <code>sb-opensource-ai-tool-eval</code>。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-23_github-google-skills.md",
+      "section": "knowledge",
+      "title": "google/skills：Google 官方開源 Agent Skills 標準技能庫",
+      "date": "2026-12-23",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/google/skills",
+      "source_name": "GitHub (google/skills)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Google",
+        "Agent-Skills",
+        "Antigravity",
+        "Gemini-CLI",
+        "開發工具"
+      ],
+      "summary": "Google 官方開源（26,837 Stars），提供數百個涵蓋 Cloud、Firebase、Gemini API 與 Android 的精簡 `SKILL.md` 技能包，支援 `npx skills add google/skills` 按需載入以節省 Context。",
+      "path": "01_Knowledge/AI_Tech/2026-12-23_github-google-skills.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>Google 官方開源（26,837 Stars），提供數百個涵蓋 Cloud、Firebase、Gemini API 與 Android 的精簡 <code>SKILL.md</code> 技能包，支援 <code>npx skills add google/skills</code> 按需載入以節省 Context。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（按需載入取代長篇 Prompt）</strong>：將繁雜文件濃縮為代理優先的指令、參考檔與程式碼片段，僅在任務觸發時載入，大幅減少 Context 膨脹與 Token 浪費。</li><li><strong>重點 2（產品級品管與自動化驗證）</strong>：採用嚴格語意化版本控制、自動化 Linter 與驗證檢查，防止語法錯誤、失效 CLI 參數或推理迴圈。</li><li><strong>重點 3（跨主流代理通用）</strong>：相容於 Antigravity、Gemini CLI、Claude Code 等支援開放 Agent Skills 標準的開發工具。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — Google 官方 GitHub 組織維護，累積 26,837 Stars 並獲官方文件與開發者社群驗證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/google/skills\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - google/skills</a> — 官方技能倉庫與安裝指令</li><li><a href=\"https://github.com/google/skills\" target=\"_blank\" rel=\"noopener noreferrer\">Google Developer Blog / 社群實測</a> — 確認跨 Gemini CLI 與 Claude Code 的按需載入機制</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：技能內容以 Google Cloud、Firebase、Gemini 與 Android 生態為主。</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接安裝使用，其「Linter + 版本控管」亦是維護第二大腦技能庫的極佳標竿。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：將技能庫視為軟體專案管理（語意化版本＋自動化檢查），後續可評估併入 <code>second-brain-workflow</code> 或 <code>sb-opensource-ai-tool-eval</code>。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-23_github-alibaba-open-code-review.md",
+      "section": "knowledge",
+      "title": "alibaba/open-code-review：確定性管線結合 LLM 代理的開源程式碼審查 CLI",
+      "date": "2026-12-23",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "source_name": "GitHub (alibaba/open-code-review)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Code-Review",
+        "CLI",
+        "Apache-2.0",
+        "AI-Agent",
+        "開發效率"
+      ],
+      "summary": "阿里巴巴開源（Apache-2.0，60,110 Stars），結合確定性規則管線與 LLM Agent 執行行級程式碼審查（CLI `ocr`），內建 NPE/XSS/SQLi 多語言規則並相容 OpenAI/Anthropic 節省 Token。",
+      "path": "01_Knowledge/AI_Tech/2026-12-23_github-alibaba-open-code-review.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>阿里巴巴開源（Apache-2.0，60,110 Stars），結合確定性規則管線與 LLM Agent 執行行級程式碼審查（CLI <code>ocr</code>），內建 NPE/XSS/SQLi 多語言規則並相容 OpenAI/Anthropic 節省 Token。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（混合式架構降誤報與成本）</strong>：先用確定性工程管線處理 <code>git diff</code>、選檔分塊與規則比對，再交由 LLM Agent 進行深層脈絡推理，大幅減少誤報與 Token 消耗。</li><li><strong>重點 2（開箱即用安全與缺陷規則集）</strong>：內建多語言規則偵測空指標（NPE）、執行緒安全、XSS 與 SQL 注入，並輸出精準的行級（Line-level）審查意見。</li><li><strong>重點 3（彈性模型與 CI/CD 整合）</strong>：透過 <code>npm install -g @alibaba-group/open-code-review</code> 安裝後執行 <code>ocr</code> 即可掃描未提交變更，支援 GitHub Actions 與委派給 Cursor／Claude Code。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 阿里巴巴集團官方開源（Apache-2.0），累積 60,110 Stars 且歷經內部兩年數萬名工程師實戰驗證。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/alibaba/open-code-review\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - alibaba/open-code-review</a> — 官方架構說明、<code>ocr</code> CLI 用法與安全規則集</li><li><a href=\"https://github.com/alibaba/open-code-review\" target=\"_blank\" rel=\"noopener noreferrer\">技術媒體實測報導</a> — 驗證混合架構對比純 LLM 審查的 Token 節省效果</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：需搭配外部 LLM API Key（BYOK）或本地端相容端點運作，導入 CI 前應先設定預算與觸發條件。</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接安裝於本機開發流程或 GitHub Actions，作為提交前自動安全與品質閘門。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：AI 工程任務應採「確定性腳本前處理＋LLM 精準推理」混合架構以降低成本與幻覺。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
     },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-23_anthropic-ai-interaction-paradigm-shift.md",

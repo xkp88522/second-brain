@@ -68,7 +68,7 @@
 
   // Header metadata
   $title.textContent = DATA.meta.title || "第二大腦";
-  document.title = `${DATA.meta.title || "第二大腦"}｜知識庫與每日簡報`;
+  document.title = `${DATA.meta.title || "第二大腦"}｜知識庫與 github top10`;
   $builtAt.textContent = DATA.meta.built_at ? `更新於 ${DATA.meta.built_at}` : "本機知識庫";
 
   if (DATA.meta.github_repo) {
@@ -105,7 +105,7 @@
   // Tabs
   const TABS = [
     { id: "overview", label: "總覽", count: null },
-    { id: "digests", label: "每日簡報", count: DATA.stats.digests },
+    { id: "digests", label: "github top10", count: DATA.stats.digests },
     { id: "knowledge", label: "知識庫", count: DATA.stats.knowledge },
     { id: "ideas", label: "靈感庫", count: DATA.stats.ideas },
     { id: "external", label: "外部工具", count: DATA.stats.external },
@@ -285,7 +285,7 @@
     } else if (item.section === "external") {
       badges += `<span class="badge badge-domain">外部工具</span>`;
     } else if (item.section === "digests") {
-      badges += `<span class="badge badge-domain">每日簡報</span>`;
+      badges += `<span class="badge badge-domain">github top10</span>`;
     } else if (item.section === "skills") {
       badges += `<span class="badge badge-cred-s">${escapeHtml(item.kind)}</span>`;
     }
@@ -342,7 +342,7 @@
 
     let html = `
       <div class="stats-grid">
-        <div class="stat-card" data-goto-tab="digests"><div class="stat-label">📰 每日簡報</div><div class="stat-value">${DATA.stats.digests}</div></div>
+        <div class="stat-card" data-goto-tab="digests"><div class="stat-label">🔥 github top10</div><div class="stat-value">${DATA.stats.digests}</div></div>
         <div class="stat-card" data-goto-tab="knowledge"><div class="stat-label">🧠 查核知識</div><div class="stat-value">${DATA.stats.knowledge}</div></div>
         <div class="stat-card" data-goto-tab="ideas"><div class="stat-label">💡 靈感庫</div><div class="stat-value">${DATA.stats.ideas}</div></div>
         <div class="stat-card" data-goto-tab="external"><div class="stat-label">🧩 外部工具</div><div class="stat-value">${DATA.stats.external}</div></div>
@@ -354,7 +354,7 @@
       const latest = DATA.digests[0];
       html += `
         <div class="section-head">
-          <h2>📰 最新每日簡報（${escapeHtml(latest.date)}）</h2>
+          <h2>🔥 最新 github top10（${escapeHtml(latest.date)}）</h2>
           <button type="button" class="section-link" data-goto-tab="digests">查看全部 →</button>
         </div>
         <div class="digest-hero markdown-body">${latest.html}</div>
@@ -397,7 +397,7 @@
     if (state.tab === "overview") {
       content = renderOverview();
     } else if (state.tab === "digests") {
-      content = renderSectionList(DATA.digests, "尚未產生每日簡報", "每日 21:00 排程執行後，簡報會自動發布到這裡。");
+      content = renderSectionList(DATA.digests, "尚未同步 github top10", "每日 09:00 自動同步或執行 sync_github_top10.py 後，內容會顯示於此。");
     } else if (state.tab === "knowledge") {
       content = renderSectionList(DATA.knowledge, "沒有符合條件的知識卡片", "可調整領域／可信度篩選，或開始收集新知。");
     } else if (state.tab === "ideas") {
