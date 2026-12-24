@@ -13,8 +13,9 @@
   const state = {
     tab: "overview",
     query: "",
-    domainFilter: "all",
-    credFilter: "all",
+    domainFilters: [],
+    credFilters: [],
+    openDropdown: null,
     openItemId: null
   };
 
@@ -161,38 +162,115 @@
     });
   }
 
+  function buildMultiSelect({ id, allLabel, countUnit, options, selected }) {
+    const isOpen = state.openDropdown === id;
+    const hasSel = selected.length > 0;
+    let triggerLabel = allLabel;
+    if (selected.length === 1) {
+      const found = options.find((o) => o.value === selected[0]);
+      triggerLabel = found ? found.label : selected[0];
+    } else if (selected.length > 1) {
+      triggerLabel = `${countUnit} (${selected.length})`;
+    }
+
+    const itemsHtml = options
+      .map((opt) => {
+        const checked = selected.includes(opt.value);
+        return `
+          <button type="button" class="multi-select-option" data-ms-id="${id}" data-ms-val="${escapeHtml(opt.value)}" role="option" aria-selected="${checked}">
+            <input type="checkbox" ${checked ? "checked" : ""} tabindex="-1" aria-hidden="true">
+            <span>${escapeHtml(opt.label)}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    return `
+      <div class="multi-select" data-ms-wrap="${id}">
+        <button type="button" class="multi-select-trigger ${hasSel ? "has-selection" : ""}" data-ms-toggle="${id}" aria-haspopup="listbox" aria-expanded="${isOpen}">
+          <span>${escapeHtml(triggerLabel)}</span>
+          <span class="multi-select-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="multi-select-menu ${isOpen ? "" : "hidden"}" role="listbox" aria-multiselectable="true">
+          <button type="button" class="multi-select-option is-all" data-ms-id="${id}" data-ms-val="__all__">
+            <input type="checkbox" ${!hasSel ? "checked" : ""} tabindex="-1" aria-hidden="true">
+            <span>${escapeHtml(allLabel)}</span>
+          </button>
+          <div class="multi-select-divider"></div>
+          ${itemsHtml}
+        </div>
+      </div>
+    `;
+  }
+
   function renderFilters() {
     if (state.tab !== "knowledge") {
+      state.openDropdown = null;
       $filterBar.classList.add("hidden");
       $filterBar.innerHTML = "";
       return;
     }
     $filterBar.classList.remove("hidden");
-    const domainPills = [
-      `<button type="button" class="pill ${state.domainFilter === "all" ? "active" : ""}" data-domain="all">全部領域</button>`,
-      ...DATA.domains.map(
-        (d) => `<button type="button" class="pill ${state.domainFilter === d.key ? "active" : ""}" data-domain="${escapeHtml(d.key)}">${escapeHtml(d.name)}</button>`
-      )
-    ];
-    const credPills = ["all", "S", "A", "B", "C", "D"].map((c) => {
-      const lbl = c === "all" ? "全部可信度" : `可信度 ${c}`;
-      return `<button type="button" class="pill ${state.credFilter === c ? "active" : ""}" data-cred="${c}">${lbl}</button>`;
+
+    const domainOptions = DATA.domains.map((d) => ({ value: d.key, label: d.name }));
+    const credOptions = ["S", "A", "B", "C", "D"].map((c) => ({ value: c, label: `可信度 ${c}` }));
+
+    const domainDropdown = buildMultiSelect({
+      id: "domain",
+      allLabel: "全部領域",
+      countUnit: "已選領域",
+      options: domainOptions,
+      selected: state.domainFilters
+    });
+    const credDropdown = buildMultiSelect({
+      id: "cred",
+      allLabel: "全部可信度",
+      countUnit: "已選可信度",
+      options: credOptions,
+      selected: state.credFilters
+    });
+    const hasAnyFilter = state.domainFilters.length > 0 || state.credFilters.length > 0;
+    const resetBtn = hasAnyFilter
+      ? `<button type="button" class="filter-reset-btn" id="resetFiltersBtn">✕ 清除篩選</button>`
+      : "";
+
+    $filterBar.innerHTML = domainDropdown + credDropdown + resetBtn;
+
+    $filterBar.querySelectorAll("[data-ms-toggle]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const id = btn.dataset.msToggle;
+        state.openDropdown = state.openDropdown === id ? null : id;
+        renderFilters();
+      });
     });
 
-    $filterBar.innerHTML = domainPills.join("") + `<span style="width:1px;height:18px;background:var(--border);margin:0 4px;"></span>` + credPills.join("");
-
-    $filterBar.querySelectorAll("[data-domain]").forEach((el) => {
-      el.addEventListener("click", () => {
-        state.domainFilter = el.dataset.domain;
+    $filterBar.querySelectorAll("[data-ms-val]").forEach((opt) => {
+      opt.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const id = opt.dataset.msId;
+        const val = opt.dataset.msVal;
+        const targetArr = id === "domain" ? state.domainFilters : state.credFilters;
+        if (val === "__all__") {
+          targetArr.length = 0;
+        } else {
+          const idx = targetArr.indexOf(val);
+          if (idx >= 0) targetArr.splice(idx, 1);
+          else targetArr.push(val);
+        }
         render();
       });
     });
-    $filterBar.querySelectorAll("[data-cred]").forEach((el) => {
-      el.addEventListener("click", () => {
-        state.credFilter = el.dataset.cred;
+
+    const $resetBtn = document.getElementById("resetFiltersBtn");
+    if ($resetBtn) {
+      $resetBtn.addEventListener("click", () => {
+        state.domainFilters = [];
+        state.credFilters = [];
+        state.openDropdown = null;
         render();
       });
-    });
+    }
   }
 
   function cardHtml(item) {
@@ -301,8 +379,12 @@
     const q = state.query.trim();
     let list = items.filter((it) => matchesQuery(it, q));
     if (state.tab === "knowledge") {
-      if (state.domainFilter !== "all") list = list.filter((it) => it.domain === state.domainFilter);
-      if (state.credFilter !== "all") list = list.filter((it) => (it.credibility || "").toUpperCase() === state.credFilter);
+      if (state.domainFilters.length > 0) {
+        list = list.filter((it) => state.domainFilters.includes(it.domain));
+      }
+      if (state.credFilters.length > 0) {
+        list = list.filter((it) => state.credFilters.includes((it.credibility || "").toUpperCase()));
+      }
     }
     if (!list.length) return renderEmpty(emptyTitle, emptyDesc);
     return `<div class="cards-grid">${list.map(cardHtml).join("")}</div>`;
@@ -377,9 +459,21 @@
     if (e.target === $readerOverlay) closeReader(true);
   });
 
+  // Close filter dropdown on outside click
+  document.addEventListener("click", (e) => {
+    if (state.openDropdown && !$filterBar.contains(e.target)) {
+      state.openDropdown = null;
+      renderFilters();
+    }
+  });
+
   // Keyboard shortcuts
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (state.openDropdown) {
+        state.openDropdown = null;
+        renderFilters();
+      }
       if (!$readerOverlay.classList.contains("hidden")) closeReader(true);
       if (!$guideModal.classList.contains("hidden")) $guideModal.classList.add("hidden");
     } else if (e.key === "/" && document.activeElement !== $searchInput) {
