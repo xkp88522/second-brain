@@ -1,7 +1,7 @@
 ---
 name: second-brain-workflow
 description: >-
-  Use this skill to operate the user's Second Brain (第二大腦) workflow in P:\第二大腦:
+  Use this skill to operate the user's Second Brain (第二大腦) workflow in P:\03_內容創作與第二大腦\第二大腦:
   daily active news collection across 5 domains, processing user-submitted links from
   GitHub Issues inbox or chat, web fact-checking & practicality analysis, ultra-concise
   summarization, building & publishing the responsive GitHub Pages website (mobile/desktop),
@@ -10,7 +10,7 @@ description: >-
 
 # Second Brain Workflow (第二大腦標準作業技能)
 
-本技能定義「第二大腦」的完整端對端執行流程。所有路徑皆以工作區根目錄 `P:\第二大腦` 為基準。
+本技能定義「第二大腦」的完整端對端執行流程。所有路徑皆以工作區根目錄 `P:\03_內容創作與第二大腦\第二大腦` 為基準。
 
 ---
 
@@ -21,12 +21,12 @@ description: >-
 ### Step 1：收集（主動 ＋ 被動）
 1. **拉取 GitHub Issues 被動投遞的連結與筆記**（若已綁定 GitHub Repo）：
    ```powershell
-   python P:\第二大腦\scripts\github_inbox.py pull
+   python P:\03_內容創作與第二大腦\第二大腦\scripts\github_inbox.py pull
    ```
    檢查 `00_Inbox/queue.json` 內所有 `status == "pending"` 的項目（使用者主動投遞的連結皆優先納入本日處理）。
 2. **主動抓取各領域候選新聞**：
    ```powershell
-   python P:\第二大腦\scripts\rss_collector.py --hours 36 --limit 4
+   python P:\03_內容創作與第二大腦\第二大腦\scripts\rss_collector.py --hours 36 --limit 4
    ```
    若 RSS 結果不足或需補充最新繁中／即時重大新聞，搭配 `search_web` 依 `config/domains.json` 的 `search_queries` 進行補充搜尋。
 3. **篩選與去重**：
@@ -49,7 +49,7 @@ description: >-
    - **極簡結論**必須控制在 **30～80 字** 以內，直指核心事實、查核結果與行動意義。
 4. **清佇列**：
    - 若該條目來自 `00_Inbox/queue.json`，執行標記完成：
-     `python P:\第二大腦\scripts\github_inbox.py mark-done --ids <id1,id2>`
+     `python P:\03_內容創作與第二大腦\第二大腦\scripts\github_inbox.py mark-done --ids <id1,id2>`
 
 ### Step 4：總結與每日簡報
 1. 參照 `03_Templates/daily-digest.md`，撰寫今日簡報至 `02_Digests/YYYY-MM-DD.md`。
@@ -57,7 +57,7 @@ description: >-
 ### Step 5：主動整理並內化為跨代理技能（Proactive Merge-First）
 1. **巡檢全部未內化的合格知識卡片**（包含本日新增與先前由雲端／手動歸檔者）：
    ```powershell
-   python P:\第二大腦\scripts\audit_undistilled.py
+   python P:\03_內容創作與第二大腦\第二大腦\scripts\audit_undistilled.py
    ```
 2. **主動內化門檻**：
    - 凡滿足 **`credibility` ∈ {S, A, B}** 且 **`practicality` ∈ {High, Medium}** 的知識卡片，皆**主動整理並內化**為可複用的操作原則、檢查清單或選型準則。
@@ -72,7 +72,7 @@ description: >-
 ### Step 6：一鍵更新索引、同步跨代理技能、重建網頁並發布至 GitHub Pages
 執行發布管線腳本：
 ```powershell
-python P:\第二大腦\scripts\publish_site.py
+python P:\03_內容創作與第二大腦\第二大腦\scripts\publish_site.py
 ```
 此腳本會依序自動完成：
 1. `update_index.py` → 更新 `01_Knowledge/INDEX.md`
@@ -86,11 +86,11 @@ python P:\第二大腦\scripts\publish_site.py
 
 適用情境：使用者在對話中直接貼一個連結／文章／靈感，或說「幫我收錄剛剛在 GitHub 投遞的連結」。
 
-1. 若使用者提及 GitHub 收件匣，先執行 `python P:\第二大腦\scripts\github_inbox.py pull` 讀取 `00_Inbox/queue.json`。
+1. 若使用者提及 GitHub 收件匣，先執行 `python P:\03_內容創作與第二大腦\第二大腦\scripts\github_inbox.py pull` 讀取 `00_Inbox/queue.json`。
 2. 閱讀該連結內容（或以 `search_web` 查詢其內容與背景）。
 3. 依工作流 A 的 **Step 2 & 3** 完成網路查核、評級、分類歸檔（若屬靈感歸至 `04_Ideas/`，屬工具清單歸至 `05_External_Designs/`）。
 4. 判斷是否達標需執行 **Step 5**（內化技能）。
-5. 執行 `python P:\第二大腦\scripts\publish_site.py` 更新網頁並同步至 GitHub Pages。
+5. 執行 `python P:\03_內容創作與第二大腦\第二大腦\scripts\publish_site.py` 更新網頁並同步至 GitHub Pages。
 6. 回覆使用者 **極簡結論＋可信度評級＋存檔路徑＋網頁更新狀態**。
 
 ---

@@ -1,13 +1,13 @@
 # 🧠 第二大腦 (Second Brain) 系統手冊
 
-本工作區（`P:\第二大腦`）是一個結合 **主動收集、被動收件、網路事實查核、手機／電腦響應式網頁（GitHub Pages）、跨代理技能內化** 的個人知識作業系統。
+本工作區（`P:\03_內容創作與第二大腦\第二大腦`）是一個結合 **主動收集、被動收件、網路事實查核、手機／電腦響應式網頁（GitHub Pages）、跨代理技能內化** 的個人知識作業系統。
 
 ---
 
 ## 系統架構總覽
 
 ```text
-P:\第二大腦\
+P:\03_內容創作與第二大腦\第二大腦\
 ├── AGENTS.md                  # 第二大腦核心身分與規範（所有代理自動讀取）
 ├── SKILLS_REGISTRY.md         # 跨代理已學習技能總表（自動維護）
 ├── config\
@@ -29,13 +29,13 @@ P:\第二大腦\
 
 ## 步驟一：將第二大腦網頁上架到 GitHub Pages（約 2 分鐘）
 
-> **貼心提醒**：GitHub 免費方案的 GitHub Pages 需要將 Repository 設為 **Public**（Private Pages 需 GitHub Pro/Team）。如果你只想在本地先預覽，直接雙擊 `P:\第二大腦\docs\index.html` 就能用瀏覽器開啟！
+> **貼心提醒**：GitHub 免費方案的 GitHub Pages 需要將 Repository 設為 **Public**（Private Pages 需 GitHub Pro/Team）。如果你只想在本地先預覽，直接雙擊 `P:\03_內容創作與第二大腦\第二大腦\docs\index.html` 就能用瀏覽器開啟！
 
 ### 部署步驟
 1. 在 GitHub 建立一個新的 Repository（例如命名為 `second-brain`，建議先不要勾選自動建立 README）。
 2. 在本機終端機執行（或直接把你的 Repo 網址貼給我，我幫你執行）：
    ```powershell
-   cd P:\第二大腦
+   cd P:\03_內容創作與第二大腦\第二大腦
    git remote add origin https://github.com/<你的帳號>/<你的Repo名稱>.git
    python scripts/publish_site.py
    ```
@@ -73,8 +73,8 @@ P:\第二大腦\
 
 ```powershell
 # 僅在本機重建網頁（不推送到 GitHub）
-python P:\第二大腦\scripts\publish_site.py --no-push
+python P:\03_內容創作與第二大腦\第二大腦\scripts\publish_site.py --no-push
 
 # 重建索引、同步跨代理技能、重建網頁並自動 commit + push 到 GitHub
-python P:\第二大腦\scripts\publish_site.py
+python P:\03_內容創作與第二大腦\第二大腦\scripts\publish_site.py
 ```

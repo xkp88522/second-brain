@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -137,10 +138,16 @@ def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict],
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="replace")
             last_err = RuntimeError(f"Gemini API ({m}, search={use_search}) HTTP {e.code}: {err_body[:500]}")
-            if e.code in (400, 403, 404, 429):
+            if e.code in (400, 403, 404, 429, 500, 502, 503, 504):
                 print(f"[警告] {m} (search={use_search}) 回傳 HTTP {e.code}，嘗試下一個備援組合…", file=sys.stderr)
+                if e.code in (429, 503):
+                    time.sleep(2)
                 continue
             raise last_err from e
+        except Exception as e:
+            last_err = RuntimeError(f"Gemini API ({m}, search={use_search}) 連線異常：{e}")
+            print(f"[警告] {m} (search={use_search}) 發生連線異常，嘗試下一個備援組合…", file=sys.stderr)
+            continue
 
     if data is None:
         raise last_err or RuntimeError("所有 Gemini 模型與備援模式皆呼叫失敗。")
@@ -196,13 +203,17 @@ def call_github_models(prompt: str, gh_token: str) -> tuple[str, list[dict], boo
         )
         try:
             with urllib.request.urlopen(req, timeout=90) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
+                raw_body = resp.read().decode("utf-8", errors="replace").strip()
+                if not raw_body:
+                    raise RuntimeError(f"GitHub Models ({m}) 回傳空內容（HTTP {resp.status}）")
+                data = json.loads(raw_body)
                 choices = data.get("choices") or []
                 if choices:
                     content = ((choices[0].get("message") or {}).get("content") or "").strip()
                     if content:
                         print(f"[Info] 使用 GitHub Models 免費備援引擎：{m}")
                         return content, [], False, f"GitHub Models ({m})"
+                last_err = RuntimeError(f"GitHub Models ({m}) 回應無有效內容：{raw_body[:300]}")
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="replace")
             last_err = RuntimeError(f"GitHub Models ({m}) HTTP {e.code}: {err_body[:400]}")
@@ -210,6 +221,7 @@ def call_github_models(prompt: str, gh_token: str) -> tuple[str, list[dict], boo
             continue
         except Exception as e:
             last_err = e
+            print(f"[警告] GitHub Models {m} 失敗：{e}", file=sys.stderr)
             continue
     raise last_err or RuntimeError("GitHub Models 備援引擎全部呼叫失敗。")
 
