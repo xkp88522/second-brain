@@ -1,0 +1,48 @@
+name: Sync GitHub Daily Top 10 to Digests
+
+on:
+  schedule:
+    # 台灣時間每天 09:00（UTC 01:00）自動同步，緊接在 github-daily-top10 08:30 推播之後
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# 共用 second-brain-inbox 群組，避免與 process-inbox.yml 同時 push 產生衝突
+concurrency:
+  group: second-brain-inbox
+  cancel-in-progress: false
+
+jobs:
+  sync-top10:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync GitHub Daily Top 10 into 02_Digests
+        run: |
+          python scripts/sync_github_top10.py --all
+          python scripts/build_site.py
+
+      - name: Commit & push updated digests and site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 02_Digests/ docs/
+          if git diff --cached --quiet; then
+            echo "No new GitHub Top 10 digests to commit."
+            exit 0
+          fi
+          git commit -m "feat(digest): sync GitHub Daily Top 10"
+          git pull --rebase origin main || true
+          git push origin HEAD:main

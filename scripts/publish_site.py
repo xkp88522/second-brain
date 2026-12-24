@@ -38,6 +38,7 @@ def has_git_remote() -> bool:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build and publish Second Brain website to GitHub Pages")
     parser.add_argument("--no-push", action="store_true", help="僅更新本地索引、技能與網站，不執行 git push")
+    parser.add_argument("--skip-top10", action="store_true", help="略過同步 GitHub Daily Top 10")
     parser.add_argument("--message", help="自訂 git commit 訊息")
     args = parser.parse_args()
 
@@ -46,6 +47,13 @@ def main() -> int:
         pull_res = run_step(["git", "pull", "--rebase", "--autostash", "origin", "main"])
         if pull_res.returncode != 0 and "couldn't find remote ref" not in (pull_res.stderr or "").lower():
             print(f"[提醒] git pull --rebase 略過：{pull_res.stderr.strip()}", file=sys.stderr)
+
+    if not args.skip_top10 and (SCRIPTS / "sync_github_top10.py").exists():
+        t_res = run_step([sys.executable, str(SCRIPTS / "sync_github_top10.py"), "--soft-fail"])
+        if t_res.stdout.strip():
+            print(t_res.stdout.strip())
+        if t_res.stderr.strip():
+            print(t_res.stderr.strip(), file=sys.stderr)
 
     for script in ("update_index.py", "sync_skills.py", "build_site.py"):
         res = run_step([sys.executable, str(SCRIPTS / script)])
