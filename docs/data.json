@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-25 15:19",
+    "built_at": "2026-12-25 23:25",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -35,7 +35,7 @@
   ],
   "stats": {
     "digests": 9,
-    "knowledge": 29,
+    "knowledge": 30,
     "ideas": 1,
     "external": 1,
     "skills": 7
@@ -124,6 +124,29 @@
     }
   ],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-25_remove-ai-writing-style-prompt-tips.md",
+      "section": "knowledge",
+      "title": "擺脫 AI 感：5 個有效優化大模型文字語氣與結構的實戰技巧",
+      "date": "2026-12-25",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "B",
+      "practicality": "High",
+      "source_type": "passive-line",
+      "source_url": "",
+      "source_name": "LINE 使用者投遞",
+      "distilled_to_skill": "sb-ai-content-automation-ops",
+      "tags": [
+        "提示詞工程",
+        "AI 寫作",
+        "內容創作",
+        "工作流優化"
+      ],
+      "summary": "針對 AI 文字常有的機械感與八股結構，提出禁用條列、控制句長、口語化及參考範本模仿等 5 招實戰策略，能有效提升文字自然度與可讀性。",
+      "path": "01_Knowledge/Productivity/2026-12-25_remove-ai-writing-style-prompt-tips.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>針對 AI 文字常有的機械感與八股結構，提出禁用條列、控制句長、口語化及參考範本模仿等 5 招實戰策略，能有效提升文字自然度與可讀性。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>禁用條列與八股詞</strong>：改以口語段落呈現，並主動要求刪除「首先、其次、總結」等機械化轉場詞。</li><li><strong>控制句長與節奏</strong>：限制每句不超過 25 字，並採取先講結論再講原因的結構。</li><li><strong>語氣模仿與錨定</strong>：直接提供一段個人原創文字作為 Style Anchor，引導模型精準模仿語氣。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>B</code> — 來自業界廣泛驗證的大模型提示詞工程實踐經驗，符合結構化寫作優化邏輯，但屬個人經驗分享。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://www.promptingguide.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">Prompt Engineering Guide (DAIR.AI)</a> — 支持在提示詞中明確規範語氣、結構與提供 Few-shot 範例可顯著改善模型輸出風格。</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：適用於中文短文、社群貼文與一般內容創作；若涉及嚴謹學術或技術文檔，過度口語化可能降低專業度。 （註：本次由免費雲端引擎 Gemini (gemini-3.5-flash-lite) 初審完成，未啟用即時聯網搜尋外掛；如需深度多源交叉核實，可於本機第二大腦複核。）</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接轉化為提示詞模版與寫作工作流，對提升 AI 內容產出品質有高度槓桿效應。</li></ul>\n<h2>技能內化筆記</h2>\n<ul><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-ai-content-automation-ops/SKILL.md\">sb-ai-content-automation-ops</a></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-25_vercel-labs-find-skills.md",
       "section": "knowledge",
@@ -871,7 +894,7 @@
       "kind": "知識內化",
       "summary": "Use this skill when designing, auditing, or executing an AI-driven content generation pipeline (YouTube/Shorts/Social Media) for solo operators, enforcing rule-based iteration, retention-driven optimization, and anti-abuse scheduling.",
       "path": ".agents/skills/sb-ai-content-automation-ops/SKILL.md",
-      "html": "<blockquote>來源：由第二大腦雲端查核高可信度（B）且高實用性（High）知識後內化（整合 2 篇實戰經驗筆記）。<br>最後更新：2026-12-22</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>Designing automated content pipelines for multi-channel publishing with limited human time.</li><li>Troubleshooting low retention rates or high failure rates in AI-generated video workflows.</li><li>Translating operational failures into persistent AI instruction rules.</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<ol><li><strong>Human-in-the-loop for decision making</strong>：Humans handle ideation, review, and final quality gates; computers handle 24/7 generation and execution.</li><li><strong>Rule-Based Iteration</strong>：Every time an error or sub-optimal output occurs, convert it into an explicit rule within the AI system prompt.</li><li><strong>Retention-First Structure</strong>：Optimize the first 6-35% of content based on analytics to prevent early drop-off.</li><li><strong>個人經驗＋AI 市場與留言痛點研究（Experience-Grounded Ideation）</strong>：先盤點自身踩過的坑、實戰經驗與專業領域作為獨家差異化核心，再利用 AI 搜尋高流量影片與分析留言區未解痛點，取代盲目模仿或購買高價通用課程。</li></ol>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Verify AI output constraints (e.g., character anatomy, official fact-checking sources).</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Check thumbnail clarity on mobile view (short text, high contrast, branded elements).</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Enforce scheduling rate limits to prevent social platform bans or API quota exhaustions.</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li>Trap: Expecting AI to magically produce perfect results on the first prompt without a cumulative rulebook. Alternative: Build and maintain a strict SOP rules file.</li><li>Trap: Posting YouTube links directly in main text on Facebook/Threads leading to lower reach. Alternative: Place links in the first comment/reply.</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
+      "html": "<blockquote>來源：由第二大腦雲端查核高可信度（B）且高實用性（High）知識後內化（整合 2 篇實戰經驗筆記）。<br>最後更新：2026-12-25</blockquote>\n<h2>適用情境 (When to Use)</h2>\n<ul><li>Designing automated content pipelines for multi-channel publishing with limited human time.</li><li>Troubleshooting low retention rates or high failure rates in AI-generated video workflows.</li><li>Translating operational failures into persistent AI instruction rules.</li></ul>\n<h2>核心原則 / 決策框架</h2>\n<ol><li><strong>Human-in-the-loop for decision making</strong>：Humans handle ideation, review, and final quality gates; computers handle 24/7 generation and execution.</li><li><strong>Rule-Based Iteration</strong>：Every time an error or sub-optimal output occurs, convert it into an explicit rule within the AI system prompt.</li><li><strong>Retention-First Structure</strong>：Optimize the first 6-35% of content based on analytics to prevent early drop-off.</li><li><strong>個人經驗＋AI 市場與留言痛點研究（Experience-Grounded Ideation）</strong>：先盤點自身踩過的坑、實戰經驗與專業領域作為獨家差異化核心，再利用 AI 搜尋高流量影片與分析留言區未解痛點，取代盲目模仿或購買高價通用課程。</li></ol>\n<h2>操作檢查清單 (Checklist)</h2>\n<ul><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Verify AI output constraints (e.g., character anatomy, official fact-checking sources).</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Check thumbnail clarity on mobile view (short text, high contrast, branded elements).</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>Enforce scheduling rate limits to prevent social platform bans or API quota exhaustions.</span></li></ul>\n<h2>常見陷阱與反模式 (Anti-Patterns)</h2>\n<ul><li>Trap: Expecting AI to magically produce perfect results on the first prompt without a cumulative rulebook. Alternative: Build and maintain a strict SOP rules file.</li><li>Trap: Posting YouTube links directly in main text on Facebook/Threads leading to lower reach. Alternative: Place links in the first comment/reply.</li></ul>\n<h3>增量補充（2026-12-25：擺脫 AI 感：5 個有效優化大模型文字語氣與結構的實戰技巧）</h3>\n<ul><li>原則一：禁用條列式與『首先、其次、總結』等八股過渡詞</li><li>原則二：嚴格控制單句長度（每句不超過 25 字），落實先結論後原因</li><li>原則三：透過 Few-shot 範例提供個人原創文字作為語氣錨定點</li><li><strong>補充檢查點</strong>：</li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>是否移除了條列式與機械化八股詞彙？</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>單句長度是否精簡並優先呈現核心結論？</span></li><li class=\"task-item\"><input type=\"checkbox\" disabled > <span>是否已提供 Style Anchor 供模型模仿語氣？</span></li><li><strong>補充避坑提醒</strong>：</li><li>陷阱：未對模型進行語氣約束導致產出大量生硬條列，替代做法：於系統提示詞直接內建短句與口語段落規範。</li></ul>\n<h2>證據來源 (References)</h2>\n<ul><li>詳見 <a href=\"./references/sources.md\">references/sources.md</a></li></ul>"
     },
     {
       "id": "skill-sb-ai-film-production-workflow",

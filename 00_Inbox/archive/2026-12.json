@@ -273,5 +273,16 @@
     ],
     "status": "done",
     "processed_at": "2026-12-24T11:34:26+08:00"
+  },
+  {
+    "id": "gh-28",
+    "issue_number": 28,
+    "issue_url": "https://github.com/xkp88522/second-brain/issues/28",
+    "received_at": "2026-12-25T23:25:53+08:00",
+    "processed_at": "2026-12-25T23:25:53+08:00",
+    "source": "github-issue-cloud",
+    "text": "文章連結：\n\n投遞內容（來自 LINE）：\nClaude 寫出來的東西太像 AI？問題通常不在模型，而在你沒告訴它「怎麼說話」👇\n\n我自己常用這 5 招，貼上去就差很多：\n\n1. 禁用條列，改成口語段落\n\n2. 刪掉「首先、其次、總結」這類八股詞\n\n3. 每句不超過 25 字\n\n4. 先講結論，再講原因\n\n5. 貼一段你自己寫的文字，叫它模仿語氣\n\n\n\n最偷懶的版本，直接複製這句：\n\n用口語、短句、不要條列，像在跟朋友傳訊息一樣回答。不要用「首先、其次、總結」。",
+    "urls": [],
+    "status": "done"
   }
 ]

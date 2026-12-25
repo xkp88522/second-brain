@@ -3,14 +3,15 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：29
-- 領域分布：AI_Tech: 19｜Productivity: 7｜Uncategorized: 3
-- 可信度分布：A: 6｜B: 12｜C: 3｜S: 8
+- 總條目數：30
+- 領域分布：AI_Tech: 19｜Productivity: 8｜Uncategorized: 3
+- 可信度分布：A: 6｜B: 13｜C: 3｜S: 8
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-25 | Productivity | 擺脫 AI 感：5 個有效優化大模型文字語氣與結構的實戰技巧 | B | High | passive-line | sb-ai-content-automation-ops | [2026-12-25_remove-ai-writing-style-prompt-tips.md](./Productivity/2026-12-25_remove-ai-writing-style-prompt-tips.md) |
 | 2026-12-25 | AI_Tech | vercel-labs/skills (find-skills)：讓 AI 代理自動搜尋、安全驗證並安裝開放技能的標準 CLI | S | High | passive-chat | sb-find-skills | [2026-12-25_vercel-labs-find-skills.md](./AI_Tech/2026-12-25_vercel-labs-find-skills.md) |
 | 2026-12-25 | AI_Tech | Reverse API Engineer：將任意網站一鍵轉為強型別 API 客戶端 | A | High | active-daily | - | [2026-12-25_github-reverse-api-engineer.md](./AI_Tech/2026-12-25_github-reverse-api-engineer.md) |
 | 2026-12-25 | AI_Tech | Pi：極致完整的 AI Agent 開發工具包與 CLI | S | High | active-daily | - | [2026-12-25_github-pi-ai-agent-toolkit.md](./AI_Tech/2026-12-25_github-pi-ai-agent-toolkit.md) |

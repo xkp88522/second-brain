@@ -7,7 +7,7 @@ description: >-
 # AI 內容自動化流水線與錯誤規則沉澱營運法
 
 > 來源：由第二大腦雲端查核高可信度（B）且高實用性（High）知識後內化（整合 2 篇實戰經驗筆記）。
-> 最後更新：2026-12-22
+> 最後更新：2026-12-25
 
 ## 適用情境 (When to Use)
 - Designing automated content pipelines for multi-channel publishing with limited human time.
@@ -28,6 +28,17 @@ description: >-
 ## 常見陷阱與反模式 (Anti-Patterns)
 - Trap: Expecting AI to magically produce perfect results on the first prompt without a cumulative rulebook. Alternative: Build and maintain a strict SOP rules file.
 - Trap: Posting YouTube links directly in main text on Facebook/Threads leading to lower reach. Alternative: Place links in the first comment/reply.
+
+### 增量補充（2026-12-25：擺脫 AI 感：5 個有效優化大模型文字語氣與結構的實戰技巧）
+- 原則一：禁用條列式與『首先、其次、總結』等八股過渡詞
+- 原則二：嚴格控制單句長度（每句不超過 25 字），落實先結論後原因
+- 原則三：透過 Few-shot 範例提供個人原創文字作為語氣錨定點
+- **補充檢查點**：
+  - [ ] 是否移除了條列式與機械化八股詞彙？
+  - [ ] 單句長度是否精簡並優先呈現核心結論？
+  - [ ] 是否已提供 Style Anchor 供模型模仿語氣？
+- **補充避坑提醒**：
+  - 陷阱：未對模型進行語氣約束導致產出大量生硬條列，替代做法：於系統提示詞直接內建短句與口語段落規範。
 
 ## 證據來源 (References)
 - 詳見 [references/sources.md](./references/sources.md)
