@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-25 01:57",
+    "built_at": "2026-12-25 15:19",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@ window.SECOND_BRAIN_DATA = {
     }
   ],
   "stats": {
-    "digests": 8,
-    "knowledge": 26,
+    "digests": 9,
+    "knowledge": 29,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2026-12-25",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2026-12-25",
+      "date": "2026-12-25",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`nextlevelbuilder/ui-ux-pro-max-skill`（1,251 stars today）",
+      "path": "02_Digests/2026-12-25.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>nextlevelbuilder/ui-ux-pro-max-skill</code>（1,251 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2026-12-25T14:36:52+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\" target=\"_blank\" rel=\"noopener noreferrer\">nextlevelbuilder/ui-ux-pro-max-skill</a></td><td>Python</td><td>170,555</td><td>1,251 stars today</td><td>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</td></tr><tr><td>2</td><td><a href=\"https://github.com/google-gemini/demolab\" target=\"_blank\" rel=\"noopener noreferrer\">google-gemini/demolab</a></td><td>JavaScript</td><td>9,605</td><td>560 stars today</td><td>Skills, prompts, and scripts used to build and reproduce Gemini model demos</td></tr><tr><td>3</td><td><a href=\"https://github.com/google/skills\" target=\"_blank\" rel=\"noopener noreferrer\">google/skills</a></td><td>Python</td><td>27,550</td><td>267 stars today</td><td>Agent Skills for Google products and technologies</td></tr><tr><td>4</td><td><a href=\"https://github.com/NVIDIA/NOCA\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA/NOCA</a></td><td>Python</td><td>12,545</td><td>1,669 stars today</td><td>NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</td></tr><tr><td>5</td><td><a href=\"https://github.com/earendil-works/pi\" target=\"_blank\" rel=\"noopener noreferrer\">earendil-works/pi</a></td><td>TypeScript</td><td>129,524</td><td>422 stars today</td><td>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</td></tr><tr><td>6</td><td><a href=\"https://github.com/stablyai/orca\" target=\"_blank\" rel=\"noopener noreferrer\">stablyai/orca</a></td><td>TypeScript</td><td>211,726</td><td>3,035 stars today</td><td>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</td></tr><tr><td>7</td><td><a href=\"https://github.com/kalil0321/reverse-api-engineer\" target=\"_blank\" rel=\"noopener noreferrer\">kalil0321/reverse-api-engineer</a></td><td>Python</td><td>10,441</td><td>986 stars today</td><td>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</td></tr><tr><td>8</td><td><a href=\"https://github.com/f/prompts.chat\" target=\"_blank\" rel=\"noopener noreferrer\">f/prompts.chat</a></td><td>MDX</td><td>181,326</td><td>127 stars today</td><td>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</td></tr><tr><td>9</td><td><a href=\"https://github.com/hacksider/Deep-Live-Cam\" target=\"_blank\" rel=\"noopener noreferrer\">hacksider/Deep-Live-Cam</a></td><td>Python</td><td>102,119</td><td>450 stars today</td><td>real time face swap and one-click video deepfake with only a single image</td></tr><tr><td>10</td><td><a href=\"https://github.com/alibaba/open-code-review\" target=\"_blank\" rel=\"noopener noreferrer\">alibaba/open-code-review</a></td><td>Go</td><td>60,955</td><td>444 stars today</td><td>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2026-12-24",
       "section": "digests",
@@ -138,6 +147,75 @@ window.SECOND_BRAIN_DATA = {
       "summary": "Vercel Labs 官方開源（MIT，44,945 Stars），提供 `npx skills` CLI 與 `skills.sh` 生態系。其中排名第一（4.7M 安裝）的 `find-skills` 技能可讓 AI 按需搜尋、安全核對星數與來源後引導安裝技能。",
       "path": "01_Knowledge/AI_Tech/2026-12-25_vercel-labs-find-skills.md",
       "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>Vercel Labs 官方開源（MIT，44,945 Stars），提供 <code>npx skills</code> CLI 與 <code>skills.sh</code> 生態系。其中排名第一（4.7M 安裝）的 <code>find-skills</code> 技能可讓 AI 按需搜尋、安全核對星數與來源後引導安裝技能。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1（開放技能套件管理 CLI）</strong>：透過 <code>npx skills find [query]</code>、<code>npx skills add &lt;owner/repo@skill&gt;</code>、<code>npx skills check</code> 與 <code>npx skills update</code>，跨 Claude Code、Cursor、Antigravity、Gemini CLI 管理 <code>SKILL.md</code> 技能。</li><li><strong>重點 2（排行榜優先與安全驗證規範）</strong>：執行搜尋前先查 <code>skills.sh</code> 排行榜；並強制將搜尋結果視為不可信第三方中繼資料，必須核對安裝數（建議 1K+）、官方來源、GitHub 星數（&lt;100 須警覺）與安全稽核狀態。</li><li><strong>重點 3（顯式確認防誤裝）</strong>：明確禁止在未經使用者明確確認下自動安裝技能或使用 <code>-y</code> 跳過確認，並區分專案級（預設）與全域（<code>-g</code>）安裝範圍。</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — Vercel Labs 官方維護之 MIT 開源專案（44,945 Stars），且直接核對原始碼 <code>skills/find-skills/SKILL.md</code> 與 YouTube 短片分享內容完全吻合。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/vercel-labs/skills\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - vercel-labs/skills</a> — 官方倉庫、MIT 授權與 <code>skills/find-skills/SKILL.md</code> 原始規範</li><li><a href=\"https://www.youtube.com/shorts/G64taHKSvPc\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube Shorts - 玉米 AI工具分享</a> — 展示 <code>skills.sh</code> 排行榜第一名 <code>find-skills</code>（4.7M 安裝）之實務應用情境</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：本機執行 <code>npx skills</code> 需具備 Node.js 環境；第三方社群技能仍存在提示詞注入或惡意指令風險，安裝前須人工檢閱 <code>SKILL.md</code>。</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接內化為第二大腦的「技能搜尋與安全安裝守則」，大幅提升擴充代理能力的效率與安全性。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：已完整內化為獨立技能 <code>sb-find-skills</code>（含排行榜優先查詢、4 項品質安全驗證、顯式確認安裝與無結果時的 <code>npx skills init</code> 引導）。</li><li><strong>對應技能</strong>：<a href=\"../../.agents/skills/sb-find-skills/SKILL.md\">.agents/skills/sb-find-skills/SKILL.md</a></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-25_github-reverse-api-engineer.md",
+      "section": "knowledge",
+      "title": "Reverse API Engineer：將任意網站一鍵轉為強型別 API 客戶端",
+      "date": "2026-12-25",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source_name": "GitHub (kalil0321/reverse-api-engineer)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "API 逆向工程",
+        "型別安全",
+        "Claude Code",
+        "Cursor"
+      ],
+      "summary": "能將任何網站逆向工程轉化為強型別 API 客戶端，完美對接 Claude Code、Codex、Cursor 與 OpenCode，大幅加速資料抓取與整合工作流。",
+      "path": "01_Knowledge/AI_Tech/2026-12-25_github-reverse-api-engineer.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>能將任何網站逆向工程轉化為強型別 API 客戶端，完美對接 Claude Code、Codex、Cursor 與 OpenCode，大幅加速資料抓取與整合工作流。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：自動化分析並逆向任意網站轉為結構化 API 客戶端</li><li><strong>重點 2</strong> ：原生支援強型別（Typed API），提升程式碼維護性</li><li><strong>重點 3</strong> ：無縫整合 Claude Code、Cursor 等現代 AI 輔助開發工具</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 擁有 10,441 總星數與逼近千星的單日成長，針對開發者痛點的精準解決方案。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/kalil0321/reverse-api-engineer\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - kalil0321/reverse-api-engineer</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：受限於目標網站的反爬蟲機制、動態加密或驗證碼（CAPTCHA）阻擋。</li><li><strong>實用性評估</strong>：<code>High</code> — 在進行資料研究或串聯第三方無公開 API 網站時，可作為快速生成客戶端程式碼的神兵利器。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-25_github-pi-ai-agent-toolkit.md",
+      "section": "knowledge",
+      "title": "Pi：極致完整的 AI Agent 開發工具包與 CLI",
+      "date": "2026-12-25",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/earendil-works/pi",
+      "source_name": "GitHub (earendil-works/pi)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "AI Agent",
+        "LLM API",
+        "TUI 介面",
+        "Coding Agent"
+      ],
+      "summary": "提供統一 LLM API、Agent 迴圈、終端介面（TUI）與編碼 Agent CLI，是個人開發者打造專屬 AI Agent 工作流的高效工具包。",
+      "path": "01_Knowledge/AI_Tech/2026-12-25_github-pi-ai-agent-toolkit.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>提供統一 LLM API、Agent 迴圈、終端介面（TUI）與編碼 Agent CLI，是個人開發者打造專屬 AI Agent 工作流的高效工具包。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：整合統一的 LLM API 介面，簡化多模型切換成本</li><li><strong>重點 2</strong> ：內建完整的 Agent 迴圈與終端使用者介面（TUI）</li><li><strong>重點 3</strong> ：提供開箱即用的 Coding Agent CLI 支援</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 高達 129,524 的龐大總星數與穩定的日增長，證明其在開源 AI Agent 生態中的基石地位。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/earendil-works/pi\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - earendil-works/pi</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：以 TypeScript 編寫，需具備基本的 Node.js / TS 開發與環境配置能力。</li><li><strong>實用性評估</strong>：<code>High</code> — 可作為個人二次開發專屬 AI 程式碼助理或自動化工作流的核心底座。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-25_github-orca-bot-fleet.md",
+      "section": "knowledge",
+      "title": "Orca：透過個人訂閱管理多平台 AI Bot 艦隊",
+      "date": "2026-12-25",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/stablyai/orca",
+      "source_name": "GitHub (stablyai/orca)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "AI Agent",
+        "Bot 艦隊",
+        "訂閱管理",
+        "跨平台"
+      ],
+      "summary": "支援桌機、手機與遠端運行，讓個人開發者使用自身訂閱（如 Claude Code、Grok 等）輕鬆管理 AI Bot 艦隊，獲得 3,035 顆今日星數的極高關注。",
+      "path": "01_Knowledge/AI_Tech/2026-12-25_github-orca-bot-fleet.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>支援桌機、手機與遠端運行，讓個人開發者使用自身訂閱（如 Claude Code、Grok 等）輕鬆管理 AI Bot 艦隊，獲得 3,035 顆今日星數的極高關注。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：支援執行 Claude Code、Grok、Agy、Codex 等主流訂閱模型</li><li><strong>重點 2</strong> ：具備桌面端、行動端與遠端運行環境的完整跨平台支援</li><li><strong>重點 3</strong> ：以個人訂閱為基礎運行 Bot 艦隊，兼顧彈性與成本控制</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 擁有 211,726 總星數與單日突破 3,000 星的強大社群熱度與開源實作成熟度。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/stablyai/orca\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - stablyai/orca</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：高度依賴各大 AI 服務商的個人訂閱服務條款與 API/Web 介面異動。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合需要同時調度多個 AI Agent 協助日常開發與任務自動化的個人開發者與小團隊。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
     },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-24_cleanyourtv-android-tv-debloat.md",

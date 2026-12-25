@@ -3,14 +3,18 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：25
-- 領域分布：AI_Tech: 15｜Productivity: 7｜Uncategorized: 3
-- 可信度分布：A: 5｜B: 12｜C: 3｜S: 5
+- 總條目數：29
+- 領域分布：AI_Tech: 19｜Productivity: 7｜Uncategorized: 3
+- 可信度分布：A: 6｜B: 12｜C: 3｜S: 8
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-25 | AI_Tech | vercel-labs/skills (find-skills)：讓 AI 代理自動搜尋、安全驗證並安裝開放技能的標準 CLI | S | High | passive-chat | sb-find-skills | [2026-12-25_vercel-labs-find-skills.md](./AI_Tech/2026-12-25_vercel-labs-find-skills.md) |
+| 2026-12-25 | AI_Tech | Reverse API Engineer：將任意網站一鍵轉為強型別 API 客戶端 | A | High | active-daily | - | [2026-12-25_github-reverse-api-engineer.md](./AI_Tech/2026-12-25_github-reverse-api-engineer.md) |
+| 2026-12-25 | AI_Tech | Pi：極致完整的 AI Agent 開發工具包與 CLI | S | High | active-daily | - | [2026-12-25_github-pi-ai-agent-toolkit.md](./AI_Tech/2026-12-25_github-pi-ai-agent-toolkit.md) |
+| 2026-12-25 | AI_Tech | Orca：透過個人訂閱管理多平台 AI Bot 艦隊 | S | High | active-daily | - | [2026-12-25_github-orca-bot-fleet.md](./AI_Tech/2026-12-25_github-orca-bot-fleet.md) |
 | 2026-12-24 | Productivity | CleanYourTV：透過 Wi-Fi ADB 一鍵淨化 Android/Google TV 廣告與臃腫軟體 | A | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_cleanyourtv-android-tv-debloat.md](./Productivity/2026-12-24_cleanyourtv-android-tv-debloat.md) |
 | 2026-12-24 | Productivity | AI Office Studio：整合文書、PDF 與行事曆的跨平台閉源 AI 辦公套件評估 | B | Medium | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_ai-office-suite-eval.md](./Productivity/2026-12-24_ai-office-suite-eval.md) |
 | 2026-12-24 | AI_Tech | VoiceStudio：開源全本地端 ElevenLabs 替代方案（支援 646 語言與 MCP） | S | High | passive-line | sb-opensource-ai-tool-eval | [2026-12-24_voicestudio-local-elevenlabs-alternative.md](./AI_Tech/2026-12-24_voicestudio-local-elevenlabs-alternative.md) |
