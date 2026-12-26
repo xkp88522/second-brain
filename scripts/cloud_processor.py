@@ -118,6 +118,8 @@ def call_gemini(prompt: str, api_key: str, model: str) -> tuple[str, list[dict],
         }
         if use_search:
             payload["tools"] = [{"google_search": {}}]
+        else:
+            payload["generationConfig"]["responseMimeType"] = "application/json"
 
         req = urllib.request.Request(
             url,
@@ -240,16 +242,63 @@ def call_ai_engine(prompt: str, gemini_key: str, gemini_model: str, gh_token: st
         return call_github_models(prompt, gh_token)
 
     raise gemini_err or RuntimeError("缺少可用的 AI 引擎金鑰（GEMINI_API_KEY 或 GITHUB_TOKEN）。")
+def _escape_control_chars_in_strings(raw_json: str) -> str:
+    """將 JSON 字串值內未跳脫的控制字元（換行、Tab 等）轉成合法跳脫序列。"""
+    out: list[str] = []
+    in_string = False
+    escaped = False
+    for ch in raw_json:
+        if escaped:
+            out.append(ch)
+            escaped = False
+            continue
+        if ch == "\\" and in_string:
+            out.append(ch)
+            escaped = True
+            continue
+        if ch == '"':
+            in_string = not in_string
+            out.append(ch)
+            continue
+        if in_string and ord(ch) < 0x20:
+            if ch == "\n":
+                out.append("\\n")
+            elif ch == "\r":
+                out.append("\\r")
+            elif ch == "\t":
+                out.append("\\t")
+            else:
+                out.append(f"\\u{ord(ch):04x}")
+            continue
+        out.append(ch)
+    return "".join(out)
+
+
 def extract_json_object(text: str) -> dict:
-    # 1. 優先擷取 ```json ... ``` 區塊
-    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.DOTALL)
-    candidate = m.group(1) if m else text
-    # 2. 若仍有前後雜訊，取最外層 { ... }
+    # 1. 優先移除外層 ```json ... ``` 圍欄（使用貪婪比對避免內文含 ``` 時截斷）
+    cleaned = text.strip()
+    fence_m = re.match(r"^```(?:json)?\s*\n?(.*)\n?\s*```$", cleaned, re.DOTALL | re.IGNORECASE)
+    candidate = fence_m.group(1) if fence_m else cleaned
+
+    # 2. 取最外層 { ... }
     start = candidate.find("{")
     end = candidate.rfind("}")
     if start == -1 or end == -1 or end <= start:
         raise ValueError(f"無法從模型輸出解析 JSON：{text[:300]}")
     raw_json = candidate[start : end + 1]
+
+    for attempt in (
+        lambda s: json.loads(s),
+        lambda s: json.loads(s, strict=False),
+        lambda s: json.loads(re.sub(r",(\s*[}\]])", r"\1", _escape_control_chars_in_strings(s)), strict=False),
+    ):
+        try:
+            res = attempt(raw_json)
+            if isinstance(res, dict):
+                return res
+        except json.JSONDecodeError:
+            continue
+
     return json.loads(raw_json)
 
 
