@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-25 23:25",
+    "built_at": "2026-12-26 14:56",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@ window.SECOND_BRAIN_DATA = {
     }
   ],
   "stats": {
-    "digests": 9,
-    "knowledge": 30,
+    "digests": 10,
+    "knowledge": 33,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2026-12-26",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2026-12-26",
+      "date": "2026-12-26",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`ccch1mneyyy/dsh-Go`（2,375 stars today）",
+      "path": "02_Digests/2026-12-26.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>ccch1mneyyy/dsh-Go</code>（2,375 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2026-12-26T14:20:53+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/ccch1mneyyy/dsh-Go\" target=\"_blank\" rel=\"noopener noreferrer\">ccch1mneyyy/dsh-Go</a></td><td>Dart</td><td>78,292</td><td>2,375 stars today</td><td>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</td></tr><tr><td>2</td><td><a href=\"https://github.com/google-gemini/demolab\" target=\"_blank\" rel=\"noopener noreferrer\">google-gemini/demolab</a></td><td>JavaScript</td><td>10,327</td><td>870 stars today</td><td>Skills, prompts, and scripts used to build and reproduce Gemini model demos</td></tr><tr><td>3</td><td><a href=\"https://github.com/alibaba/open-code-review\" target=\"_blank\" rel=\"noopener noreferrer\">alibaba/open-code-review</a></td><td>Go</td><td>61,358</td><td>469 stars today</td><td>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</td></tr><tr><td>4</td><td><a href=\"https://github.com/mlflow/mlflow\" target=\"_blank\" rel=\"noopener noreferrer\">mlflow/mlflow</a></td><td>Python</td><td>30,393</td><td>69 stars today</td><td>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</td></tr><tr><td>5</td><td><a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\" target=\"_blank\" rel=\"noopener noreferrer\">nextlevelbuilder/ui-ux-pro-max-skill</a></td><td>Python</td><td>172,023</td><td>1,962 stars today</td><td>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</td></tr><tr><td>6</td><td><a href=\"https://github.com/kalil0321/reverse-api-engineer\" target=\"_blank\" rel=\"noopener noreferrer\">kalil0321/reverse-api-engineer</a></td><td>Python</td><td>11,841</td><td>1,504 stars today</td><td>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</td></tr><tr><td>7</td><td><a href=\"https://github.com/Gamer92000/echo-dot-assist\" target=\"_blank\" rel=\"noopener noreferrer\">Gamer92000/echo-dot-assist</a></td><td>C</td><td>3,840</td><td>281 stars today</td><td>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</td></tr><tr><td>8</td><td><a href=\"https://github.com/ccch1mneyyy/dsh-TUI\" target=\"_blank\" rel=\"noopener noreferrer\">ccch1mneyyy/dsh-TUI</a></td><td>TypeScript</td><td>9,733</td><td>83 stars today</td><td>DSH&#x27;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</td></tr><tr><td>9</td><td><a href=\"https://github.com/pydantic/monty\" target=\"_blank\" rel=\"noopener noreferrer\">pydantic/monty</a></td><td>Rust</td><td>10,299</td><td>294 stars today</td><td>A secure Python sandbox, written in Rust, for code written by AI.</td></tr><tr><td>10</td><td><a href=\"https://github.com/armanlife/arman-vpn-client\" target=\"_blank\" rel=\"noopener noreferrer\">armanlife/arman-vpn-client</a></td><td>Go</td><td>2,591</td><td>340 stars today</td><td>Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2026-12-25",
       "section": "digests",
@@ -124,6 +133,75 @@ window.SECOND_BRAIN_DATA = {
     }
   ],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-26_github-ui-ux-pro-max-skill.md",
+      "section": "knowledge",
+      "title": "跨平台專業 UI/UX 設計智慧 AI 技能模組",
+      "date": "2026-12-26",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_name": "GitHub (nextlevelbuilder/ui-ux-pro-max-skill)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "UI/UX",
+        "AI Skills",
+        "前端開發",
+        "生產力"
+      ],
+      "summary": "擁有突破 17 萬顆星的現象級專案，提供跨平台專業介面設計智慧的 AI 技能模組。能直接賦能 AI 助理具備高水準的 UI/UX 審美與排版邏輯，極幅優化開發者的前端產出。",
+      "path": "01_Knowledge/Productivity/2026-12-26_github-ui-ux-pro-max-skill.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>擁有突破 17 萬顆星的現象級專案，提供跨平台專業介面設計智慧的 AI 技能模組。能直接賦能 AI 助理具備高水準的 UI/UX 審美與排版邏輯，極幅優化開發者的前端產出。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：提供跨平台（Web/Mobile）的專業設計智慧與規範</li><li><strong>重點 2</strong> ：可直接整合至 AI 助理工 作流中，改善生成式介面</li><li><strong>重點 3</strong> ：社群星數突破 17 萬，實用性與通用性極高</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 驚人的 17 萬+ 星數與針對 AI 技能（Skill）生態系的精準切入。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - nextlevelbuilder/ui-ux-pro-max-skill</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：設計風格仍需依賴具體使用者的 Prompt 引導，無法完全取代資深設計師的客製化美感。</li><li><strong>實用性評估</strong>：<code>High</code> — 可作為個人全端開發者的 AI 副駕駛擴充模組，在讓 AI 產出前端程式碼時同步套用專業的 UI/UX 設計規範。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-26_github-monty.md",
+      "section": "knowledge",
+      "title": "基於 Rust 開發的 AI 專用安全 Python 沙箱執行環境",
+      "date": "2026-12-26",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/pydantic/monty",
+      "source_name": "GitHub (pydantic/monty)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Python 沙箱",
+        "Rust",
+        "AI 安全",
+        "程式碼執行"
+      ],
+      "summary": "由知名 Pydantic 團隊以 Rust 打造的安全 Python 沙箱，專為 AI 自動生成的程式碼執行而設計。有效解決 AI Agent 自主寫扣時的資安風險，兼顧效能與安全性。",
+      "path": "01_Knowledge/AI_Tech/2026-12-26_github-monty.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>由知名 Pydantic 團隊以 Rust 打造的安全 Python 沙箱，專為 AI 自動生成的程式碼執行而設計。有效解決 AI Agent 自主寫扣時的資安風險，兼顧效能與安全性。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：由 Pydantic 官方維護，品質與可靠度極高</li><li><strong>重點 2</strong> ：以高效能的 Rust 撰寫，專門隔離並安全執行 AI 程式碼</li><li><strong>重點 3</strong> ：解決 AI Agent 需要動態執行 Python 程式碼的資安痛點</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 由 Pydantic 核心團隊出品，結合 Rust 語言的記憶體安全優勢。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/pydantic/monty\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - pydantic/monty</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：沙箱環境可能對部分原生 C 擴充套件或底層系統呼叫有限制。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合用於開發會自動寫程式碼、測試與執行的高自主性 AI Agent 工作流，確保本地或雲端環境不被惡意或錯誤的 AI 程式碼破壞。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-26_github-dsh-go.md",
+      "section": "knowledge",
+      "title": "將 DeepSeek 與 Claude Code 裝進口袋：支援手機運行與遠端電腦遙控的 Agent 框架",
+      "date": "2026-12-26",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source_name": "GitHub (ccch1mneyyy/dsh-Go)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "AI Agent",
+        "Dart",
+        "行動裝置",
+        "遠端控制"
+      ],
+      "summary": "累積逾 7.8 萬顆星、單日暴增 2,300+ 星數的熱門專案。將主流 AI Agent 整合至行動端，支援本機運行與電腦端遠端遙控，大幅提升隨身 AI 協作效率。",
+      "path": "01_Knowledge/AI_Tech/2026-12-26_github-dsh-go.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>累積逾 7.8 萬顆星、單日暴增 2,300+ 星數的熱門專案。將主流 AI Agent 整合至行動端，支援本機運行與電腦端遠端遙控，大幅提升隨身 AI 協作效率。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：支援 DeepSeek、Claude Code、Codex 等主流 Agent</li><li><strong>重點 2</strong> ：可於手機本機運行或作為跳板遠端遙控電腦</li><li><strong>重點 3</strong> ：極高的社群熱度與討論度，適合行動辦公場景</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 擁有破 7.8 萬星的高人氣與明確的行動端 AI 應用定位。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/ccch1mneyyy/dsh-Go\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - ccch1mneyyy/dsh-Go</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：行動裝置運算資源有限，運行大型 Agent 時可能需要依賴遠端算力支援。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合開發者在通勤或外出時，透過手機遠端調度桌機的 AI 程式碼助理（Claude Code）進行日常修復與測試。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-25_remove-ai-writing-style-prompt-tips.md",
       "section": "knowledge",
