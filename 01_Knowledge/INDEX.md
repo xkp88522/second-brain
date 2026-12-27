@@ -3,14 +3,17 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：33
-- 領域分布：AI_Tech: 21｜Productivity: 9｜Uncategorized: 3
-- 可信度分布：A: 7｜B: 13｜C: 3｜S: 10
+- 總條目數：36
+- 領域分布：AI_Tech: 23｜Productivity: 10｜Uncategorized: 3
+- 可信度分布：A: 9｜B: 13｜C: 3｜S: 11
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-27 | Productivity | Horizon：你的 AI 專屬新聞雷達與雙語簡報生成器 | A | High | active-daily | - | [2026-12-27_github-horizon-ai-news-radar.md](./Productivity/2026-12-27_github-horizon-ai-news-radar.md) |
+| 2026-12-27 | AI_Tech | OpenUI：生成式 UI 的開放標準與前端工具 | S | High | active-daily | - | [2026-12-27_github-openui-generative-ui.md](./AI_Tech/2026-12-27_github-openui-generative-ui.md) |
+| 2026-12-27 | AI_Tech | Future AGI：開源端到端 LLM 與 AI Agent 監控評估平台 | A | High | active-daily | - | [2026-12-27_github-future-agi-llm-observability.md](./AI_Tech/2026-12-27_github-future-agi-llm-observability.md) |
 | 2026-12-26 | Productivity | 跨平台專業 UI/UX 設計智慧 AI 技能模組 | S | High | active-daily | - | [2026-12-26_github-ui-ux-pro-max-skill.md](./Productivity/2026-12-26_github-ui-ux-pro-max-skill.md) |
 | 2026-12-26 | AI_Tech | 基於 Rust 開發的 AI 專用安全 Python 沙箱執行環境 | S | High | active-daily | - | [2026-12-26_github-monty.md](./AI_Tech/2026-12-26_github-monty.md) |
 | 2026-12-26 | AI_Tech | 將 DeepSeek 與 Claude Code 裝進口袋：支援手機運行與遠端電腦遙控的 Agent 框架 | A | High | active-daily | - | [2026-12-26_github-dsh-go.md](./AI_Tech/2026-12-26_github-dsh-go.md) |

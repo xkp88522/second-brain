@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-26 14:56",
+    "built_at": "2026-12-27 14:48",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@
     }
   ],
   "stats": {
-    "digests": 10,
-    "knowledge": 33,
+    "digests": 11,
+    "knowledge": 36,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2026-12-27",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2026-12-27",
+      "date": "2026-12-27",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`Thysrael/Horizon`（1,276 stars today）",
+      "path": "02_Digests/2026-12-27.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>Thysrael/Horizon</code>（1,276 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2026-12-27T14:09:43+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/Thysrael/Horizon\" target=\"_blank\" rel=\"noopener noreferrer\">Thysrael/Horizon</a></td><td>Python</td><td>19,922</td><td>1,276 stars today</td><td>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. \\| 用 AI 构建你专属的新闻雷达</td></tr><tr><td>2</td><td><a href=\"https://github.com/0x0funky/agent-sprite-forge\" target=\"_blank\" rel=\"noopener noreferrer\">0x0funky/agent-sprite-forge</a></td><td>Python</td><td>8,217</td><td>512 stars today</td><td>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</td></tr><tr><td>3</td><td><a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\" target=\"_blank\" rel=\"noopener noreferrer\">nextlevelbuilder/ui-ux-pro-max-skill</a></td><td>Python</td><td>173,264</td><td>1,299 stars today</td><td>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</td></tr><tr><td>4</td><td><a href=\"https://github.com/google/or-tools\" target=\"_blank\" rel=\"noopener noreferrer\">google/or-tools</a></td><td>C++</td><td>15,461</td><td>207 stars today</td><td>Google&#x27;s Operations Research tools:</td></tr><tr><td>5</td><td><a href=\"https://github.com/kalil0321/reverse-api-engineer\" target=\"_blank\" rel=\"noopener noreferrer\">kalil0321/reverse-api-engineer</a></td><td>Python</td><td>13,223</td><td>1,380 stars today</td><td>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</td></tr><tr><td>6</td><td><a href=\"https://github.com/anthropics/claude-code-action\" target=\"_blank\" rel=\"noopener noreferrer\">anthropics/claude-code-action</a></td><td>TypeScript</td><td>11,079</td><td>253 stars today</td><td></td></tr><tr><td>7</td><td><a href=\"https://github.com/thesysdev/openui\" target=\"_blank\" rel=\"noopener noreferrer\">thesysdev/openui</a></td><td>TypeScript</td><td>26,969</td><td>938 stars today</td><td>The Open Standard for Generative UI</td></tr><tr><td>8</td><td><a href=\"https://github.com/alibaba/open-code-review\" target=\"_blank\" rel=\"noopener noreferrer\">alibaba/open-code-review</a></td><td>Go</td><td>61,988</td><td>433 stars today</td><td>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</td></tr><tr><td>9</td><td><a href=\"https://github.com/google-gemini/demolab\" target=\"_blank\" rel=\"noopener noreferrer\">google-gemini/demolab</a></td><td>JavaScript</td><td>10,893</td><td>740 stars today</td><td>Skills, prompts, and scripts used to build and reproduce Gemini model demos</td></tr><tr><td>10</td><td><a href=\"https://github.com/future-agi/future-agi\" target=\"_blank\" rel=\"noopener noreferrer\">future-agi/future-agi</a></td><td>Python</td><td>6,608</td><td>906 stars today</td><td>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2026-12-26",
       "section": "digests",
@@ -133,6 +142,75 @@
     }
   ],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-27_github-horizon-ai-news-radar.md",
+      "section": "knowledge",
+      "title": "Horizon：你的 AI 專屬新聞雷達與雙語簡報生成器",
+      "date": "2026-12-27",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "source_name": "GitHub (Thysrael/Horizon)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "AI 資訊流",
+        "內容生產力",
+        "自動化摘要",
+        "中英雙語"
+      ],
+      "summary": "結合 AI 的個人化新聞雷達，能自動抓取並生成中英雙語的每日簡報。獲得近兩萬星數，極適合用於個人資訊過濾與知識庫輸入。",
+      "path": "01_Knowledge/Productivity/2026-12-27_github-horizon-ai-news-radar.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>結合 AI 的個人化新聞雷達，能自動抓取並生成中英雙語的每日簡報。獲得近兩萬星數，極適合用於個人資訊過濾與知識庫輸入。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：支援中英雙語每日重點新聞自動生成</li><li><strong>重點 2</strong> ：高度契合個人資訊流自動化與知識庫輸入需求</li><li><strong>重點 3</strong> ：社群熱度極高（近兩萬總星數、單日突破千星）</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 擁有近 2 萬總星數與單日破千星的強大社群驗證，開源實現完整。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/Thysrael/Horizon\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - Thysrael/Horizon</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：需自行配置 LLM API Key，新聞來源的自定義與過濾規則需依賴初始設定。</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接部署並整合進個人的 Second Brain 每日晨間資訊同步工作流中。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-27_github-openui-generative-ui.md",
+      "section": "knowledge",
+      "title": "OpenUI：生成式 UI 的開放標準與前端工具",
+      "date": "2026-12-27",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/thesysdev/openui",
+      "source_name": "GitHub (thesysdev/openui)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Generative UI",
+        "前端開發",
+        "AI Agent",
+        "介面生成"
+      ],
+      "summary": "專為生成式 UI 打造的開放標準，星數突破 2.6 萬。讓開發者與 AI Agent 能動態生成互動介面，大幅提升應用互動性。",
+      "path": "01_Knowledge/AI_Tech/2026-12-27_github-openui-generative-ui.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>專為生成式 UI 打造的開放標準，星數突破 2.6 萬。讓開發者與 AI Agent 能動態生成互動介面，大幅提升應用互動性。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：提供生成式 UI 的標準化解決方案</li><li><strong>重點 2</strong> ：有助於 AI Agent 將文字或結構化資料直接轉為可視化介面</li><li><strong>重點 3</strong> ：高達 2.7 萬星數，生態系成熟且具備高度實用性</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 超過 2 萬 6 千顆星的頂級前端 AI 專案，標準化方向明確。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/thesysdev/openui\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - thesysdev/openui</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：主要針對 UI 生成與渲染，需搭配特定的 LLM 後端與前端框架使用。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合開發者在 AI 應用中引入動態 UI 渲染，改善 Agent 的輸出呈現方式。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-27_github-future-agi-llm-observability.md",
+      "section": "knowledge",
+      "title": "Future AGI：開源端到端 LLM 與 AI Agent 監控評估平台",
+      "date": "2026-12-27",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/future-agi/future-agi",
+      "source_name": "GitHub (future-agi/future-agi)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "AI Agent",
+        "LLM 評估",
+        "Observability",
+        "開源框架"
+      ],
+      "summary": "開源的端到端 LLM 與 AI Agent 評估、觀察與改進平台，支援 Tracing、Evals、Guardrails 等功能，適合自架使用。",
+      "path": "01_Knowledge/AI_Tech/2026-12-27_github-future-agi-llm-observability.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>開源的端到端 LLM 與 AI Agent 評估、觀察與改進平台，支援 Tracing、Evals、Guardrails 等功能，適合自架使用。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：提供完整追蹤、評估、模擬與防護罩（Guardrails）功能</li><li><strong>重點 2</strong> ：支援自我託管（Self-hostable），保障資料隱私</li><li><strong>重點 3</strong> ：Apache 2.0 授權，對開發者友善且社群熱度高</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 獲得超過 6,600 星數及單日近千星成長，功能涵蓋生產環境必需的監控與評估。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/future-agi/future-agi\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - future-agi/future-agi</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：作為端到端平台，部署與維護的基礎設施門檻較單一函式庫高。</li><li><strong>實用性評估</strong>：<code>High</code> — 可作為個人或小團隊開發複雜 AI Agent 時的監控與品質驗證中樞。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/Productivity/2026-12-26_github-ui-ux-pro-max-skill.md",
       "section": "knowledge",
