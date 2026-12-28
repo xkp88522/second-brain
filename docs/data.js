@@ -2,7 +2,7 @@ window.SECOND_BRAIN_DATA = {
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-27 14:48",
+    "built_at": "2026-12-28 15:40",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@ window.SECOND_BRAIN_DATA = {
     }
   ],
   "stats": {
-    "digests": 11,
+    "digests": 12,
     "knowledge": 36,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2026-12-28",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2026-12-28",
+      "date": "2026-12-28",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`Thysrael/Horizon`（1,579 stars today）",
+      "path": "02_Digests/2026-12-28.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>Thysrael/Horizon</code>（1,579 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2026-12-28T15:05:38+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/Thysrael/Horizon\" target=\"_blank\" rel=\"noopener noreferrer\">Thysrael/Horizon</a></td><td>Python</td><td>21,670</td><td>1,579 stars today</td><td>📡 Your personal AI news radar. Less noise, more signal. \\| 用 AI 构建你专属的新闻雷达</td></tr><tr><td>2</td><td><a href=\"https://github.com/0x0funky/agent-sprite-forge\" target=\"_blank\" rel=\"noopener noreferrer\">0x0funky/agent-sprite-forge</a></td><td>Python</td><td>9,579</td><td>770 stars today</td><td>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</td></tr><tr><td>3</td><td><a href=\"https://github.com/Panniantong/Agent-Reach\" target=\"_blank\" rel=\"noopener noreferrer\">Panniantong/Agent-Reach</a></td><td>Python</td><td>127,471</td><td>1,913 stars today</td><td>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</td></tr><tr><td>4</td><td><a href=\"https://github.com/sergebulaev/linkedin-skills\" target=\"_blank\" rel=\"noopener noreferrer\">sergebulaev/linkedin-skills</a></td><td>Python</td><td>8,314</td><td>675 stars today</td><td>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</td></tr><tr><td>5</td><td><a href=\"https://github.com/google/or-tools\" target=\"_blank\" rel=\"noopener noreferrer\">google/or-tools</a></td><td>C++</td><td>16,153</td><td>649 stars today</td><td>Google&#x27;s Operations Research tools:</td></tr><tr><td>6</td><td><a href=\"https://github.com/opendatalab/MinerU\" target=\"_blank\" rel=\"noopener noreferrer\">opendatalab/MinerU</a></td><td>Python</td><td>87,551</td><td>963 stars today</td><td>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</td></tr><tr><td>7</td><td><a href=\"https://github.com/google-gemini/demolab\" target=\"_blank\" rel=\"noopener noreferrer\">google-gemini/demolab</a></td><td>JavaScript</td><td>11,477</td><td>504 stars today</td><td>Skills, prompts, and scripts used to build and reproduce Gemini model demos</td></tr><tr><td>8</td><td><a href=\"https://github.com/openai/whisper\" target=\"_blank\" rel=\"noopener noreferrer\">openai/whisper</a></td><td>Python</td><td>116,520</td><td>204 stars today</td><td>Robust Speech Recognition via Large-Scale Weak Supervision</td></tr><tr><td>9</td><td><a href=\"https://github.com/yushui2022/Moltskin-Browser\" target=\"_blank\" rel=\"noopener noreferrer\">yushui2022/Moltskin-Browser</a></td><td>Python</td><td>1,411</td><td>227 stars today</td><td>Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</td></tr><tr><td>10</td><td><a href=\"https://github.com/HeyPuter/everything\" target=\"_blank\" rel=\"noopener noreferrer\">HeyPuter/everything</a></td><td>JavaScript</td><td>15,254</td><td>1,529 stars today</td><td>We&#x27;re rebuilding and open-sourcing the world’s software from scratch.</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2026-12-27",
       "section": "digests",
