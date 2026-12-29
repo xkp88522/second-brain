@@ -3,14 +3,17 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：36
-- 領域分布：AI_Tech: 23｜Productivity: 10｜Uncategorized: 3
-- 可信度分布：A: 9｜B: 13｜C: 3｜S: 11
+- 總條目數：39
+- 領域分布：AI_Tech: 26｜Productivity: 10｜Uncategorized: 3
+- 可信度分布：A: 10｜B: 13｜C: 3｜S: 13
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-29 | AI_Tech | Moltskin-Browser：專為 AI Agent 設計的開源防關聯指紋瀏覽器 | A | High | active-daily | - | [2026-12-29_github-moltskin-browser.md](./AI_Tech/2026-12-29_github-moltskin-browser.md) |
+| 2026-12-29 | AI_Tech | MinerU：將複雜 PDF 與 Office 文件高效轉化為 LLM 專用 Markdown 的利器 | S | High | active-daily | - | [2026-12-29_github-mineru.md](./AI_Tech/2026-12-29_github-mineru.md) |
+| 2026-12-29 | AI_Tech | Agent-Reach：賦予 AI 代理全網瀏覽與社群檢索能力的開源工具 | S | High | active-daily | - | [2026-12-29_github-agent-reach.md](./AI_Tech/2026-12-29_github-agent-reach.md) |
 | 2026-12-27 | Productivity | Horizon：你的 AI 專屬新聞雷達與雙語簡報生成器 | A | High | active-daily | - | [2026-12-27_github-horizon-ai-news-radar.md](./Productivity/2026-12-27_github-horizon-ai-news-radar.md) |
 | 2026-12-27 | AI_Tech | OpenUI：生成式 UI 的開放標準與前端工具 | S | High | active-daily | - | [2026-12-27_github-openui-generative-ui.md](./AI_Tech/2026-12-27_github-openui-generative-ui.md) |
 | 2026-12-27 | AI_Tech | Future AGI：開源端到端 LLM 與 AI Agent 監控評估平台 | A | High | active-daily | - | [2026-12-27_github-future-agi-llm-observability.md](./AI_Tech/2026-12-27_github-future-agi-llm-observability.md) |
