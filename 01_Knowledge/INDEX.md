@@ -3,14 +3,17 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：39
-- 領域分布：AI_Tech: 26｜Productivity: 10｜Uncategorized: 3
-- 可信度分布：A: 10｜B: 13｜C: 3｜S: 13
+- 總條目數：42
+- 領域分布：AI_Tech: 28｜Productivity: 11｜Uncategorized: 3
+- 可信度分布：A: 11｜B: 13｜C: 3｜S: 15
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2026-12-30 | Productivity | 開源微信客戶端與 AI Agent 整合工具 | A | High | active-daily | - | [2026-12-30_github-agent-wechat.md](./Productivity/2026-12-30_github-agent-wechat.md) |
+| 2026-12-30 | AI_Tech | 工程師專用的 AI Agent 實戰技能庫 | S | High | active-daily | - | [2026-12-30_github-mattpocock-skills.md](./AI_Tech/2026-12-30_github-mattpocock-skills.md) |
+| 2026-12-30 | AI_Tech | 編碼代理的設計規範與 AI 產品質量審查工具 | S | High | active-daily | - | [2026-12-30_github-impeccable.md](./AI_Tech/2026-12-30_github-impeccable.md) |
 | 2026-12-29 | AI_Tech | Moltskin-Browser：專為 AI Agent 設計的開源防關聯指紋瀏覽器 | A | High | active-daily | - | [2026-12-29_github-moltskin-browser.md](./AI_Tech/2026-12-29_github-moltskin-browser.md) |
 | 2026-12-29 | AI_Tech | MinerU：將複雜 PDF 與 Office 文件高效轉化為 LLM 專用 Markdown 的利器 | S | High | active-daily | - | [2026-12-29_github-mineru.md](./AI_Tech/2026-12-29_github-mineru.md) |
 | 2026-12-29 | AI_Tech | Agent-Reach：賦予 AI 代理全網瀏覽與社群檢索能力的開源工具 | S | High | active-daily | - | [2026-12-29_github-agent-reach.md](./AI_Tech/2026-12-29_github-agent-reach.md) |

@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-29 15:51",
+    "built_at": "2026-12-30 15:33",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@
     }
   ],
   "stats": {
-    "digests": 13,
-    "knowledge": 39,
+    "digests": 14,
+    "knowledge": 42,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2026-12-30",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2026-12-30",
+      "date": "2026-12-30",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`0x0funky/agent-sprite-forge`（2,086 stars today）",
+      "path": "02_Digests/2026-12-30.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>0x0funky/agent-sprite-forge</code>（2,086 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2026-12-30T14:56:14+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/0x0funky/agent-sprite-forge\" target=\"_blank\" rel=\"noopener noreferrer\">0x0funky/agent-sprite-forge</a></td><td>Python</td><td>13,702</td><td>2,086 stars today</td><td>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</td></tr><tr><td>2</td><td><a href=\"https://github.com/BitterSecurity/Decepticon\" target=\"_blank\" rel=\"noopener noreferrer\">BitterSecurity/Decepticon</a></td><td>Python</td><td>30,863</td><td>2,508 stars today</td><td>Autonomous Hacking Agent for Red Team</td></tr><tr><td>3</td><td><a href=\"https://github.com/Thysrael/Horizon\" target=\"_blank\" rel=\"noopener noreferrer\">Thysrael/Horizon</a></td><td>Python</td><td>24,130</td><td>1,197 stars today</td><td>📡 Your personal AI news radar. Less noise, more signal. \\| 用 AI 构建你专属的新闻雷达</td></tr><tr><td>4</td><td><a href=\"https://github.com/thisnick/agent-wechat\" target=\"_blank\" rel=\"noopener noreferrer\">thisnick/agent-wechat</a></td><td>Rust</td><td>5,476</td><td>1,877 stars today</td><td>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</td></tr><tr><td>5</td><td><a href=\"https://github.com/shinyobjectz/raea\" target=\"_blank\" rel=\"noopener noreferrer\">shinyobjectz/raea</a></td><td>TypeScript</td><td>8,279</td><td>295 stars today</td><td>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</td></tr><tr><td>6</td><td><a href=\"https://github.com/infiniflow/ragflow\" target=\"_blank\" rel=\"noopener noreferrer\">infiniflow/ragflow</a></td><td>Go</td><td>96,850</td><td>280 stars today</td><td>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</td></tr><tr><td>7</td><td><a href=\"https://github.com/Panniantong/Agent-Reach\" target=\"_blank\" rel=\"noopener noreferrer\">Panniantong/Agent-Reach</a></td><td>Python</td><td>130,694</td><td>1,676 stars today</td><td>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</td></tr><tr><td>8</td><td><a href=\"https://github.com/mattpocock/skills\" target=\"_blank\" rel=\"noopener noreferrer\">mattpocock/skills</a></td><td>Shell</td><td>361,297</td><td>1,134 stars today</td><td>Skills for Real Engineers. Straight from my .agents directory.</td></tr><tr><td>9</td><td><a href=\"https://github.com/pbakaus/impeccable\" target=\"_blank\" rel=\"noopener noreferrer\">pbakaus/impeccable</a></td><td>Rust</td><td>133,279</td><td>561 stars today</td><td>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</td></tr><tr><td>10</td><td><a href=\"https://github.com/HeyPuter/everything\" target=\"_blank\" rel=\"noopener noreferrer\">HeyPuter/everything</a></td><td>JavaScript</td><td>18,076</td><td>692 stars today</td><td>We&#x27;re rebuilding and open-sourcing the world’s software from scratch.</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2026-12-29",
       "section": "digests",
@@ -160,6 +169,75 @@
     }
   ],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2026-12-30_github-agent-wechat.md",
+      "section": "knowledge",
+      "title": "開源微信客戶端與 AI Agent 整合工具",
+      "date": "2026-12-30",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/thisnick/agent-wechat",
+      "source_name": "GitHub (thisnick/agent-wechat)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "WeChat",
+        "AI Agent",
+        "Rust",
+        "Automation"
+      ],
+      "summary": "提供桌面、CLI、API 與 AI 代理（如 OpenClaw）的開源微信客戶端替代方案，星數 5,476 且單日暴增近 1,900 星，極具訊息自動化與 Agent 工作流價值。",
+      "path": "01_Knowledge/Productivity/2026-12-30_github-agent-wechat.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>提供桌面、CLI、API 與 AI 代理（如 OpenClaw）的開源微信客戶端替代方案，星數 5,476 且單日暴增近 1,900 星，極具訊息自動化與 Agent 工作流價值。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：支援桌面、命令列介面與 API，彈性高</li><li><strong>重點 2</strong> ：原生對接 AI 代理與 OpenClaw，解鎖微信生態自動化</li><li><strong>重點 3</strong> ：以 Rust 開發，具備高效能與低資源消耗優勢</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — 超過 5,400 顆星與單日近 2,000 星的熱度，填補了開源社群對微信 Agent 整合的強烈需求</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/thisnick/agent-wechat\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - thisnick/agent-wechat</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：通訊軟體官方政策可能對非官方客戶端有限制，需注意帳號安全與合規風險</li><li><strong>實用性評估</strong>：<code>High</code> — 可直接作為個人自動化助理的微信對接口，實現訊息自動回覆、通知監控或知識庫收集工作流</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-30_github-mattpocock-skills.md",
+      "section": "knowledge",
+      "title": "工程師專用的 AI Agent 實戰技能庫",
+      "date": "2026-12-30",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_name": "GitHub (mattpocock/skills)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "AI Agent",
+        "Developer Tools",
+        "Prompt Engineering",
+        "Workflow"
+      ],
+      "summary": "知名開發者 Matt Pocock 的 .agents 目錄直出，收錄真實工程師常用的 AI Agent 技能，擁有驚人的 36 萬總星數與每日持續高成長。",
+      "path": "01_Knowledge/AI_Tech/2026-12-30_github-mattpocock-skills.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>知名開發者 Matt Pocock 的 .agents 目錄直出，收錄真實工程師常用的 AI Agent 技能，擁有驚人的 36 萬總星數與每日持續高成長。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：源自一線資深工程師的真實工作流與 .agents 配置</li><li><strong>重點 2</strong> ：提供結構化的 AI 技能，顯著提升 coding agent 產出品質</li><li><strong>重點 3</strong> ：高度模組化，可直接塞入個人專案的 AI 設定中</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 知名開發者背書、極高的總星數與高質量社群關注度</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/mattpocock/skills\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - mattpocock/skills</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：需要搭配支援 .agents 結構的特定 AI 開發環境或 Agent 框架使用</li><li><strong>實用性評估</strong>：<code>High</code> — 直接下載並整合到個人的 Cursor 或 AI Agent 工作目錄中，立即可大幅優化程式碼生成與重構品質</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2026-12-30_github-impeccable.md",
+      "section": "knowledge",
+      "title": "編碼代理的設計規範與 AI 產品質量審查工具",
+      "date": "2026-12-30",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "source_name": "GitHub (pbakaus/impeccable)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "UI/UX",
+        "AI Agent",
+        "Rust",
+        "Code Quality"
+      ],
+      "summary": "為 AI 程式碼編寫代理提供設計詞彙與審查標準，幫助開發者抓出 AI 產出的視覺與品質瑕疵（AI slop），擁有 13 萬總星數。",
+      "path": "01_Knowledge/AI_Tech/2026-12-30_github-impeccable.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>為 AI 程式碼編寫代理提供設計詞彙與審查標準，幫助開發者抓出 AI 產出的視覺與品質瑕疵（AI slop），擁有 13 萬總星數。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：建立 AI Agent 的設計與美學規範，減少『AI 感』冗餘設計</li><li><strong>重點 2</strong> ：內建審查與稽核機制，自動把關前端與 UI 產出品質</li><li><strong>重點 3</strong> ：以高效能的 Rust 打造，整合至開發工作流順暢無礙</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 突破 13 萬星的頂級開源專案熱度，解決開發者使用 AI 生成前端時的痛點</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/pbakaus/impeccable\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - pbakaus/impeccable</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：主要針對前端設計與介面審查，對純後端邏輯應用的幫助較有限</li><li><strong>實用性評估</strong>：<code>High</code> — 在個人全端開發流程中，用來作為 AI 生成介面的自動化審查關卡，確保上線品質</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/AI_Tech/2026-12-29_github-moltskin-browser.md",
       "section": "knowledge",
