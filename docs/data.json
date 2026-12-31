@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2026-12-30 15:33",
+    "built_at": "2026-12-31 15:38",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@
     }
   ],
   "stats": {
-    "digests": 14,
+    "digests": 15,
     "knowledge": 42,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2026-12-31",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2026-12-31",
+      "date": "2026-12-31",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`cursor/plugins`（2,574 stars today）",
+      "path": "02_Digests/2026-12-31.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>cursor/plugins</code>（2,574 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2026-12-31T14:57:45+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/cursor/plugins\" target=\"_blank\" rel=\"noopener noreferrer\">cursor/plugins</a></td><td>TypeScript</td><td>33,263</td><td>2,574 stars today</td><td>Cursor plugin specification and official plugins</td></tr><tr><td>2</td><td><a href=\"https://github.com/0x0funky/agent-sprite-forge\" target=\"_blank\" rel=\"noopener noreferrer\">0x0funky/agent-sprite-forge</a></td><td>Python</td><td>15,148</td><td>2,326 stars today</td><td>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</td></tr><tr><td>3</td><td><a href=\"https://github.com/mattpocock/skills\" target=\"_blank\" rel=\"noopener noreferrer\">mattpocock/skills</a></td><td>Shell</td><td>362,767</td><td>1,689 stars today</td><td>Skills for Real Engineers. Straight from my .agents directory.</td></tr><tr><td>4</td><td><a href=\"https://github.com/OpenBMB/VoxCPM\" target=\"_blank\" rel=\"noopener noreferrer\">OpenBMB/VoxCPM</a></td><td>Python</td><td>46,931</td><td>495 stars today</td><td>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</td></tr><tr><td>5</td><td><a href=\"https://github.com/pbakaus/impeccable\" target=\"_blank\" rel=\"noopener noreferrer\">pbakaus/impeccable</a></td><td>Rust</td><td>134,268</td><td>1,065 stars today</td><td>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</td></tr><tr><td>6</td><td><a href=\"https://github.com/BitterSecurity/Decepticon\" target=\"_blank\" rel=\"noopener noreferrer\">BitterSecurity/Decepticon</a></td><td>Python</td><td>32,460</td><td>2,052 stars today</td><td>Autonomous Hacking Agent for Red Team</td></tr><tr><td>7</td><td><a href=\"https://github.com/infiniflow/ragflow\" target=\"_blank\" rel=\"noopener noreferrer\">infiniflow/ragflow</a></td><td>Go</td><td>97,360</td><td>635 stars today</td><td>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</td></tr><tr><td>8</td><td><a href=\"https://github.com/thisnick/agent-wechat\" target=\"_blank\" rel=\"noopener noreferrer\">thisnick/agent-wechat</a></td><td>HTML</td><td>5,814</td><td>1,024 stars today</td><td>Paused. Updates: thisnick.me/updates</td></tr><tr><td>9</td><td><a href=\"https://github.com/coreyhaines31/marketingskills\" target=\"_blank\" rel=\"noopener noreferrer\">coreyhaines31/marketingskills</a></td><td>JavaScript</td><td>70,136</td><td>313 stars today</td><td>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</td></tr><tr><td>10</td><td><a href=\"https://github.com/opendatalab/MinerU\" target=\"_blank\" rel=\"noopener noreferrer\">opendatalab/MinerU</a></td><td>Python</td><td>90,014</td><td>403 stars today</td><td>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2026-12-30",
       "section": "digests",
