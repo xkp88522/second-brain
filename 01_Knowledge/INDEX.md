@@ -3,14 +3,17 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：42
-- 領域分布：AI_Tech: 28｜Productivity: 11｜Uncategorized: 3
-- 可信度分布：A: 11｜B: 13｜C: 3｜S: 15
+- 總條目數：45
+- 領域分布：AI_Tech: 30｜Productivity: 12｜Uncategorized: 3
+- 可信度分布：A: 12｜B: 13｜C: 3｜S: 17
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2027-01-01 | Productivity | 背景任務與 AI 代理持久化工作流編排引擎 | A | High | active-daily | - | [2027-01-01_github-hatchet.md](./Productivity/2027-01-01_github-hatchet.md) |
+| 2027-01-01 | AI_Tech | Firecrawl 網頁轉 Markdown 知識基礎設施 | S | High | active-daily | - | [2027-01-01_github-firecrawl.md](./AI_Tech/2027-01-01_github-firecrawl.md) |
+| 2027-01-01 | AI_Tech | 字節跳動開源的長週期 SuperAgent 框架 | S | High | active-daily | - | [2027-01-01_github-deer-flow.md](./AI_Tech/2027-01-01_github-deer-flow.md) |
 | 2026-12-30 | Productivity | 開源微信客戶端與 AI Agent 整合工具 | A | High | active-daily | - | [2026-12-30_github-agent-wechat.md](./Productivity/2026-12-30_github-agent-wechat.md) |
 | 2026-12-30 | AI_Tech | 工程師專用的 AI Agent 實戰技能庫 | S | High | active-daily | - | [2026-12-30_github-mattpocock-skills.md](./AI_Tech/2026-12-30_github-mattpocock-skills.md) |
 | 2026-12-30 | AI_Tech | 編碼代理的設計規範與 AI 產品質量審查工具 | S | High | active-daily | - | [2026-12-30_github-impeccable.md](./AI_Tech/2026-12-30_github-impeccable.md) |
