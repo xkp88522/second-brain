@@ -3,14 +3,17 @@
 > 此檔案由 `python scripts/update_index.py` 自動維護，記錄所有已查核並歸檔的知識卡片，供快速檢索與避免重複收錄。
 
 ## 統計總覽
-- 總條目數：45
-- 領域分布：AI_Tech: 30｜Productivity: 12｜Uncategorized: 3
-- 可信度分布：A: 12｜B: 13｜C: 3｜S: 17
+- 總條目數：48
+- 領域分布：AI_Tech: 32｜Productivity: 13｜Uncategorized: 3
+- 可信度分布：A: 13｜B: 13｜C: 3｜S: 19
 
 ## 條目清單
 
 | 日期 | 領域 | 標題 | 可信度 | 實用度 | 來源類型 | 技能化 | 檔案 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| 2027-01-02 | Productivity | Motty：結合 SSH、AI 助理與 MCP 的高效原生桌面終端工具 | A | High | active-daily | - | [2027-01-02_github-motty-native-ssh-mcp.md](./Productivity/2027-01-02_github-motty-native-ssh-mcp.md) |
+| 2027-01-02 | AI_Tech | MiniCPM-o：具備即時視聽說與思考行動能力的端側多模態 AI | S | High | active-daily | - | [2027-01-02_github-minicpm-o-omni-multimodal.md](./AI_Tech/2027-01-02_github-minicpm-o-omni-multimodal.md) |
+| 2027-01-02 | AI_Tech | llmfit：一行指令快速檢測並匹配本機硬體可執行的 LLM 模型 | S | High | active-daily | - | [2027-01-02_github-llmfit-hardware-llm-matcher.md](./AI_Tech/2027-01-02_github-llmfit-hardware-llm-matcher.md) |
 | 2027-01-01 | Productivity | 背景任務與 AI 代理持久化工作流編排引擎 | A | High | active-daily | - | [2027-01-01_github-hatchet.md](./Productivity/2027-01-01_github-hatchet.md) |
 | 2027-01-01 | AI_Tech | Firecrawl 網頁轉 Markdown 知識基礎設施 | S | High | active-daily | - | [2027-01-01_github-firecrawl.md](./AI_Tech/2027-01-01_github-firecrawl.md) |
 | 2027-01-01 | AI_Tech | 字節跳動開源的長週期 SuperAgent 框架 | S | High | active-daily | - | [2027-01-01_github-deer-flow.md](./AI_Tech/2027-01-01_github-deer-flow.md) |

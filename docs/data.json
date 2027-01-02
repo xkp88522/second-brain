@@ -2,7 +2,7 @@
   "meta": {
     "title": "第二大腦",
     "subtitle": "個人知識庫・事實查核簡報・靈感與技能系統",
-    "built_at": "2027-01-01 15:50",
+    "built_at": "2027-01-02 15:26",
     "github_repo": "xkp88522/second-brain",
     "inbox_label": "inbox"
   },
@@ -34,13 +34,22 @@
     }
   ],
   "stats": {
-    "digests": 16,
-    "knowledge": 45,
+    "digests": 17,
+    "knowledge": 48,
     "ideas": 1,
     "external": 1,
     "skills": 7
   },
   "digests": [
+    {
+      "id": "d-2027-01-02",
+      "section": "digests",
+      "title": "🧠 第二大腦每日簡報｜2027-01-02",
+      "date": "2027-01-02",
+      "summary": "GitHub 每日熱門 Top 10 自動同步｜今日榜首：`physicsdolphin/nv-uefi-unlocker`（1,564 stars today）",
+      "path": "02_Digests/2027-01-02.md",
+      "html": "<blockquote>GitHub 每日熱門 Top 10 自動同步｜今日榜首：<code>physicsdolphin/nv-uefi-unlocker</code>（1,564 stars today）</blockquote>\n<p>&lt;!-- GITHUB-TOP10-START --&gt;</p>\n<h2>🔥 GitHub 每日熱門 Top 10</h2>\n<blockquote>來源：<a href=\"https://xkp88522.github.io/github-daily-top10/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Daily Top 10</a>（同步時間：<code>2027-01-02T14:52:29+08:00</code>｜共 10 個專案）</blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th>排名</th><th>專案</th><th>語言</th><th>總 Stars</th><th>今日新增</th><th>簡介</th></tr></thead><tbody><tr><td>1</td><td><a href=\"https://github.com/physicsdolphin/nv-uefi-unlocker\" target=\"_blank\" rel=\"noopener noreferrer\">physicsdolphin/nv-uefi-unlocker</a></td><td>Rust</td><td>10,007</td><td>1,564 stars today</td><td>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</td></tr><tr><td>2</td><td><a href=\"https://github.com/mattpocock/skills\" target=\"_blank\" rel=\"noopener noreferrer\">mattpocock/skills</a></td><td>Shell</td><td>365,208</td><td>1,051 stars today</td><td>Skills for Real Engineers. Straight from my .agents directory.</td></tr><tr><td>3</td><td><a href=\"https://github.com/firecrawl/firecrawl\" target=\"_blank\" rel=\"noopener noreferrer\">firecrawl/firecrawl</a></td><td>TypeScript</td><td>228,611</td><td>909 stars today</td><td>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</td></tr><tr><td>4</td><td><a href=\"https://github.com/t8y2/motty\" target=\"_blank\" rel=\"noopener noreferrer\">t8y2/motty</a></td><td>Go</td><td>7,089</td><td>124 stars today</td><td>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</td></tr><tr><td>5</td><td><a href=\"https://github.com/AlexsJones/llmfit\" target=\"_blank\" rel=\"noopener noreferrer\">AlexsJones/llmfit</a></td><td>Rust</td><td>42,578</td><td>45 stars today</td><td>Hundreds of models &amp; providers. One command to find what runs on your hardware.</td></tr><tr><td>6</td><td><a href=\"https://github.com/OpenBMB/MiniCPM-o\" target=\"_blank\" rel=\"noopener noreferrer\">OpenBMB/MiniCPM-o</a></td><td>Python</td><td>28,443</td><td>362 stars today</td><td>See, listen, and speak while thinking and acting.</td></tr><tr><td>7</td><td><a href=\"https://github.com/KeygraphHQ/shannon\" target=\"_blank\" rel=\"noopener noreferrer\">KeygraphHQ/shannon</a></td><td>TypeScript</td><td>56,569</td><td>444 stars today</td><td>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</td></tr><tr><td>8</td><td><a href=\"https://github.com/soxoj/maigret\" target=\"_blank\" rel=\"noopener noreferrer\">soxoj/maigret</a></td><td>Python</td><td>43,942</td><td>684 stars today</td><td>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</td></tr><tr><td>9</td><td><a href=\"https://github.com/google/osv-scanner\" target=\"_blank\" rel=\"noopener noreferrer\">google/osv-scanner</a></td><td>Go</td><td>12,736</td><td>144 stars today</td><td>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</td></tr><tr><td>10</td><td><a href=\"https://github.com/LadybirdBrowser/ladybird\" target=\"_blank\" rel=\"noopener noreferrer\">LadybirdBrowser/ladybird</a></td><td>Rust</td><td>73,711</td><td>161 stars today</td><td>Truly independent web browser</td></tr></tbody></table></div>\n<p>&lt;!-- GITHUB-TOP10-END --&gt;</p>"
+    },
     {
       "id": "d-2027-01-01",
       "section": "digests",
@@ -187,6 +196,75 @@
     }
   ],
   "knowledge": [
+    {
+      "id": "k-01_Knowledge/Productivity/2027-01-02_github-motty-native-ssh-mcp.md",
+      "section": "knowledge",
+      "title": "Motty：結合 SSH、AI 助理與 MCP 的高效原生桌面終端工具",
+      "date": "2027-01-02",
+      "domain": "Productivity",
+      "domain_label": "生產力與系統思考",
+      "credibility": "A",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/t8y2/motty",
+      "source_name": "GitHub (t8y2/motty)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "SSH",
+        "AI Agent",
+        "MCP",
+        "Developer Tool"
+      ],
+      "summary": "整合 SSH、SFTP、VNC/RDP、AI 助理與 Model Context Protocol (MCP) 的高效 Go 原生桌面端應用，免網頁視圖更流暢。",
+      "path": "01_Knowledge/Productivity/2027-01-02_github-motty-native-ssh-mcp.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>整合 SSH、SFTP、VNC/RDP、AI 助理與 Model Context Protocol (MCP) 的高效 Go 原生桌面端應用，免網頁視圖更流暢。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：單一原生視窗整合多種遠端連線協議（SSH、SFTP、VNC、RDP）</li><li><strong>重點 2</strong> ：內建 AI 助理與 MCP 支援，提升遠端命令列操作與除錯效率</li><li><strong>重點 3</strong> ：提供 Go 原生桌面端與 Docker 網頁版雙重部署選擇</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>A</code> — Go 語言撰寫的高效能原生介面，結合目前最熱門的 MCP 協定，具備高實用價值。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/t8y2/motty\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - t8y2/motty</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：功能多元需適應其介面操作，高階遠端協定仍依賴網路穩定性。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合開發者與維運人員作為日常伺服器管理、遠端除錯與 AI 協作的中樞控制台。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2027-01-02_github-minicpm-o-omni-multimodal.md",
+      "section": "knowledge",
+      "title": "MiniCPM-o：具備即時視聽說與思考行動能力的端側多模態 AI",
+      "date": "2027-01-02",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source_name": "GitHub (OpenBMB/MiniCPM-o)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "Multimodal",
+        "Edge AI",
+        "Python",
+        "LLM"
+      ],
+      "summary": "清華與面壁智能推出的端側全能多模態大模型，能同時看、聽、說並進行思考與行動，極適合打造輕量化 AI Agent。",
+      "path": "01_Knowledge/AI_Tech/2027-01-02_github-minicpm-o-omni-multimodal.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>清華與面壁智能推出的端側全能多模態大模型，能同時看、聽、說並進行思考與行動，極適合打造輕量化 AI Agent。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：支援視覺、語音與文字的多模態即時互動</li><li><strong>重點 2</strong> ：具備邊緣運算（Edge）友善的輕量化特性，適合本機端部署</li><li><strong>重點 3</strong> ：結合思考與行動能力，可作為具體實作 AI Agent 的底層基石</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 源自知名學研與開源團隊 OpenBMB，獲得近 3 萬星數肯定，在端側模型領域具領導地位。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/OpenBMB/MiniCPM-o\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - OpenBMB/MiniCPM-o</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：需要一定的硬體資源來同時運行語音與視覺多模態管線，中文及特定任務微調需額外工作。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合開發者建構需要語音對話、即時影像理解或端側運算的智慧助理與 Agent 應用。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
+    {
+      "id": "k-01_Knowledge/AI_Tech/2027-01-02_github-llmfit-hardware-llm-matcher.md",
+      "section": "knowledge",
+      "title": "llmfit：一行指令快速檢測並匹配本機硬體可執行的 LLM 模型",
+      "date": "2027-01-02",
+      "domain": "AI_Tech",
+      "domain_label": "AI 與科技",
+      "credibility": "S",
+      "practicality": "High",
+      "source_type": "active-daily",
+      "source_url": "https://github.com/AlexsJones/llmfit",
+      "source_name": "GitHub (AlexsJones/llmfit)",
+      "distilled_to_skill": "none",
+      "tags": [
+        "LLM",
+        "Rust",
+        "Hardware",
+        "AI Agent"
+      ],
+      "summary": "使用 Rust 開發的實用工具，支援數百種模型與供應商，透過單一指令即可精準找出能在你當前硬體上流暢運行的 LLM。",
+      "path": "01_Knowledge/AI_Tech/2027-01-02_github-llmfit-hardware-llm-matcher.md",
+      "html": "<h2>極簡結論（30～80 字）</h2>\n<blockquote>使用 Rust 開發的實用工具，支援數百種模型與供應商，透過單一指令即可精準找出能在你當前硬體上流暢運行的 LLM。</blockquote>\n<h2>核心重點（最多 3 點）</h2>\n<ul><li><strong>重點 1</strong> ：支援數百種主流開源大語言模型與供應商</li><li><strong>重點 2</strong> ：自動檢測本機硬體規格（CPU/GPU/VRAM），一鍵評估可行性</li><li><strong>重點 3</strong> ：Rust 實作確保極佳的執行速度與極低的資源消耗</li></ul>\n<h2>真實性與實用性查核</h2>\n<ul><li><strong>可信度評級</strong>：<code>S</code> — 累積超過 4 萬顆星的熱門開源專案，解決開發者在本地部署 AI 時的硬體評估痛點。</li><li><strong>交叉比對來源</strong>：</li></ul>\n<ol><li><a href=\"https://github.com/AlexsJones/llmfit\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub - AlexsJones/llmfit</a> — 一手開源倉庫與 README 說明</li></ol>\n<ul><li><strong>潛在偏誤或限制</strong>：模型生態系變化快速，需定期更新以支援最新架構的量化模型。</li><li><strong>實用性評估</strong>：<code>High</code> — 適合 AI 開發者與研究員在本地端測試模型前，快速評估硬體極限與選型。</li></ul>\n<h2>技能內化筆記（若具備高度複用價值）</h2>\n<ul><li><strong>可抽象化的方法論 / 規則 / 檢查清單</strong>：待後續執行 <code>audit_undistilled.py</code> 評估是否併入 <code>sb-opensource-ai-tool-eval</code> 或相關工作流技能。</li><li><strong>對應技能</strong>：<code>無</code></li></ul>"
+    },
     {
       "id": "k-01_Knowledge/Productivity/2027-01-01_github-hatchet.md",
       "section": "knowledge",
